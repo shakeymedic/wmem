@@ -75,6 +75,8 @@ const tools = [
     },
     {
         id: "trauma-briefing",
+        lastReviewed: "2026-12-01",
+        reviewedBy: "Claude (automated check)",
         name: "Trauma Briefing & Zero Point",
         description: "Printable A3 poster for the trauma team brief and zero point survey before patient arrival (best printed or viewed on a large screen)",
         category: "Education & Advisory",
@@ -87,6 +89,8 @@ const tools = [
     },
     {
         id: "back-pain-proforma",
+        lastReviewed: "2026-12-01",
+        reviewedBy: "Claude (automated check)",
         name: "Back Pain Proforma",
         description: "Low back pain assessment proforma for the Heartlands (BHH) and Good Hope (GHH) emergency departments",
         category: "UHB Tools",
@@ -98,6 +102,8 @@ const tools = [
     },
     {
         id: "sedation",
+        lastReviewed: "2026-12-01",
+        reviewedBy: "Claude (automated check)",
         name: "Procedural Sedation Tool",
         description: "Educational aid to help plan and check the steps of procedural sedation in the emergency department",
         category: "Bedside Aids",
@@ -109,6 +115,8 @@ const tools = [
     },
     {
         id: "rsi-tool",
+        lastReviewed: "2026-12-01",
+        reviewedBy: "Claude (automated check)",
         name: "RSI Management Tool",
         description: "Educational aid to help plan and check the steps of rapid sequence intubation in the ED",
         category: "Bedside Aids",
