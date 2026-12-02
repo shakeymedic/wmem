@@ -21,6 +21,15 @@ const docIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" 
 // ============================================================
 const updates = [
   {
+    date: "2 Dec 2026",
+    label: "PHEM Evidence Rundown — Issue 11 (December 2026)",
+    htmlPath: "/newsletters/phem/issue-11.html",
+    tags: [],
+    links: [
+      { title: "PHEM Evidence Rundown — Issue 11 (December 2026)", driveId: "1vpdfoxrpFsiG5pluNaAv8vViGPoQVD7R", audioId: "15CnHb_xdxQ9kcAlcf26RkuWQI1jW6kpI", audioBytes: 9066477, audioSeconds: 1133 }
+    ]
+  },
+  {
     date: "26 Nov 2026",
     label: "EM Evidence Rundown — Issue 40",
     htmlPath: "/newsletters/em/issue-40.html",
@@ -43,8 +52,8 @@ const updates = [
     label: "Extrication Evidence Rundown — Special Edition in Spanish and French",
     tags: ["special edition", "fire and rescue", "translation"],
     links: [
-      { title: "Extrication Evidence Rundown — Special Edition, Spanish (Extricación de víctimas: resumen de la evidencia)", driveId: "17gISHAuV588IY5B0sLv64qs9yWMXIkTU" },
-      { title: "Extrication Evidence Rundown — Special Edition, French (Extraction des victimes : synthèse des données probantes)", driveId: "1D31r3SJMaGZ57wPhHjE6qZefJvbGgO83" }
+      { title: "Extrication Evidence Rundown — Special Edition, Spanish (Extricación de víctimas: resumen de la evidencia)", driveId: "17gISHAuV588IY5B0sLv64qs9yWMXIkTU", htmlPath: "/newsletters/extrication/2026-11-18.html" },
+      { title: "Extrication Evidence Rundown — Special Edition, French (Extraction des victimes : synthèse des données probantes)", driveId: "1D31r3SJMaGZ57wPhHjE6qZefJvbGgO83", htmlPath: "/newsletters/extrication/2026-11-18-2026-11-18.html" }
     ]
   },
   {
