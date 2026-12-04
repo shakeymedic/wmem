@@ -30,6 +30,15 @@ const updates = [
     ]
   },
   {
+    date: "3 Dec 2026",
+    label: "EM Evidence Rundown — Issue 41",
+    htmlPath: "/newsletters/em/issue-41.html",
+    tags: [],
+    links: [
+      { title: "EM Evidence Rundown — Issue 41", driveId: "1M6l2Y9vp30bZr5dmXFEUYaQ_TiYGyyIi", audioId: "1p1Rq2pawXKKlMt2f0DF6eFmqFCbcDsLP", audioBytes: 9612375, audioSeconds: 1201 }
+    ]
+  },
+  {
     date: "2 Dec 2026",
     label: "PHEM Evidence Rundown — Issue 11 (December 2026)",
     htmlPath: "/newsletters/phem/issue-11.html",
