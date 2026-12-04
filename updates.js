@@ -21,6 +21,15 @@ const docIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" 
 // ============================================================
 const updates = [
   {
+    date: "4 Dec 2026",
+    label: "Anaesthetics & ICU Evidence Rundown — Issue 11 (December 2026)",
+    htmlPath: "/newsletters/anaes/issue-11.html",
+    tags: [],
+    links: [
+      { title: "Anaesthetics & ICU Evidence Rundown — Issue 11 (December 2026)", driveId: "1bkkF6uamn_0s924xlFAnjxLAi9LwP5SY", audioId: "1i0NkJwB1Khr8Gvlk2q22icf_nxzW1Bi6", audioBytes: 9324951, audioSeconds: 1165 }
+    ]
+  },
+  {
     date: "2 Dec 2026",
     label: "PHEM Evidence Rundown — Issue 11 (December 2026)",
     htmlPath: "/newsletters/phem/issue-11.html",
@@ -52,8 +61,8 @@ const updates = [
     label: "Extrication Evidence Rundown — Special Edition in Spanish and French",
     tags: ["special edition", "fire and rescue", "translation"],
     links: [
-      { title: "Extrication Evidence Rundown — Special Edition, Spanish (Extricación de víctimas: resumen de la evidencia)", driveId: "17gISHAuV588IY5B0sLv64qs9yWMXIkTU" },
-      { title: "Extrication Evidence Rundown — Special Edition, French (Extraction des victimes : synthèse des données probantes)", driveId: "1D31r3SJMaGZ57wPhHjE6qZefJvbGgO83" }
+      { title: "Extrication Evidence Rundown — Special Edition, Spanish (Extricación de víctimas: resumen de la evidencia)", driveId: "17gISHAuV588IY5B0sLv64qs9yWMXIkTU", htmlPath: "/newsletters/extrication/2026-11-18.html" },
+      { title: "Extrication Evidence Rundown — Special Edition, French (Extraction des victimes : synthèse des données probantes)", driveId: "1D31r3SJMaGZ57wPhHjE6qZefJvbGgO83", htmlPath: "/newsletters/extrication/2026-11-18-2026-11-18.html" }
     ]
   },
   {
