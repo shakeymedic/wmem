@@ -21,6 +21,15 @@ const docIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" 
 // ============================================================
 const updates = [
   {
+    date: "10 Dec 2026",
+    label: "EM Evidence Rundown — Issue 42",
+    htmlPath: "/newsletters/em/issue-42.html",
+    tags: [],
+    links: [
+      { title: "EM Evidence Rundown — Issue 42", driveId: "1x1nhKl67Zn7KM1EynGFX7-r7dRWJxNf7", audioId: "1kApWHYI9Ni53CTjXTZH-YVqksMpsKz0M", audioBytes: 7922199, audioSeconds: 990 }
+    ]
+  },
+  {
     date: "4 Dec 2026",
     label: "Anaesthetics & ICU Evidence Rundown — Issue 11 (December 2026)",
     htmlPath: "/newsletters/anaes/issue-11.html",
