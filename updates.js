@@ -21,6 +21,15 @@ const docIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" 
 // ============================================================
 const updates = [
   {
+    date: "17 Dec 2026",
+    label: "EM Evidence Rundown — Issue 43",
+    htmlPath: "/newsletters/em/issue-43.html",
+    tags: [],
+    links: [
+      { title: "EM Evidence Rundown — Issue 43", driveId: "1rK75b0FQ2m8HoXdPvZwEyy82hucylH7Y", audioId: "1US6CKmJiRJWSWrVmaX8kHSA071xl95yA", audioBytes: 8743959, audioSeconds: 1092 }
+    ]
+  },
+  {
     date: "10 Dec 2026",
     label: "EM Evidence Rundown — Issue 42",
     htmlPath: "/newsletters/em/issue-42.html",
