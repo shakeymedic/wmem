@@ -243,6 +243,19 @@ const tools = [
         screenshot: "screenshots/nursing-notes.png"
     },
     {
+        id: "corridor-care-map",
+        name: "Corridor Care Map",
+        description: "Educational demo of a live department map for corridor care: named corridor spaces with safety profiles (oxygen, suction, call bell, sightline), 45-minute timers, named nurses, round prompts, a placement checklist and a daily count. No patient details; data stays on the device",
+        category: "Bedside Aids",
+        tags: ["corridor care", "temporary escalation spaces", "patient flow", "nursing", "safety", "demo"],
+        url: "https://corridor-care-map.netlify.app",
+        featured: false,
+        beta: true,
+        icon: "assessment",
+        lastReviewed: "2026-12-21",
+        screenshot: "screenshots/corridor-care-map.png"
+    },
+    {
         id: "triage-app",
         name: "Experimental Triage",
         description: "Experimental educational aid for emergency department triage: initial patient assessment and categorisation",
