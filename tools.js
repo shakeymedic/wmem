@@ -366,6 +366,23 @@ const tools = [
         screenshot: "screenshots/qip-assist.png"
     },
     {
+        id: "em-rota",
+        name: "EM Rota",
+        description: "Rota tool for emergency department doctors in England. Doctors see their shifts, add them to their calendar and ask for leave or a swap; rota co-ordinators set the staffing each shift needs and build a rota that is checked against the resident doctor contract rules. In pilot: joining a department needs an invite link from its rota admin, and there is an example department to try without an account",
+        category: "Education & Advisory",
+        group: "Training, AI & wellbeing",
+        tags: ["rota", "rostering", "staffing", "leave", "management", "resident doctors"],
+        url: "https://rota.emevidence.org/",
+        // Its own site refuses to be framed (frame-ancestors 'none'), and it isn't on *.netlify.app
+        openInNewTab: true,
+        featured: false,
+        beta: true,
+        icon: "assessment",
+        // The date its contract rules were last read against the 2016 terms and conditions (version 14)
+        lastReviewed: "2026-12-14",
+        screenshot: "screenshots/em-rota.png"
+    },
+    {
         id: "halo-qrh",
         isNew: true,
         name: "HALO QRH (Adults)",
