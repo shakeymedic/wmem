@@ -746,7 +746,7 @@ const tools = [
     {
         id: "heat-illness",
         name: "Heat-Related Illness",
-        description: "Interactive guide to the diagnosis and management of heat illness and heat stroke in UK emergency departments",
+        description: "Recognising and cooling heat illness and heat stroke in adults: core temperature, cold water immersion, when to stop, and who stays",
         category: "Education & Advisory",
         group: "Trauma, environment & other presentations",
         tags: ["heat stroke", "hyperthermia", "environmental", "cooling"],
@@ -805,8 +805,8 @@ const tools = [
     },
     {
         id: "lactate",
-        name: "Lactic Acidosis",
-        description: "Interactive dashboard on lactic acidosis: physiology, type A and B causes, anion gap and delta ratio calculator, and management",
+        name: "Raised Lactate & Lactic Acidosis",
+        description: "What a raised lactate means in adults: sepsis risk, type A and B causes, corrected anion gap calculator, bicarbonate and metformin",
         category: "Education & Advisory",
         group: "Acid–base, metabolic & drugs",
         tags: ["lactate", "acid-base", "sepsis", "shock"],
