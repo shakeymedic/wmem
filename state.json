@@ -1578,7 +1578,12 @@
  },
  "pending": {
   "other": [],
-  "recovered": [],
+  "recovered": [
+   {
+    "found": "2026-12-23",
+    "label": "Difficult Airway Society guidelines"
+   }
+  ],
   "relevant": [],
   "unreached": []
  },
@@ -1625,7 +1630,7 @@
   "bsped-dka": {
    "alerted": true,
    "checked": "2026-12-23",
-   "fails": 1,
+   "fails": 2,
    "last_error": "blocked"
   },
   "bts": {
@@ -1674,10 +1679,22 @@
    "last_ok": "2026-12-23"
   },
   "das": {
-   "alerted": true,
    "checked": "2026-12-23",
-   "fails": 1,
-   "last_error": "blocked"
+   "data": {
+    "links": {
+     "https://das.uk.com/guidelines/cervical-spine-injury/": "cervical-spine-injury",
+     "https://das.uk.com/guidelines/das-extubation-guidelines1/": "das-extubation-guidelines1",
+     "https://das.uk.com/guidelines/das-guidelines-for-awake-tracheal-intubation-ati-in-adults/": "das-guidelines-for-awake-tracheal-intubation-ati-in-adults",
+     "https://das.uk.com/guidelines/das_intubation_guidelines/": "das_intubation_guidelines",
+     "https://das.uk.com/guidelines/guidelines-for-the-management-of-tracheal-intubation-in-critically-ill-adults/": "guidelines-for-the-management-of-tracheal-intubation-in-critically-ill-adults",
+     "https://das.uk.com/guidelines/haematoma/": "haematoma",
+     "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/": "obstetric_airway_guidelines_2015",
+     "https://das.uk.com/guidelines/paediatric-difficult-airway-guidelines/": "paediatric-difficult-airway-guidelines"
+    }
+   },
+   "fails": 0,
+   "last_error": "blocked",
+   "last_ok": "2026-12-23"
   },
   "dvla": {
    "checked": "2026-12-23",
@@ -1702,7 +1719,7 @@
   "jbds-abcd": {
    "alerted": true,
    "checked": "2026-12-23",
-   "fails": 1,
+   "fails": 2,
    "last_error": "blocked"
   },
   "jbds-diabetes-uk": {
