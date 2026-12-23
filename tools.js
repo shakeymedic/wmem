@@ -172,14 +172,14 @@ const tools = [
     },
     {
         id: "paeds-rashes",
-        name: "Paediatric Rashes",
-        description: "Photo guide to childhood rashes for the ED, starting with the red-flag rashes (meningococcal septicaemia, Kawasaki disease, eczema herpeticum) that need action now",
-        category: "Paediatrics",
-        tags: ["paediatrics", "rash", "dermatology", "meningococcal", "Kawasaki", "red flags", "photos"],
+        name: "Rashes in the ED",
+        description: "Educational guide to rashes in adults and children for the ED: a step-by-step finder with example photos, 46 rash cards, the red-flag rashes that need action now, and notes on darker skin",
+        category: "Bedside Aids",
+        tags: ["rash", "dermatology", "paediatrics", "adults", "meningococcal", "Kawasaki", "SJS", "red flags", "photos", "skin"],
         url: "https://wmebemrash.netlify.app",
         featured: false,
-        // Photos checked by Jake on 27 Oct 2026
-        lastReviewed: "2026-10-27",
+        // Rebuilt for adults and children and reviewed 23 Dec 2026
+        lastReviewed: "2026-12-23",
         icon: "guidelines",
         screenshot: "screenshots/paeds-rashes.png"
     },
