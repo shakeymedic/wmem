@@ -61,8 +61,7 @@ Each tool in `tools.js` points at one of these files (80 in total).
 53. `aortic-dissection.png` - Acute Aortic Dissection
 54. `delirium.png` - Delirium in the ED
 55. `hypothermia.png` - Hypothermia
-56. `dka.png` - DKA: Pathophysiology & ED Management
-57. `ketoacidosis.png` - Ketoacidosis: DKA, AKA & Starvation
+56. `dka.png` - Ketoacidosis in the ED: DKA, Alcoholic & Starvation
 58. `lactate.png` - Lactic Acidosis
 59. `blood-gas-analysers.png` - How Blood Gas Analysers Work
 60. `vq-mismatch.png` - V/Q Mismatch Explorer

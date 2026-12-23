@@ -793,27 +793,15 @@ const tools = [
     },
     {
         id: "dka",
-        name: "DKA: Pathophysiology & ED Management",
-        description: "In-depth guide to diabetic ketoacidosis: pathophysiology, JBDS diagnostic and severity criteria, and step-by-step ED management (fluids, fixed-rate insulin, potassium). For other causes of ketoacidosis, see Ketoacidosis: DKA, AKA & Starvation",
+        name: "Ketoacidosis in the ED: DKA, Alcoholic & Starvation",
+        description: "Diabetic ketoacidosis in adults from the JBDS guideline (diagnosis, severity, fluids, fixed-rate insulin, potassium, monitoring), with euglycaemic DKA and SGLT2 inhibitors, alcoholic ketoacidosis and starvation ketosis",
         category: "Education & Advisory",
         group: "Acid–base, metabolic & drugs",
-        tags: ["DKA", "diabetes", "endocrine", "ketones", "acid-base", "insulin", "JBDS"],
+        tags: ["DKA", "diabetes", "endocrine", "ketones", "ketoacidosis", "acid-base", "insulin", "JBDS", "alcoholic ketoacidosis", "euglycaemic DKA", "SGLT2", "starvation"],
         url: "https://wmebemdka.netlify.app",
         featured: false,
         icon: "guidelines",
         screenshot: "screenshots/dka.png"
-    },
-    {
-        id: "ketoacidosis",
-        name: "Ketoacidosis: DKA, AKA & Starvation",
-        description: "Compares the causes of ketoacidosis (diabetic, alcoholic, starvation and euglycaemic DKA) and how ketones are measured. For DKA management in depth, see DKA: Pathophysiology & ED Management",
-        category: "Education & Advisory",
-        group: "Acid–base, metabolic & drugs",
-        tags: ["ketones", "ketoacidosis", "acid-base", "endocrine", "DKA", "alcoholic ketoacidosis", "euglycaemic DKA", "SGLT2"],
-        url: "https://wmebemketones.netlify.app",
-        featured: false,
-        icon: "guidelines",
-        screenshot: "screenshots/ketoacidosis.png"
     },
     {
         id: "lactate",
