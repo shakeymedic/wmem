@@ -318,7 +318,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 26 (21 Aug 2026)",
     htmlPath: "/newsletters/em/issue-26.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 26", driveId: "11K54Ab3l-Y3BX16TfBfaCZ6NuwVjyJho", audioId: "1a5RGqICEg_x8_EIGIw_9p-gDU10DpKKk" }
+      { title: "EM Evidence Rundown — Issue 26", driveId: "1UHIkouvSKgZ5FjXB4O0sDxzQwjZZPghl", audioId: "1a5RGqICEg_x8_EIGIw_9p-gDU10DpKKk" }
     ]
   },
   {
