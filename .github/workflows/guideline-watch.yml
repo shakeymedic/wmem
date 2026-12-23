@@ -1,0 +1,82 @@
+name: Guideline watch
+
+# Daily check of NICE, RCUK, RCEM, JBDS and other UK guidance pages for new or
+# changed guidance. Each day's findings are kept on the guideline-watch-state
+# branch; on Mondays every NICE guideline cited by an RCEM Revision question is
+# checked too, and a GitHub issue lists what was found that week and which tools
+# and questions it may affect. A week with nothing relevant opens no issue.
+# See guideline-watch/README.md.
+on:
+  schedule:
+    - cron: "17 5 * * *"   # every day 05:17 UTC
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Write the report and open an issue now, instead of waiting for Monday"
+        type: boolean
+        default: false
+      full:
+        description: "Also check every NICE guideline cited by a question"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: guideline-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      STATE_BRANCH: guideline-watch-state
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Get the saved state
+        run: |
+          rm -rf /tmp/state
+          if git ls-remote --exit-code --heads origin "$STATE_BRANCH" >/dev/null; then
+            git clone --quiet --depth 30 --branch "$STATE_BRANCH" \
+              "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/state
+          else
+            mkdir -p /tmp/state && git -C /tmp/state init --quiet && git -C /tmp/state checkout --quiet -b "$STATE_BRANCH"
+            git -C /tmp/state remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+
+      - name: Check the sources
+        run: |
+          ARGS=""
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.full }}" = "true" ]; then ARGS="--full"; fi
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.publish }}" = "true" ]; then ARGS="$ARGS --publish"; fi
+          python3 -u guideline-watch/watch.py --state /tmp/state/state.json --report /tmp/report.md $ARGS
+          cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save the state
+        run: |
+          cd /tmp/state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          cp /tmp/report.md last-report.md
+          git add state.json last-report.md
+          if ! git diff --cached --quiet; then
+            git commit --quiet -m "Guideline watch run $(date -u +%F) [skip netlify] [skip ci]"
+            git push --quiet origin "HEAD:${STATE_BRANCH}"
+          fi
+
+      - name: Open an issue if anything may matter
+        run: |
+          if [ "$(jq -r .has_news /tmp/report.json)" != "true" ]; then
+            echo "Nothing to send."; exit 0
+          fi
+          gh label create guideline-watch --color 1D76DB \
+            --description "Found by the daily guideline watch" 2>/dev/null || true
+          # GitHub limits an issue body to 65,536 characters
+          python3 -c "import sys; t=open('/tmp/report.md').read(); print(t if len(t) < 64000 else t[:63000] + '\n\n(Cut short: the full report is last-report.md on the guideline-watch-state branch.)')" > /tmp/body.md
+          gh issue create --title "$(jq -r .title /tmp/report.json)" --body-file /tmp/body.md \
+            --label guideline-watch --assignee shakeymedic

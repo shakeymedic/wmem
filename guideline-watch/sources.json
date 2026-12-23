@@ -1,0 +1,559 @@
+{
+  "_about": "Sources for the guideline watch. Kinds: nice (one NICE page per code; 'daily' codes are checked every run, every code cited by an RCEM Revision question is checked on the weekly full run), nice_list (a NICE listing page; new or re-dated entries are reported), links (a page whose document links are compared run to run; 'match' is a regular expression a link must match), govuk (GOV.UK content API, public_updated_at), govuk_search (GOV.UK search API, new results), text_date (a date found on a page by 'pattern'). 'tools' are tool ids from tools.js; 'topics' are ids from topics.json. Edit freely; a new source is recorded silently on its first run and reported from then on.",
+  "nice": {
+    "daily": {
+      "NG258": [
+        "bhh-handover",
+        "em-simulator",
+        "frcem-revision",
+        "triage-app"
+      ],
+      "NG253": [
+        "abc-sepsis",
+        "bhh-handover",
+        "em-simulator",
+        "frcem-revision",
+        "qip-assist",
+        "triage-app"
+      ],
+      "NG254": [
+        "bhh-handover",
+        "em-simulator",
+        "frcem-revision",
+        "paeds-guidelines",
+        "triage-app"
+      ],
+      "NG255": [
+        "em-obstetrics",
+        "em-simulator",
+        "frcem-revision",
+        "obs-gynae-emergencies",
+        "triage-app"
+      ],
+      "NG143": [
+        "bhh-handover",
+        "triage-app"
+      ],
+      "NG240": [
+        "bhh-handover"
+      ],
+      "CG151": [
+        "triage-app"
+      ],
+      "NG185": [
+        "em-simulator",
+        "frcem-revision"
+      ],
+      "CG95": [
+        "em-simulator",
+        "frcem-revision",
+        "triage-app"
+      ],
+      "NG128": [
+        "em-simulator",
+        "frcem-revision",
+        "triage-app"
+      ],
+      "NG232": [
+        "bhh-handover",
+        "head-injury",
+        "paeds-trauma-imaging",
+        "triage-app",
+        "ukro-scenario-builder"
+      ],
+      "NG196": [
+        "af-in-the-ed",
+        "risk-communication"
+      ],
+      "CG109": [
+        "tloc-tool",
+        "triage-app"
+      ],
+      "NG126": [
+        "em-obstetrics",
+        "obs-gynae-emergencies",
+        "triage-app"
+      ],
+      "NG133": [
+        "em-obstetrics",
+        "obs-gynae-emergencies",
+        "triage-app"
+      ],
+      "CG174": [
+        "fluid-sid"
+      ],
+      "NG217": [
+        "em-simulator",
+        "paed-first-seizure",
+        "triage-app"
+      ],
+      "NG158": [
+        "uhb-pe"
+      ],
+      "NG245": [
+        "frcem-revision",
+        "paed-wheeze",
+        "paeds-guidelines"
+      ],
+      "CG103": [
+        "delirium"
+      ],
+      "CG124": [
+        "triage-app"
+      ],
+      "CG143": [
+        "triage-app"
+      ],
+      "NG39": [
+        "major-trauma",
+        "mass-cas-handbook",
+        "ukro-scenario-builder"
+      ],
+      "CG187": [
+        "furosemide-adhf",
+        "niv-hamilton-t1"
+      ],
+      "NG41": [
+        "ukro-scenario-builder"
+      ],
+      "NG37": [
+        "ukro-scenario-builder"
+      ]
+    },
+    "note": "Every NICE code cited in questions-index.json is added on the weekly full run (Mondays)."
+  },
+  "sources": [
+    {
+      "id": "nice-published",
+      "kind": "nice_list",
+      "label": "NICE: latest published or updated guidance",
+      "url": "https://www.nice.org.uk/guidance/published"
+    },
+    {
+      "id": "nice-consultation",
+      "kind": "nice_list",
+      "label": "NICE: guidance out for consultation (drafts of future changes)",
+      "url": "https://www.nice.org.uk/guidance/inconsultation"
+    },
+    {
+      "id": "rcuk-2025-index",
+      "kind": "links",
+      "label": "RCUK 2025 Resuscitation Guidelines: chapter list",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines",
+      "match": "(professional-library/20[2-9][0-9]-resuscitation-guidelines/[a-z0-9-]+|\\.pdf)",
+      "topics": [
+        "cardiac-arrest"
+      ],
+      "tools": [
+        "als-app",
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "rcuk-library",
+      "kind": "links",
+      "label": "RCUK professional library (new guideline sets)",
+      "url": "https://www.resus.org.uk/professional-library",
+      "match": "professional-library/[a-z0-9-]+$",
+      "topics": [
+        "cardiac-arrest"
+      ],
+      "tools": [
+        "als-app",
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "rcuk-adult-als",
+      "kind": "links",
+      "label": "RCUK adult ALS chapter (algorithms)",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines",
+      "match": "\\.pdf",
+      "topics": [
+        "cardiac-arrest",
+        "arrhythmia"
+      ],
+      "tools": [
+        "als-app",
+        "defib-sim",
+        "halo-qrh",
+        "em-simulator",
+        "frcem-revision",
+        "tloc-tool"
+      ]
+    },
+    {
+      "id": "rcuk-paeds",
+      "kind": "links",
+      "label": "RCUK paediatric chapter (PALS, drug chart, arrhythmia, BLS)",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines",
+      "match": "\\.pdf",
+      "topics": [
+        "paeds-resus"
+      ],
+      "tools": [
+        "paeds-halo-qrh",
+        "bhh-handover",
+        "als-app",
+        "em-simulator",
+        "frcem-revision",
+        "paeds-guidelines"
+      ]
+    },
+    {
+      "id": "rcuk-newborn",
+      "kind": "links",
+      "label": "RCUK newborn chapter (NLS, ARNI)",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/newborn-resuscitation-and-support-transition-infants-birth",
+      "match": "\\.pdf",
+      "topics": [
+        "newborn"
+      ],
+      "tools": [
+        "em-simulator",
+        "frcem-revision",
+        "als-app"
+      ]
+    },
+    {
+      "id": "rcuk-special",
+      "kind": "links",
+      "label": "RCUK special circumstances chapter",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines",
+      "match": "\\.pdf",
+      "topics": [
+        "cardiac-arrest"
+      ],
+      "tools": [
+        "major-trauma",
+        "hypothermia",
+        "obs-gynae-emergencies",
+        "em-obstetrics",
+        "halo-qrh",
+        "paeds-halo-qrh",
+        "als-app",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "rcuk-prc",
+      "kind": "links",
+      "label": "RCUK post-resuscitation care chapter",
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines",
+      "match": "\\.pdf",
+      "topics": [
+        "post-rosc"
+      ],
+      "tools": [
+        "rosc-management",
+        "als-app",
+        "em-simulator",
+        "frcem-revision",
+        "bhh-handover"
+      ]
+    },
+    {
+      "id": "rcuk-anaphylaxis",
+      "kind": "links",
+      "label": "RCUK emergency treatment of anaphylaxis",
+      "url": "https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment",
+      "match": "\\.pdf",
+      "topics": [
+        "anaphylaxis"
+      ],
+      "tools": [
+        "triage-app",
+        "bhh-handover",
+        "em-simulator",
+        "frcem-revision",
+        "paeds-halo-qrh"
+      ]
+    },
+    {
+      "id": "rcem-clinical",
+      "kind": "links",
+      "label": "RCEM clinical standards, best practice guidance and safety flashes",
+      "url": "https://rcem.ac.uk/clinical-standards-and-guidance/",
+      "match": "wp-content/uploads/.*\\.pdf",
+      "exclude": "Favicon",
+      "tools": [
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "rcem-exam-regs",
+      "kind": "links",
+      "label": "RCEM exam regulations and policies",
+      "url": "https://rcem.ac.uk/exam-regulations-policies/",
+      "match": "wp-content/uploads/.*\\.pdf",
+      "topics": [
+        "exams"
+      ],
+      "tools": [
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "rcem-mrcem",
+      "kind": "links",
+      "label": "RCEM MRCEM exam packs",
+      "url": "https://rcem.ac.uk/mrcem-exams/",
+      "match": "wp-content/uploads/.*\\.pdf",
+      "topics": [
+        "exams"
+      ],
+      "tools": [
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "rcem-frcem",
+      "kind": "links",
+      "label": "RCEM FRCEM exam packs",
+      "url": "https://rcem.ac.uk/frcem-exams/",
+      "match": "wp-content/uploads/.*\\.pdf",
+      "topics": [
+        "exams"
+      ],
+      "tools": [
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "jbds-abcd",
+      "kind": "links",
+      "label": "JBDS inpatient care group (abcd.care, JBDS's own site)",
+      "url": "https://abcd.care/joint-british-diabetes-societies-jbds-inpatient-care-group",
+      "match": "\\.pdf",
+      "topics": [
+        "dka"
+      ],
+      "tools": [
+        "dka",
+        "ketoacidosis",
+        "triage-app",
+        "bhh-handover"
+      ],
+      "expect_blocked": true
+    },
+    {
+      "id": "jbds-diabetes-uk",
+      "kind": "links",
+      "label": "JBDS documents (Diabetes UK copy; may lag JBDS's own site)",
+      "url": "https://www.diabetes.org.uk/for-professionals/improving-care/good-practice/inpatient-and-hospital-care/joint-british-diabetes-society-for-inpatient-care",
+      "match": "\\.pdf",
+      "topics": [
+        "dka"
+      ],
+      "tools": [
+        "dka",
+        "ketoacidosis",
+        "triage-app",
+        "bhh-handover"
+      ]
+    },
+    {
+      "id": "bsped-dka",
+      "kind": "links",
+      "label": "BSPED paediatric DKA guideline",
+      "url": "https://www.bsped.org.uk/clinical-resources/bsped-dka-guidelines/",
+      "match": "\\.pdf|guideline",
+      "topics": [
+        "dka"
+      ],
+      "tools": [
+        "dka",
+        "ketoacidosis",
+        "paeds-guidelines",
+        "triage-app"
+      ],
+      "expect_blocked": true
+    },
+    {
+      "id": "das",
+      "kind": "links",
+      "label": "Difficult Airway Society guidelines",
+      "url": "https://das.uk.com/guidelines/",
+      "match": "das\\.uk\\.com/(guidelines/[a-z0-9_-]+|.*\\.pdf)",
+      "topics": [
+        "airway"
+      ],
+      "tools": [
+        "rsi-tool",
+        "halo-qrh",
+        "paeds-halo-qrh",
+        "em-simulator",
+        "bhh-handover"
+      ]
+    },
+    {
+      "id": "bts",
+      "kind": "links",
+      "label": "British Thoracic Society guidelines and clinical statements",
+      "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/",
+      "match": "clinical-resources/(guidelines|clinical-statements)/[a-z0-9-]+/?$",
+      "topics": [
+        "copd-niv",
+        "asthma",
+        "pneumothorax"
+      ],
+      "tools": [
+        "niv-hamilton-t1",
+        "halo-qrh",
+        "paed-wheeze",
+        "bhh-handover",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "rcog-gtg",
+      "kind": "links",
+      "label": "RCOG Green-top Guidelines",
+      "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/",
+      "match": "green-top-guidelines/[a-z0-9-]+",
+      "topics": [
+        "obstetrics"
+      ],
+      "tools": [
+        "obs-gynae-emergencies",
+        "em-obstetrics",
+        "antiemetics",
+        "paeds-halo-qrh"
+      ]
+    },
+    {
+      "id": "rcr-paeds-trauma",
+      "kind": "links",
+      "label": "RCR paediatric trauma radiology guidance",
+      "url": "https://www.rcr.ac.uk/our-services/all-our-publications/clinical-radiology-publications/paediatric-trauma-protocols/",
+      "match": "\\.pdf",
+      "topics": [
+        "paeds-trauma"
+      ],
+      "tools": [
+        "paeds-trauma-imaging",
+        "ct-risk"
+      ]
+    },
+    {
+      "id": "pip",
+      "kind": "links",
+      "label": "Partners in Paediatrics guidelines",
+      "url": "https://www.partnersinpaediatrics.org/",
+      "match": "\\.pdf|guideline",
+      "tools": [
+        "paeds-guidelines",
+        "paed-wheeze",
+        "paed-first-seizure",
+        "paed-mental-health"
+      ]
+    },
+    {
+      "id": "sps-iv-paracetamol",
+      "kind": "text_date",
+      "label": "SPS: prescribing IV paracetamol safely",
+      "url": "https://www.sps.nhs.uk/articles/prescribing-and-administering-intravenous-paracetamol-safely/",
+      "pattern": "Last updated[^0-9]{0,40}(\\d{1,2} \\w+ \\d{4})",
+      "topics": [
+        "tox"
+      ],
+      "tools": [
+        "em-simulator",
+        "frcem-revision",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "dvla",
+      "kind": "govuk",
+      "label": "DVLA: Assessing fitness to drive",
+      "path": "guidance/assessing-fitness-to-drive-a-guide-for-medical-professionals",
+      "topics": [
+        "driving"
+      ],
+      "tools": [
+        "dvla-guide",
+        "dvla-poster",
+        "confidentiality",
+        "visual-acuity",
+        "tloc-tool"
+      ]
+    },
+    {
+      "id": "ukhsa-tetanus",
+      "kind": "govuk",
+      "label": "UKHSA tetanus advice for health professionals",
+      "path": "government/publications/tetanus-advice-for-health-professionals",
+      "topics": [
+        "bites-wounds"
+      ],
+      "tools": [
+        "dog-bites",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "ukhsa-rabies",
+      "kind": "govuk",
+      "label": "UKHSA rabies post-exposure treatment",
+      "path": "government/publications/rabies-post-exposure-prophylaxis-management-guidelines",
+      "topics": [
+        "bites-wounds"
+      ],
+      "tools": [
+        "dog-bites"
+      ]
+    },
+    {
+      "id": "green-book",
+      "kind": "govuk",
+      "label": "UKHSA Green Book (immunisation)",
+      "path": "government/collections/immunisation-against-infectious-disease-the-green-book",
+      "tools": [
+        "dog-bites",
+        "consultant-ai"
+      ]
+    },
+    {
+      "id": "stats19",
+      "kind": "govuk",
+      "label": "DfT road casualty statistics (STATS19)",
+      "path": "government/collections/road-accidents-and-safety-statistics",
+      "tools": [
+        "cspine-truck-extrication",
+        "ukro-scenario-builder"
+      ]
+    },
+    {
+      "id": "mhra-dsu",
+      "kind": "govuk_search",
+      "label": "MHRA Drug Safety Update",
+      "url": "https://www.gov.uk/api/search.json?filter_format=drug_safety_update&order=-public_timestamp&count=20&fields=title,link,public_timestamp",
+      "topics": [
+        "medicines-safety"
+      ],
+      "tools": [
+        "antiemetics",
+        "triage-app",
+        "bhh-handover",
+        "paeds-guidelines",
+        "frcem-revision",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "mhra-alerts",
+      "kind": "govuk_search",
+      "label": "MHRA medical safety alerts",
+      "url": "https://www.gov.uk/api/search.json?filter_format=medical_safety_alert&order=-public_timestamp&count=20&fields=title,link,public_timestamp",
+      "topics": [
+        "medicines-safety"
+      ],
+      "tools": [
+        "triage-app",
+        "frcem-revision",
+        "em-simulator"
+      ]
+    }
+  ]
+}
