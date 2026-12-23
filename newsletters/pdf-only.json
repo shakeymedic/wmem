@@ -1,0 +1,7 @@
+{
+  "_note": "Issues listed here stay PDF-only on the website: scripts/build-issue-pages.py never builds a web page for them, never adds htmlPath to updates.js and never adds them to sitemap.xml, even when run with --all. Remove an entry to let its page be built. Jake chose PDF-only for the Spanish and French extrication translations on 18 Nov 2026 (no web pages, no audio).",
+  "driveIds": {
+    "17gISHAuV588IY5B0sLv64qs9yWMXIkTU": "Extrication Evidence Rundown, Special Edition, Spanish translation (PDF only, Jake 18 Nov 2026)",
+    "1D31r3SJMaGZ57wPhHjE6qZefJvbGgO83": "Extrication Evidence Rundown, Special Edition, French translation (PDF only, Jake 18 Nov 2026)"
+  }
+}
