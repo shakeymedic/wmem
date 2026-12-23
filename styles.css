@@ -2918,6 +2918,38 @@ html.dark-mode .tool-group-count {
     line-height: 1.6;
 }
 
+/* Dated correction or retraction notice at the top of a corrected issue */
+.issue-correction {
+    margin: 1rem 0;
+    padding: 0.875rem 1rem;
+    border: 1px solid #b91c1c;
+    border-left-width: 5px;
+    border-radius: 0.375rem;
+    background-color: #fef2f2;
+    color: #1f2937;
+    font-size: 0.938rem;
+    line-height: 1.6;
+}
+
+.issue-correction p {
+    margin: 0 0 0.5rem;
+}
+
+.issue-correction ul {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.issue-correction li {
+    margin-bottom: 0.375rem;
+}
+
+html.dark-mode .issue-correction {
+    border-color: #f87171;
+    background-color: #3b1212;
+    color: #f3f4f6;
+}
+
 .issue-text {
     color: var(--text-primary);
     line-height: 1.7;
