@@ -1,0 +1,607 @@
+{
+  "_about": "Topic vocabulary for the guideline watch. Each topic has a case-insensitive regular expression (matched against the title of a new or changed guideline, and used to tag RCEM Revision questions) and the tool ids (as in tools.js) that cover it. Edit freely: add a topic, widen a pattern, or add a tool id. After changing patterns, rebuild questions-index.json (see README).",
+  "topics": [
+    {
+      "id": "cardiac-arrest",
+      "label": "Cardiac arrest and ALS",
+      "pattern": "cardiac arrest|advanced life support|\\bALS\\b|resuscitation guideline|\\bCPR\\b|defibrillat",
+      "tools": [
+        "als-app",
+        "defib-sim",
+        "halo-qrh",
+        "em-simulator",
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "post-rosc",
+      "label": "Post-resuscitation care",
+      "pattern": "post[- ]resuscitation|\\bROSC\\b|neuroprognost|targeted temperature",
+      "tools": [
+        "rosc-management",
+        "als-app",
+        "em-simulator",
+        "bhh-handover"
+      ]
+    },
+    {
+      "id": "paeds-resus",
+      "label": "Paediatric resuscitation",
+      "pattern": "paediatric (advanced|basic) life support|paediatric resuscitation|\\bPALS\\b|\\bEPALS\\b",
+      "tools": [
+        "paeds-halo-qrh",
+        "als-app",
+        "em-simulator",
+        "bhh-handover"
+      ]
+    },
+    {
+      "id": "newborn",
+      "label": "Newborn life support",
+      "pattern": "newborn|neonat|\\bNLS\\b",
+      "tools": [
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "arrhythmia",
+      "label": "Arrhythmias",
+      "pattern": "tachyarrhythm|bradyarrhythm|tachycardia|bradycardia|arrhythmi|cardiover",
+      "tools": [
+        "defib-sim",
+        "halo-qrh",
+        "als-app",
+        "em-simulator",
+        "tloc-tool"
+      ]
+    },
+    {
+      "id": "af",
+      "label": "Atrial fibrillation",
+      "pattern": "atrial fibrillation|\\bAF\\b",
+      "tools": [
+        "af-in-the-ed",
+        "risk-communication"
+      ]
+    },
+    {
+      "id": "acs",
+      "label": "Chest pain and ACS",
+      "pattern": "acute coronary|myocardial infarction|\\bSTEMI\\b|\\bNSTEMI\\b|chest pain|angina|troponin",
+      "tools": [
+        "omi-stemi",
+        "triage-app",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "heart-failure",
+      "label": "Heart failure",
+      "pattern": "heart failure",
+      "tools": [
+        "furosemide-adhf",
+        "niv-hamilton-t1"
+      ]
+    },
+    {
+      "id": "aortic",
+      "label": "Aortic dissection and aneurysm",
+      "pattern": "aortic dissection|aortic aneurysm|\\bAAA\\b",
+      "tools": [
+        "aortic-dissection"
+      ]
+    },
+    {
+      "id": "syncope",
+      "label": "Syncope and TLOC",
+      "pattern": "syncope|loss of consciousness|\\bTLOC\\b|blackout",
+      "tools": [
+        "tloc-tool",
+        "dvla-guide"
+      ]
+    },
+    {
+      "id": "vte",
+      "label": "VTE and PE",
+      "pattern": "venous thromboembolism|pulmonary embol|\\bVTE\\b|deep vein thrombosis|\\bDVT\\b|anticoagula",
+      "tools": [
+        "uhb-pe"
+      ]
+    },
+    {
+      "id": "stroke",
+      "label": "Stroke and TIA",
+      "pattern": "stroke|transient ischaemic|\\bTIA\\b|thrombectomy|thrombolysis",
+      "tools": [
+        "triage-app",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "sah-headache",
+      "label": "Headache and subarachnoid haemorrhage",
+      "pattern": "subarachnoid|headache|subdural",
+      "tools": [
+        "triage-app"
+      ]
+    },
+    {
+      "id": "seizure",
+      "label": "Seizures and epilepsy",
+      "pattern": "seizure|epileps|status epilepticus|convuls",
+      "tools": [
+        "paed-first-seizure",
+        "triage-app",
+        "em-simulator",
+        "dvla-guide"
+      ]
+    },
+    {
+      "id": "head-injury",
+      "label": "Head injury",
+      "pattern": "head injur|traumatic brain|\\bTBI\\b|concussion",
+      "tools": [
+        "head-injury",
+        "paeds-trauma-imaging",
+        "ct-risk",
+        "triage-app",
+        "bhh-handover",
+        "ukro-scenario-builder",
+        "ketamine-propofol-tbi",
+        "mannitol-hts",
+        "neurocardiac-axis"
+      ]
+    },
+    {
+      "id": "major-trauma",
+      "label": "Major trauma",
+      "pattern": "major trauma|polytrauma|haemorrhag|traumatic cardiac arrest|trauma team|tranexamic|\\bTXA\\b",
+      "tools": [
+        "major-trauma",
+        "trauma-briefing",
+        "mts-major-trauma",
+        "bhh-mhp",
+        "mass-cas-handbook",
+        "ukro-scenario-builder",
+        "teg-edu",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "spinal",
+      "label": "Spinal injury and back pain",
+      "pattern": "spinal injur|cervical spine|c-spine|spinal cord|cauda equina|back pain|extricat",
+      "tools": [
+        "ukro-scenario-builder",
+        "cspine-truck-extrication",
+        "back-pain-proforma",
+        "major-trauma"
+      ]
+    },
+    {
+      "id": "fractures",
+      "label": "Fractures and orthopaedics",
+      "pattern": "fracture|dislocation|hip fracture|open fracture",
+      "tools": [
+        "ukro-scenario-builder",
+        "espb-rib-fractures",
+        "colles-nerve-blocks",
+        "regional-anaesthesia",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "paeds-trauma",
+      "label": "Paediatric trauma imaging",
+      "pattern": "paediatric trauma|non-accidental|child protection|safeguarding",
+      "tools": [
+        "paeds-trauma-imaging",
+        "ct-risk",
+        "paed-mental-health"
+      ]
+    },
+    {
+      "id": "major-incident",
+      "label": "Major incidents",
+      "pattern": "major incident|mass casualt|triage sieve|\\bMITT\\b|\\bTST\\b|\\bCBRN\\b",
+      "tools": [
+        "major-incident-triage",
+        "mass-casualty-triage",
+        "mass-cas-handbook",
+        "incident-game"
+      ]
+    },
+    {
+      "id": "sepsis",
+      "label": "Sepsis",
+      "pattern": "sepsis|septic|neutropeni",
+      "tools": [
+        "triage-app",
+        "abc-sepsis",
+        "andromeda-shock-2",
+        "lactate",
+        "bhh-handover",
+        "qip-assist",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "meningitis",
+      "label": "Meningitis and meningococcal disease",
+      "pattern": "meningit|meningococc|encephalit",
+      "tools": [
+        "paeds-rashes",
+        "bhh-handover",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "fever-child",
+      "label": "Fever and rashes in children",
+      "pattern": "fever in under|feverish|kawasaki|\\brash|scarlet fever|measles|chickenpox|varicella",
+      "tools": [
+        "paeds-rashes",
+        "triage-app",
+        "paeds-guidelines"
+      ]
+    },
+    {
+      "id": "bronchiolitis",
+      "label": "Bronchiolitis and croup",
+      "pattern": "bronchiolitis|croup",
+      "tools": [
+        "paeds-guidelines",
+        "paed-wheeze"
+      ]
+    },
+    {
+      "id": "asthma",
+      "label": "Asthma and wheeze",
+      "pattern": "asthma|wheez",
+      "tools": [
+        "paed-wheeze",
+        "paeds-guidelines",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "copd-niv",
+      "label": "COPD, oxygen and NIV",
+      "pattern": "\\bCOPD\\b|chronic obstructive|non-invasive ventilation|\\bNIV\\b|oxygen therapy|emergency oxygen",
+      "tools": [
+        "niv-hamilton-t1",
+        "halo-qrh",
+        "vq-mismatch"
+      ]
+    },
+    {
+      "id": "pneumonia",
+      "label": "Pneumonia and respiratory infection",
+      "pattern": "pneumonia|respiratory tract infection|influenza|covid",
+      "tools": [
+        "triage-app"
+      ]
+    },
+    {
+      "id": "pneumothorax",
+      "label": "Pneumothorax and pleural disease",
+      "pattern": "pneumothorax|pleural|chest drain",
+      "tools": [
+        "halo-qrh",
+        "paeds-halo-qrh"
+      ]
+    },
+    {
+      "id": "airway",
+      "label": "Airway and RSI",
+      "pattern": "intubation|airway|\\bRSI\\b|rapid sequence|tracheostomy|laryngectomy|front of neck",
+      "tools": [
+        "rsi-tool",
+        "halo-qrh",
+        "paeds-halo-qrh",
+        "em-simulator",
+        "ketamine-propofol-tbi"
+      ]
+    },
+    {
+      "id": "sedation",
+      "label": "Procedural sedation",
+      "pattern": "procedural sedation|sedation|ketamine|propofol",
+      "tools": [
+        "sedation",
+        "sedation-edu",
+        "sedation-agitated"
+      ]
+    },
+    {
+      "id": "abd",
+      "label": "Agitation and acute behavioural disturbance",
+      "pattern": "behavioural disturbance|agitat|rapid tranquil|violence and aggression|restrain",
+      "tools": [
+        "sedation-agitated"
+      ]
+    },
+    {
+      "id": "mental-health",
+      "label": "Mental health and self-harm",
+      "pattern": "self-harm|self harm|suicid|mental health|section 136|psychosis|eating disorder|mental capacity|deprivation of liberty|\\bDoLS\\b",
+      "tools": [
+        "paed-mental-health",
+        "confidentiality",
+        "box-breathing"
+      ]
+    },
+    {
+      "id": "regional",
+      "label": "Regional anaesthesia and analgesia",
+      "pattern": "nerve block|regional anaesthesia|fascia iliaca|local anaesthetic|analgesi",
+      "tools": [
+        "regional-anaesthesia",
+        "espb-rib-fractures",
+        "colles-nerve-blocks"
+      ]
+    },
+    {
+      "id": "anaphylaxis",
+      "label": "Anaphylaxis and angioedema",
+      "pattern": "anaphyla|angioedema|allerg",
+      "tools": [
+        "triage-app",
+        "bhh-handover",
+        "em-simulator",
+        "paeds-halo-qrh"
+      ]
+    },
+    {
+      "id": "dka",
+      "label": "DKA, HHS and diabetes emergencies",
+      "pattern": "ketoacidosis|\\bDKA\\b|hyperosmolar|\\bHHS\\b|hypoglycaem|diabet|insulin|SGLT2",
+      "tools": [
+        "dka",
+        "ketoacidosis",
+        "triage-app",
+        "bhh-handover",
+        "paeds-guidelines"
+      ]
+    },
+    {
+      "id": "electrolytes",
+      "label": "Electrolytes and fluids",
+      "pattern": "hyponatraemi|hyperkalaemi|hypokalaemi|hypercalcaemi|electrolyte|intravenous fluid|IV fluid|fluid therapy",
+      "tools": [
+        "hyponatraemia",
+        "fluid-sid",
+        "lactate"
+      ]
+    },
+    {
+      "id": "aki",
+      "label": "Acute kidney injury",
+      "pattern": "acute kidney|\\bAKI\\b|\\brenal\\b",
+      "tools": [
+        "triage-app"
+      ]
+    },
+    {
+      "id": "gi-bleed",
+      "label": "GI bleeding and transfusion",
+      "pattern": "gastrointestinal bleed|upper GI|variceal|blood transfusion|major haemorrhage|anticoagulant reversal|andexanet",
+      "tools": [
+        "bhh-mhp",
+        "teg-edu",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "abdo",
+      "label": "Acute abdomen and pancreatitis",
+      "pattern": "pancreatitis|appendicitis|abdominal pain|bowel obstruction|cholecyst|gallstone",
+      "tools": [
+        "triage-app"
+      ]
+    },
+    {
+      "id": "liver-alcohol",
+      "label": "Alcohol and liver",
+      "pattern": "alcohol|cirrhosis|liver disease|wernicke",
+      "tools": [
+        "ketoacidosis",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "tox",
+      "label": "Poisoning and overdose",
+      "pattern": "poison|overdose|paracetamol|toxicity|antidote|acetylcysteine|carbon monoxide",
+      "tools": [
+        "triage-app",
+        "em-simulator",
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "antiemetics",
+      "label": "Nausea and vomiting",
+      "pattern": "nausea|vomiting|antiemetic|hyperemesis",
+      "tools": [
+        "antiemetics"
+      ]
+    },
+    {
+      "id": "obstetrics",
+      "label": "Obstetric emergencies",
+      "pattern": "pregnan|obstetric|postpartum|eclampsia|pre-eclampsia|labour|birth|maternal|caesarean|placent|miscarriage|ectopic",
+      "tools": [
+        "em-obstetrics",
+        "obs-gynae-emergencies",
+        "triage-app",
+        "em-simulator"
+      ]
+    },
+    {
+      "id": "gynae",
+      "label": "Gynaecology",
+      "pattern": "gynaecolog|ovarian|vaginal bleed|pelvic inflammatory|sexual assault|rape|contracepti",
+      "tools": [
+        "obs-gynae-emergencies"
+      ]
+    },
+    {
+      "id": "sickle",
+      "label": "Sickle cell and haematology",
+      "pattern": "sickle|haemophilia|thrombocytopeni|haematolog",
+      "tools": [
+        "triage-app",
+        "teg-edu"
+      ]
+    },
+    {
+      "id": "oncology",
+      "label": "Oncology emergencies",
+      "pattern": "spinal cord compression|\\bMSCC\\b|neutropenic|oncolog|cancer",
+      "tools": [
+        "triage-app"
+      ]
+    },
+    {
+      "id": "delirium-older",
+      "label": "Delirium and older people",
+      "pattern": "delirium|frailty|older people|falls|dementia",
+      "tools": [
+        "delirium",
+        "nursing-notes"
+      ]
+    },
+    {
+      "id": "eyes",
+      "label": "Eye emergencies",
+      "pattern": "visual acuity|\\beyes?\\b|ophthalm|\\bvision\\b",
+      "tools": [
+        "visual-acuity",
+        "dvla-guide"
+      ]
+    },
+    {
+      "id": "joint",
+      "label": "Hot joint and limping child",
+      "pattern": "septic arthritis|hot joint|\\blimp|osteomyelitis|\\bgout\\b",
+      "tools": [
+        "hot-joint",
+        "limping-child"
+      ]
+    },
+    {
+      "id": "bites-wounds",
+      "label": "Bites, wounds, tetanus and rabies",
+      "pattern": "dog bite|\\bbites?\\b|tetanus|rabies|wound|\\bburns?\\b",
+      "tools": [
+        "dog-bites",
+        "triage-app"
+      ]
+    },
+    {
+      "id": "environmental",
+      "label": "Hypothermia, heat and drowning",
+      "pattern": "hypothermi|heat stroke|heat-related|hyperthermi|drowning|cold water",
+      "tools": [
+        "hypothermia",
+        "heat-illness"
+      ]
+    },
+    {
+      "id": "news2",
+      "label": "Early warning scores and deterioration",
+      "pattern": "NEWS2|early warning|deteriorat|acutely ill",
+      "tools": [
+        "triage-app",
+        "nursing-notes",
+        "bhh-handover",
+        "qip-assist",
+        "niv-hamilton-t1",
+        "mts-major-trauma"
+      ]
+    },
+    {
+      "id": "ipc",
+      "label": "Infection prevention and control",
+      "pattern": "infection prevention|infection control|isolation|side room|\\bIPC\\b",
+      "tools": [
+        "uhb-side-room"
+      ]
+    },
+    {
+      "id": "driving",
+      "label": "Fitness to drive",
+      "pattern": "fitness to drive|\\bDVLA\\b|driving",
+      "tools": [
+        "dvla-guide",
+        "dvla-poster",
+        "confidentiality",
+        "visual-acuity",
+        "tloc-tool"
+      ]
+    },
+    {
+      "id": "confidentiality-law",
+      "label": "Confidentiality, consent and law",
+      "pattern": "confidential|consent|capacity|safeguarding|gun ?shot|knife",
+      "tools": [
+        "confidentiality"
+      ]
+    },
+    {
+      "id": "pocus",
+      "label": "Point-of-care ultrasound",
+      "pattern": "ultrasound|\\bPOCUS\\b|echocardiograph",
+      "tools": [
+        "pocus-guide",
+        "pericardiocentesis"
+      ]
+    },
+    {
+      "id": "crowding",
+      "label": "ED crowding and corridor care",
+      "pattern": "corridor care|crowding|temporary escalation|exit block|handover delay|ambulance handover",
+      "tools": [
+        "corridor-care-map",
+        "nursing-notes"
+      ]
+    },
+    {
+      "id": "workforce",
+      "label": "Rotas and workforce",
+      "pattern": "\\brotas?\\b|rostering|workforce|job plan|resident doctor|junior doctor",
+      "tools": [
+        "em-rota",
+        "wellness-hub"
+      ]
+    },
+    {
+      "id": "qi",
+      "label": "Quality improvement and audit",
+      "pattern": "quality improvement|audit|governance|\\bQIP\\b",
+      "tools": [
+        "qip-assist"
+      ]
+    },
+    {
+      "id": "exams",
+      "label": "RCEM exams and curriculum",
+      "pattern": "\\bMRCEM\\b|\\bFRCEM\\b|exam regulation|curriculum|\\bOSCE\\b|\\bSBA\\b",
+      "tools": [
+        "frcem-revision"
+      ]
+    },
+    {
+      "id": "medicines-safety",
+      "label": "Medicines safety",
+      "pattern": "drug safety|medicines safety|valproate|opioid|gabapentin|pregabalin|weight[- ]loss drug",
+      "tools": [
+        "triage-app",
+        "antiemetics",
+        "frcem-revision",
+        "em-simulator"
+      ]
+    }
+  ]
+}
