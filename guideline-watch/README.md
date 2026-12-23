@@ -26,7 +26,9 @@ which RCEM Revision questions each change may affect. It runs on GitHub Actions
   that **cite** that guideline by code (strong match, with ids), and a count of items
   that only **mention** the topic (loose match, often no change needed).
 - It also lists RCEM Revision items that still cite NICE guidance that NICE has since
-  replaced or withdrawn, whenever that list changes.
+  replaced or withdrawn, whenever that list changes. A code named only as the old
+  guideline ("NG253, which replaced NG51", "HTG552 (formerly DG40)") is not counted as a
+  citation; the index keeps such codes under `old`.
 
 Matching is by guideline code and keyword. It shows where to look, not what must
 change, and every clinical change still needs a clinician's sign-off.
