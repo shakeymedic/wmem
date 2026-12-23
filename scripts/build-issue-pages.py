@@ -8,6 +8,9 @@ Run it by hand (or from the newsletter pipeline) after an issue is added to upda
     python3 -I scripts/build-issue-pages.py --drive-id <id>  # one issue
     python3 -I scripts/build-issue-pages.py --all            # rebuild every page
 
+Issues listed in newsletters/pdf-only.json (by driveId) are always left as PDF-only and are never
+given a page, not even with --all or --drive-id.
+
 It downloads each PDF from Google Drive (the driveId in updates.js), pulls the text out in the
 order it was written, and writes newsletters/<series>/<slug>.html. Then it adds `htmlPath` to the
 issue in updates.js and the page to sitemap.xml. The pages are plain static HTML and are committed;
@@ -1089,6 +1092,14 @@ def page_html(p, body, n_images):
 """
 
 
+def load_pdf_only():
+    """driveIds that must stay PDF-only (newsletters/pdf-only.json); empty if the file is absent."""
+    f = ROOT / "newsletters" / "pdf-only.json"
+    if not f.exists():
+        return set()
+    return set(json.loads(f.read_text(encoding="utf-8")).get("driveIds", {}))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--drive-id", action="append", help="only this issue (repeatable)")
@@ -1105,6 +1116,11 @@ def main():
     elif not args.all:
         pages = [p for p in pages if not p["existing"]]
     pages = [p for p in pages if p["drive_id"] not in args.skip]
+    pdf_only = load_pdf_only()
+    for p in pages:
+        if p["drive_id"] in pdf_only:
+            print(f"pdf-only  {p['title']} (listed in newsletters/pdf-only.json; no page built)")
+    pages = [p for p in pages if p["drive_id"] not in pdf_only]
 
     cache = Path(args.pdf_dir) if args.pdf_dir else Path(tempfile.mkdtemp(prefix="issue-pdfs-"))
     cache.mkdir(parents=True, exist_ok=True)

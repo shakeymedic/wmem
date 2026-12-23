@@ -34,6 +34,8 @@ python3 -I scripts/build-issue-pages.py
 
 With no options it builds a page for every issue that doesn't have one yet. It then adds `htmlPath` to that issue in `updates.js`, so the archive and the home page show a "Read on site →" link, and adds the page to `sitemap.xml`. Commit the new page with those two files.
 
+An issue that should stay PDF-only (no web page, no `htmlPath`, not in the sitemap) is listed by its `driveId` in `newsletters/pdf-only.json`; the script then always leaves it alone, even with `--all`. The Spanish and French extrication translations are listed there, because Jake chose PDF-only for them (18 Nov 2026).
+
 Other options: `--drive-id <id>` for one issue, `--all` to rebuild every page (after changing the page template, for example), `--preview <folder>` to try it without touching the site, and `--pdf-dir <folder>` to keep the downloaded PDFs.
 
 `htmlPath` goes on the entry when it has one PDF, and on each link when an entry holds several:
