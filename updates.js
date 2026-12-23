@@ -187,7 +187,7 @@ const updates = [
     label: "Issue 33 \u2014 EM Evidence Rundown",
     htmlPath: "/newsletters/em/issue-33.html",
     links: [
-      { title: "EM Evidence Rundown \u2014 Issue 33", driveId: "1NBNPlsQuQtMYuY4tpDgpjGTOV8YDpQgf", audioId: "1_iDS3cavpFjys9uRbx7C5kmpdjkp-WTX", audioBytes: 5131479, audioSeconds: 641 }
+      { title: "EM Evidence Rundown \u2014 Issue 33", driveId: "1NBNPlsQuQtMYuY4tpDgpjGTOV8YDpQgf" }
     ]
   },
   {
@@ -318,7 +318,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 26 (21 Aug 2026)",
     htmlPath: "/newsletters/em/issue-26.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 26", driveId: "1UHIkouvSKgZ5FjXB4O0sDxzQwjZZPghl", audioId: "1a5RGqICEg_x8_EIGIw_9p-gDU10DpKKk" }
+      { title: "EM Evidence Rundown — Issue 26", driveId: "1UHIkouvSKgZ5FjXB4O0sDxzQwjZZPghl" }
     ]
   },
   {
