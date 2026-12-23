@@ -366,7 +366,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 23 (31 Jul 2026)",
     htmlPath: "/newsletters/em/issue-23.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 23", driveId: "1hw8PIizNHMYEK92843VYMg4QQUL-P_W2" }
+      { title: "EM Evidence Rundown — Issue 23", driveId: "12XuLbE8T7adCGyxXmwQpnsSH75SAkOZR" }
     ]
   },
   {
