@@ -56,7 +56,10 @@ Netlify deploy. `netlify.toml` keeps this folder off the public site.
   (the first run with an empty state records a baseline and reports no changes).
 - **After new questions or stations are merged, or after editing `topics.json`:**
   `guideline-watch/tools/build-questions-index.sh /path/to/frcem-osce-prep`, then commit
-  `questions-index.json`. The frcem repo is private, so Actions can't rebuild it alone.
+  `questions-index.json`. The frcem repo is private, so Actions can't rebuild it alone,
+  unless the optional `FRCEM_DEPLOY_KEY` secret is set: then each run rebuilds the index
+  from the live question bank first (the key is a read-only deploy key on
+  `shakeymedic/frcem-osce-prep`; its private half is the secret in this repo).
 
 ## Known gaps
 
