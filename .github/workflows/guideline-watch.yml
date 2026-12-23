@@ -9,9 +9,6 @@ name: Guideline watch
 on:
   schedule:
     - cron: "17 5 * * *"   # every day 05:17 UTC
-  push:   # TEMPORARY: dry run on the PR branch to test reachability from GitHub; remove before merging
-    branches: [claude/project-thread-o7la1t]
-    paths: [guideline-watch/**, .github/workflows/guideline-watch.yml]
   workflow_dispatch:
     inputs:
       publish:
@@ -61,7 +58,6 @@ jobs:
           cat /tmp/report.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Save the state
-        if: github.event_name != 'push'
         run: |
           cd /tmp/state
           git config user.name "github-actions[bot]"
@@ -74,7 +70,6 @@ jobs:
           fi
 
       - name: Open an issue if anything may matter
-        if: github.event_name != 'push'
         run: |
           if [ "$(jq -r .has_news /tmp/report.json)" != "true" ]; then
             echo "Nothing to send."; exit 0
