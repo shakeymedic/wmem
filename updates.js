@@ -286,7 +286,7 @@ const updates = [
     label: "Major Trauma Evidence Rundown — Issue 6 (September 2026)",
     htmlPath: "/newsletters/trauma/issue-6.html",
     links: [
-      { title: "Major Trauma Evidence Rundown — Issue 6 (September 2026)", driveId: "1iCgaEgOrvyB8Qjyk3nu7w0OCMEW-fbN0" }
+      { title: "Major Trauma Evidence Rundown — Issue 6 (September 2026)", driveId: "1f76wBux8d7uyS5A7-IlJ60T4tzUGArK8" }
     ]
   },
   {
