@@ -508,7 +508,7 @@ const updates = [
     htmlPath: "/newsletters/phem/2026-06-01.html",
     tags: ["trauma", "resus", "airway", "phem", "blood", "safety"],
     links: [
-      { title: "PHEM Evidence Rundown — June 2026", driveId: "1rD57qAhQfUOehCJP_joaN5abYyA4C0ot" }
+      { title: "PHEM Evidence Rundown — June 2026", driveId: "1-IaoS0JBzVg3iOXMcPmdwSX1ILLMMd4w" }
     ]
   },
   {
