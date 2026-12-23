@@ -173,7 +173,7 @@ const tools = [
     {
         id: "paeds-rashes",
         name: "Rashes in the ED",
-        description: "Educational guide to rashes in adults and children for the ED: a step-by-step finder with example photos, 46 rash cards, the red-flag rashes that need action now, and notes on darker skin",
+        description: "Educational guide to rashes in adults and children for the ED: a step-by-step finder with example photos, 47 rash cards, the red-flag rashes that need action now, and notes on darker skin",
         category: "Bedside Aids",
         tags: ["rash", "dermatology", "paediatrics", "adults", "meningococcal", "Kawasaki", "SJS", "red flags", "photos", "skin"],
         url: "https://wmebemrash.netlify.app",
