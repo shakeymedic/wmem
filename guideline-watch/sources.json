@@ -14,6 +14,7 @@
         "em-simulator",
         "frcem-revision",
         "qip-assist",
+        "lactate",
         "triage-app"
       ],
       "NG254": [
@@ -27,7 +28,6 @@
         "em-obstetrics",
         "em-simulator",
         "frcem-revision",
-        "obs-gynae-emergencies",
         "triage-app"
       ],
       "NG143": [
@@ -71,12 +71,10 @@
       ],
       "NG126": [
         "em-obstetrics",
-        "obs-gynae-emergencies",
         "triage-app"
       ],
       "NG133": [
         "em-obstetrics",
-        "obs-gynae-emergencies",
         "triage-app"
       ],
       "CG174": [
@@ -227,7 +225,6 @@
       "tools": [
         "major-trauma",
         "hypothermia",
-        "obs-gynae-emergencies",
         "em-obstetrics",
         "halo-qrh",
         "paeds-halo-qrh",
@@ -330,7 +327,6 @@
       ],
       "tools": [
         "dka",
-        "ketoacidosis",
         "triage-app",
         "bhh-handover"
       ],
@@ -347,7 +343,6 @@
       ],
       "tools": [
         "dka",
-        "ketoacidosis",
         "triage-app",
         "bhh-handover"
       ]
@@ -363,7 +358,6 @@
       ],
       "tools": [
         "dka",
-        "ketoacidosis",
         "paeds-guidelines",
         "triage-app"
       ],
@@ -415,7 +409,6 @@
         "obstetrics"
       ],
       "tools": [
-        "obs-gynae-emergencies",
         "em-obstetrics",
         "antiemetics",
         "paeds-halo-qrh"

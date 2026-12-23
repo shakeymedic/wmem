@@ -358,7 +358,6 @@
       "pattern": "ketoacidosis|\\bDKA\\b|hyperosmolar|\\bHHS\\b|hypoglycaem|diabet|insulin|SGLT2",
       "tools": [
         "dka",
-        "ketoacidosis",
         "triage-app",
         "bhh-handover",
         "paeds-guidelines"
@@ -405,7 +404,7 @@
       "label": "Alcohol and liver",
       "pattern": "alcohol|cirrhosis|liver disease|wernicke",
       "tools": [
-        "ketoacidosis",
+        "dka",
         "triage-app"
       ]
     },
@@ -433,7 +432,6 @@
       "pattern": "pregnan|obstetric|postpartum|eclampsia|pre-eclampsia|labour|birth|maternal|caesarean|placent|miscarriage|ectopic",
       "tools": [
         "em-obstetrics",
-        "obs-gynae-emergencies",
         "triage-app",
         "em-simulator"
       ]
@@ -443,7 +441,7 @@
       "label": "Gynaecology",
       "pattern": "gynaecolog|ovarian|vaginal bleed|pelvic inflammatory|sexual assault|rape|contracepti",
       "tools": [
-        "obs-gynae-emergencies"
+        "em-obstetrics"
       ]
     },
     {
