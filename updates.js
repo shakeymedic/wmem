@@ -465,7 +465,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 18",
     htmlPath: "/newsletters/em/issue-18.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 18", driveId: "1fE0GAv7e5qf9ool7GPRVoJ9BK7FiitZ3", audioId: "19kqAgAZ0sTkakig11E8rkZJXqEpQikjT" }
+      { title: "EM Evidence Rundown — Issue 18", driveId: "1WbouI9fsOxVHo_qhtMRSoUmT5RJ53W2H" }
     ]
   },
   {
