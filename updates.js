@@ -482,7 +482,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-16.html",
     tags: ["sepsis", "stroke", "paeds", "safety", "measles", "defibrillation"],
     links: [
-      { title: "EM Evidence Rundown — Issue 16", driveId: "1rR5Y-54WWvjF7QKfDJXtij1xWZLsh8UB", audioId: "1Vv2BJI33cwI69RdKm_ZtBb3lzV_WXA9a" }
+      { title: "EM Evidence Rundown — Issue 16", driveId: "1_kj7oYt4v14O54BA3rG_xaWMKopb4Vyd" }
     ]
   },
   {
