@@ -744,18 +744,6 @@ const tools = [
         screenshot: "screenshots/head-injury.png"
     },
     {
-        id: "obs-gynae-emergencies",
-        name: "Obstetric & Gynae Emergencies",
-        description: "Quick reference and documentation tool for obstetric and gynaecological emergencies in the ED, from amniotic fluid embolism to shoulder dystocia",
-        category: "Education & Advisory",
-        group: "Trauma, environment & other presentations",
-        tags: ["obstetrics", "gynaecology", "emergencies", "PPH", "ectopic"],
-        url: "https://wmebemobsandgynae.netlify.app",
-        featured: false,
-        icon: "guidelines",
-        screenshot: "screenshots/obs-gynae.png"
-    },
-    {
         id: "heat-illness",
         name: "Heat-Related Illness",
         description: "Interactive guide to the diagnosis and management of heat illness and heat stroke in UK emergency departments",
