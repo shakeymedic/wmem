@@ -41,7 +41,7 @@ change, and every clinical change still needs a clinician's sign-off.
 | `sources.json` | The pages watched. Add a source by copying a similar entry |
 | `topics.json` | Topic keywords and the tool ids (from `tools.js`) each topic covers |
 | `questions-index.json` | For each RCEM Revision item: id, bank, label, NICE codes cited and topics matched. No question text |
-| `tools/build-questions-index.sh` | Rebuilds the index from a clone of `shakeymedic/frcem-osce-prep` |
+| `tools/fetch-questions-index.py` | Run at the start of each check: downloads the current index from `rcemrevision.com/guideline-index.json`, or keeps the committed copy if that fails |
 
 The state (what each source showed last time, and findings waiting for Monday's report)
 lives on the `guideline-watch-state` branch, so daily runs don't touch `main` or start a
@@ -54,12 +54,10 @@ Netlify deploy. `netlify.toml` keeps this folder off the public site.
   every cited NICE guideline.
 - **Locally:** `python3 guideline-watch/watch.py --state /tmp/state.json --report /tmp/report.md --full --publish`
   (the first run with an empty state records a baseline and reports no changes).
-- **After new questions or stations are merged, or after editing `topics.json`:**
-  `guideline-watch/tools/build-questions-index.sh /path/to/frcem-osce-prep`, then commit
-  `questions-index.json`. The frcem repo is private, so Actions can't rebuild it alone,
-  unless the optional `FRCEM_DEPLOY_KEY` secret is set: then each run rebuilds the index
-  from the live question bank first (the key is a read-only deploy key on
-  `shakeymedic/frcem-osce-prep`; its private half is the secret in this repo).
+- **After new questions or stations are merged:** nothing to do. RCEM Revision rebuilds
+  its index at each release (`scripts/guideline-index.ts` in `shakeymedic/frcem-osce-prep`).
+- **After editing `topics.json`:** copy it to `scripts/guideline-topics.json` in
+  `shakeymedic/frcem-osce-prep` too. The run prints a warning while the two differ.
 
 ## Known gaps
 
