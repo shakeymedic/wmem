@@ -49,29 +49,10 @@ jobs:
             git -C /tmp/state remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           fi
 
-      # Optional: if the FRCEM_DEPLOY_KEY secret exists (a read-only deploy key on the
-      # private shakeymedic/frcem-osce-prep repo), rebuild the question index from the
-      # live question bank before each run, so new questions are always included.
-      # Without the secret, the committed questions-index.json is used.
-      - name: Rebuild the question index from the live question bank
-        env:
-          FRCEM_DEPLOY_KEY: ${{ secrets.FRCEM_DEPLOY_KEY }}
-        run: |
-          if [ -z "$FRCEM_DEPLOY_KEY" ]; then
-            echo "No FRCEM_DEPLOY_KEY secret: using the committed question index."; exit 0
-          fi
-          install -m 700 -d ~/.ssh
-          printf '%s\n' "$FRCEM_DEPLOY_KEY" > ~/.ssh/frcem_key && chmod 600 ~/.ssh/frcem_key
-          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
-          if GIT_SSH_COMMAND="ssh -i ~/.ssh/frcem_key -o IdentitiesOnly=yes" \
-               git clone --quiet --depth 1 git@github.com:shakeymedic/frcem-osce-prep.git /tmp/frcem; then
-            guideline-watch/tools/build-questions-index.sh /tmp/frcem \
-              || echo "::warning::Question index rebuild failed; using the committed index."
-            # the build script only overwrites the index once the new one is complete
-          else
-            echo "::warning::Could not read frcem-osce-prep with the deploy key; using the committed index."
-          fi
-          rm -f ~/.ssh/frcem_key
+      # RCEM Revision publishes this index (no question text) with each release, so new
+      # questions are always included. If it can't be read, the committed copy is used.
+      - name: Get the live question index
+        run: python3 guideline-watch/tools/fetch-questions-index.py
 
       - name: Check the sources
         run: |
