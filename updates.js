@@ -242,11 +242,11 @@ const updates = [
   },
   {
     date: "29 Sep 2026",
-    label: "Q3 2026 — EM State of the Science (corrected edition, 2 Oct)",
+    label: "Q3 2026 — EM State of the Science (corrected edition, 23 Dec)",
     htmlPath: "/newsletters/quarterly/2026-q3-em.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "EM Evidence — Q3 2026 State of the Science", driveId: "1EwJ0Oc56jBZ23IZBOR6SundbA0EbuFRY" }
+      { title: "EM Evidence — Q3 2026 State of the Science", driveId: "1PFQZOHW0l4JklFbM-sWHdrv0wpVfic4Q" }
     ]
   },
   {
