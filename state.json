@@ -1,0 +1,2191 @@
+{
+ "last_published": "2026-12-23",
+ "last_run": "2026-12-23",
+ "last_run_full": "2026-12-23",
+ "nice": {
+  "CG100": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "02 June 2010",
+    "replaced": null,
+    "title": "Alcohol-use disorders: diagnosis and management of physical complications",
+    "updated": "12 April 2017",
+    "url": "https://www.nice.org.uk/guidance/cg100"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG102": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 June 2010",
+    "replaced": "This guideline has been updated and replaced by NICE guideline NG240",
+    "title": "Meningitis (bacterial) and meningococcal septicaemia in under 16s: recognition, diagnosis and management",
+    "updated": "01 February 2015",
+    "url": "https://www.nice.org.uk/guidance/cg102"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG103": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 July 2010",
+    "replaced": null,
+    "title": "Delirium: prevention, diagnosis and management in hospital and long-term care",
+    "updated": "18 January 2023",
+    "url": "https://www.nice.org.uk/guidance/cg103"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG109": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "25 August 2010",
+    "replaced": null,
+    "title": "Transient loss of consciousness ('blackouts') in over 16s",
+    "updated": "21 November 2023",
+    "url": "https://www.nice.org.uk/guidance/cg109"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG115": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 February 2011",
+    "replaced": null,
+    "title": "Alcohol-use disorders: diagnosis, assessment and management of harmful drinking (high-risk drinking) and alcohol dependence",
+    "updated": "21 October 2014",
+    "url": "https://www.nice.org.uk/guidance/cg115"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG124": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "22 June 2011",
+    "replaced": null,
+    "title": "Hip fracture: management",
+    "updated": "06 January 2023",
+    "url": "https://www.nice.org.uk/guidance/cg124"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG133": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 November 2011",
+    "replaced": "This guidance has been updated and replaced by NICE guideline NG225",
+    "title": "Self-harm in over 8s: long-term management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg133"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG134": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "14 December 2011",
+    "replaced": "This guideline has been updated and replaced by NICE guideline NG258",
+    "title": "Anaphylaxis: assessment and referral after emergency treatment",
+    "updated": "24 August 2020",
+    "url": "https://www.nice.org.uk/guidance/cg134"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG135": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 December 2011",
+    "replaced": null,
+    "title": "Organ donation for transplantation: improving donor identification and consent rates for deceased organ donation",
+    "updated": "21 December 2016",
+    "url": "https://www.nice.org.uk/guidance/cg135"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG137": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "11 January 2012",
+    "replaced": "This guidance has been updated and replaced by NICE guideline NG217",
+    "title": "Epilepsies: diagnosis and management",
+    "updated": "12 May 2021",
+    "url": "https://www.nice.org.uk/guidance/cg137"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG141": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "13 June 2012",
+    "replaced": null,
+    "title": "Acute upper gastrointestinal bleeding in over 16s: management",
+    "updated": "25 August 2016",
+    "url": "https://www.nice.org.uk/guidance/cg141"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG143": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 June 2012",
+    "replaced": null,
+    "title": "Sickle cell disease: managing acute painful episodes in hospital",
+    "updated": "22 September 2026",
+    "url": "https://www.nice.org.uk/guidance/cg143"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG150": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 September 2012",
+    "replaced": null,
+    "title": "Headaches in over 12s: diagnosis and management",
+    "updated": "03 June 2025",
+    "url": "https://www.nice.org.uk/guidance/cg150"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG151": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 September 2012",
+    "replaced": null,
+    "title": "Neutropenic sepsis: prevention and management in people with cancer",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg151"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG154": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 December 2012",
+    "replaced": "This guidance has been updated and replaced by NICE guideline NG126",
+    "title": "Ectopic pregnancy and miscarriage: diagnosis and initial management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg154"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG16": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 July 2004",
+    "replaced": "This guidance has been updated and replaced by NICE guideline NG225",
+    "title": "Self-harm in over 8s: short-term management and prevention of recurrence",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg16"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG161": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 June 2013",
+    "replaced": "This guideline has been updated and replaced by NICE guideline NG249",
+    "title": "Falls in older people: assessing risk and prevention",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg161"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG165": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 June 2013",
+    "replaced": null,
+    "title": "Hepatitis B (chronic): diagnosis and management",
+    "updated": "20 October 2017",
+    "url": "https://www.nice.org.uk/guidance/cg165"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG170": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 August 2013",
+    "replaced": null,
+    "title": "Autism spectrum disorder in under 19s: support and management",
+    "updated": "14 June 2021",
+    "url": "https://www.nice.org.uk/guidance/cg170"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG173": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "20 November 2013",
+    "replaced": null,
+    "title": "Neuropathic pain in adults: pharmacological management in non-specialist settings",
+    "updated": "22 September 2020",
+    "url": "https://www.nice.org.uk/guidance/cg173"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG174": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "10 December 2013",
+    "replaced": null,
+    "title": "Intravenous fluid therapy in adults in hospital",
+    "updated": "05 May 2017",
+    "url": "https://www.nice.org.uk/guidance/cg174"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG176": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "22 January 2014",
+    "replaced": "This guideline has been updated and replaced by the NICE guideline on head injury: assessment and management (NG232)",
+    "title": "Head injury: assessment and early management",
+    "updated": "13 September 2019",
+    "url": "https://www.nice.org.uk/guidance/cg176"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG178": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 February 2014",
+    "replaced": null,
+    "title": "Psychosis and schizophrenia in adults: prevention and management",
+    "updated": "04 September 2026",
+    "url": "https://www.nice.org.uk/guidance/cg178"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG185": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "24 September 2014",
+    "replaced": null,
+    "title": "Bipolar disorder: assessment and management",
+    "updated": "02 September 2025",
+    "url": "https://www.nice.org.uk/guidance/cg185"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG187": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "08 October 2014",
+    "replaced": null,
+    "title": "Acute heart failure: diagnosis and management",
+    "updated": "17 November 2021",
+    "url": "https://www.nice.org.uk/guidance/cg187"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG188": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "29 October 2014",
+    "replaced": null,
+    "title": "Gallstone disease: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg188"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG192": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "17 December 2014",
+    "replaced": null,
+    "title": "Antenatal and postnatal mental health: clinical management and service guidance",
+    "updated": "11 February 2020",
+    "url": "https://www.nice.org.uk/guidance/cg192"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG32": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "22 February 2006",
+    "replaced": null,
+    "title": "Nutrition support for adults: oral nutrition support, enteral tube feeding and parenteral nutrition",
+    "updated": "04 August 2017",
+    "url": "https://www.nice.org.uk/guidance/cg32"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG57": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 December 2007",
+    "replaced": null,
+    "title": "Atopic eczema in  under 12s: diagnosis and management",
+    "updated": "22 September 2025",
+    "url": "https://www.nice.org.uk/guidance/cg57"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG78": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 January 2009",
+    "replaced": null,
+    "title": "Borderline personality disorder: recognition and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg78"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG84": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "22 April 2009",
+    "replaced": null,
+    "title": "Diarrhoea and vomiting caused by gastroenteritis in under 5s: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/cg84"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG89": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "22 July 2009",
+    "replaced": null,
+    "title": "Child maltreatment: when to suspect maltreatment in under 18s",
+    "updated": "03 December 2025",
+    "url": "https://www.nice.org.uk/guidance/cg89"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG95": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "24 March 2010",
+    "replaced": null,
+    "title": "Recent-onset chest pain of suspected cardiac origin: assessment and diagnosis",
+    "updated": "30 November 2016",
+    "url": "https://www.nice.org.uk/guidance/cg95"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG97": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 May 2010",
+    "replaced": null,
+    "title": "Lower urinary tract symptoms in men: management",
+    "updated": "03 June 2015",
+    "url": "https://www.nice.org.uk/guidance/cg97"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG98": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 May 2010",
+    "replaced": null,
+    "title": "Jaundice in newborn babies under 28 days",
+    "updated": "31 October 2023",
+    "url": "https://www.nice.org.uk/guidance/cg98"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "CG99": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 May 2010",
+    "replaced": null,
+    "title": "Constipation in children and young people: diagnosis and management",
+    "updated": "13 July 2017",
+    "url": "https://www.nice.org.uk/guidance/cg99"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "DG40": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 August 2020",
+    "replaced": null,
+    "title": "High-sensitivity troponin tests for the early rule out of NSTEMI",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/dg40"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "HTG552": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 August 2020",
+    "replaced": null,
+    "title": "High-sensitivity troponin tests for the early rule out of NSTEMI",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/htg552"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "IPG323": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "16 December 2009",
+    "replaced": null,
+    "title": "Balloon catheter insertion for Bartholin's cyst or abscess",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ipg323"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG10": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 May 2015",
+    "replaced": null,
+    "title": "Violence and aggression: short-term management in mental health, health and community settings",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng10"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG104": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "05 September 2018",
+    "replaced": null,
+    "title": "Pancreatitis",
+    "updated": "16 December 2020",
+    "url": "https://www.nice.org.uk/guidance/ng104"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG106": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 September 2018",
+    "replaced": null,
+    "title": "Chronic heart failure in adults: diagnosis and management",
+    "updated": "03 September 2025",
+    "url": "https://www.nice.org.uk/guidance/ng106"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG109": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "31 October 2018",
+    "replaced": null,
+    "title": "Urinary tract infection (lower): antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng109"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG110": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "31 October 2018",
+    "replaced": null,
+    "title": "Prostatitis (acute): antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng110"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG111": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "31 October 2018",
+    "replaced": null,
+    "title": "Pyelonephritis (acute): antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng111"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG112": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "31 October 2018",
+    "replaced": null,
+    "title": "Urinary tract infection (recurrent): antimicrobial prescribing",
+    "updated": "12 December 2024",
+    "url": "https://www.nice.org.uk/guidance/ng112"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG113": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 November 2018",
+    "replaced": null,
+    "title": "Urinary tract infection (catheter-associated): antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng113"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG115": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "05 December 2018",
+    "replaced": null,
+    "title": "Chronic obstructive pulmonary disease in over 16s: diagnosis and management",
+    "updated": "26 July 2019",
+    "url": "https://www.nice.org.uk/guidance/ng115"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG117": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "18 December 2018",
+    "replaced": null,
+    "title": "Bronchiectasis (non-cystic fibrosis), acute exacerbation: antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng117"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG118": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "08 January 2019",
+    "replaced": null,
+    "title": "Renal and ureteric stones: assessment and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng118"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG12": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 June 2015",
+    "replaced": null,
+    "title": "Suspected cancer: recognition and referral",
+    "updated": "15 April 2026",
+    "url": "https://www.nice.org.uk/guidance/ng12"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG126": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "17 April 2019",
+    "replaced": null,
+    "title": "Ectopic pregnancy and miscarriage: diagnosis and initial management",
+    "updated": "17 June 2026",
+    "url": "https://www.nice.org.uk/guidance/ng126"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG127": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "01 May 2019",
+    "replaced": null,
+    "title": "Suspected neurological conditions: recognition and referral",
+    "updated": "02 October 2023",
+    "url": "https://www.nice.org.uk/guidance/ng127"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG128": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "01 May 2019",
+    "replaced": null,
+    "title": "Stroke and transient ischaemic attack in over 16s: diagnosis and initial management",
+    "updated": "13 April 2022",
+    "url": "https://www.nice.org.uk/guidance/ng128"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG130": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "03 May 2019",
+    "replaced": null,
+    "title": "Ulcerative colitis: management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng130"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG133": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "25 June 2019",
+    "replaced": null,
+    "title": "Hypertension in pregnancy: diagnosis and management",
+    "updated": "17 April 2023",
+    "url": "https://www.nice.org.uk/guidance/ng133"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG136": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 August 2019",
+    "replaced": null,
+    "title": "Hypertension in adults: diagnosis and management",
+    "updated": "26 February 2026",
+    "url": "https://www.nice.org.uk/guidance/ng136"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG138": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "16 September 2019",
+    "replaced": "This guideline has been updated and replaced by NICE's guideline on pneumonia in adults: diagnosis and management (NG250)",
+    "title": "Pneumonia (community-acquired): antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng138"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG141": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 September 2019",
+    "replaced": null,
+    "title": "Cellulitis and erysipelas: antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng141"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG143": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "07 November 2019",
+    "replaced": null,
+    "title": "Fever in under 5s: assessment and initial management",
+    "updated": "26 November 2021",
+    "url": "https://www.nice.org.uk/guidance/ng143"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG145": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "20 November 2019",
+    "replaced": null,
+    "title": "Thyroid disease: assessment and management",
+    "updated": "12 October 2023",
+    "url": "https://www.nice.org.uk/guidance/ng145"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG147": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 November 2019",
+    "replaced": null,
+    "title": "Diverticular disease: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng147"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG148": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "18 December 2019",
+    "replaced": null,
+    "title": "Acute kidney injury: prevention, detection and management",
+    "updated": "16 October 2024",
+    "url": "https://www.nice.org.uk/guidance/ng148"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG15": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "18 August 2015",
+    "replaced": null,
+    "title": "Antimicrobial stewardship: systems and processes for effective antimicrobial medicine use",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng15"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG153": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 February 2020",
+    "replaced": null,
+    "title": "Impetigo: antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng153"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG156": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 March 2020",
+    "replaced": null,
+    "title": "Abdominal aortic aneurysm: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng156"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG158": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 March 2020",
+    "replaced": null,
+    "title": "Venous thromboembolic diseases: diagnosis, management and thrombophilia testing",
+    "updated": "02 August 2023",
+    "url": "https://www.nice.org.uk/guidance/ng158"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG17": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 August 2015",
+    "replaced": null,
+    "title": "Type 1 diabetes in adults: diagnosis and management",
+    "updated": "17 August 2022",
+    "url": "https://www.nice.org.uk/guidance/ng17"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG18": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "01 August 2015",
+    "replaced": null,
+    "title": "Diabetes (type 1 and type 2) in children and young people: diagnosis and management",
+    "updated": "11 May 2023",
+    "url": "https://www.nice.org.uk/guidance/ng18"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG182": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "22 September 2020",
+    "replaced": null,
+    "title": "Insect bites and stings: antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng182"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG184": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "04 November 2020",
+    "replaced": null,
+    "title": "Human and animal bites: antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng184"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG185": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "18 November 2020",
+    "replaced": null,
+    "title": "Acute coronary syndromes",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng185"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG19": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 August 2015",
+    "replaced": null,
+    "title": "Diabetic foot problems: prevention and management",
+    "updated": "11 October 2019",
+    "url": "https://www.nice.org.uk/guidance/ng19"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG193": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "07 April 2021",
+    "replaced": null,
+    "title": "Chronic pain (primary and secondary) in over 16s: assessment of all chronic pain and management of chronic primary pain",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng193"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG195": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "20 April 2021",
+    "replaced": null,
+    "title": "Neonatal infection: antibiotics for prevention and treatment",
+    "updated": "13 May 2026",
+    "url": "https://www.nice.org.uk/guidance/ng195"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG196": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 April 2021",
+    "replaced": null,
+    "title": "Atrial fibrillation: diagnosis and management",
+    "updated": "30 June 2021",
+    "url": "https://www.nice.org.uk/guidance/ng196"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG199": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 July 2021",
+    "replaced": null,
+    "title": "Clostridioides difficile infection: antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng199"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG201": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 August 2021",
+    "replaced": null,
+    "title": "Antenatal care",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng201"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG208": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "17 November 2021",
+    "replaced": null,
+    "title": "Heart valve disease presenting in adults: investigation and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng208"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG217": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 April 2022",
+    "replaced": null,
+    "title": "Epilepsies in children, young people and adults",
+    "updated": "05 August 2026",
+    "url": "https://www.nice.org.uk/guidance/ng217"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG219": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "09 June 2022",
+    "replaced": null,
+    "title": "Gout: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng219"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG220": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "22 June 2022",
+    "replaced": null,
+    "title": "Multiple sclerosis in adults: management",
+    "updated": "26 August 2026",
+    "url": "https://www.nice.org.uk/guidance/ng220"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG224": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 July 2022",
+    "replaced": null,
+    "title": "Urinary tract infection in under 16s: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng224"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG225": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "07 September 2022",
+    "replaced": null,
+    "title": "Self-harm: assessment, management and preventing recurrence",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng225"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG228": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 November 2022",
+    "replaced": null,
+    "title": "Subarachnoid haemorrhage caused by a ruptured aneurysm: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng228"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG232": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "18 May 2023",
+    "replaced": null,
+    "title": "Head injury: assessment and early management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng232"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG234": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "06 September 2023",
+    "replaced": null,
+    "title": "Spinal metastases and metastatic spinal cord compression",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng234"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG238": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "14 December 2023",
+    "replaced": null,
+    "title": "Cardiovascular disease: risk assessment and reduction, including lipid modification",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng238"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG24": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "18 November 2015",
+    "replaced": null,
+    "title": "Blood transfusion",
+    "updated": "26 February 2026",
+    "url": "https://www.nice.org.uk/guidance/ng24"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG240": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 March 2024",
+    "replaced": null,
+    "title": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng240"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG243": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 August 2024",
+    "replaced": null,
+    "title": "Adrenal insufficiency: identification and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng243"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG245": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 November 2024",
+    "replaced": null,
+    "title": "Asthma: diagnosis, monitoring and chronic asthma management (BTS, NICE, SIGN)",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng245"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG249": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "29 April 2025",
+    "replaced": null,
+    "title": "Falls: assessment and prevention in older people and in people 50 and over at higher risk",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng249"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG250": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "02 September 2025",
+    "replaced": null,
+    "title": "Pneumonia: diagnosis and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng250"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG253": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 November 2025",
+    "replaced": null,
+    "title": "Suspected sepsis in people aged 16 or over: recognition, assessment and early management",
+    "updated": "23 September 2026",
+    "url": "https://www.nice.org.uk/guidance/ng253"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG254": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 November 2025",
+    "replaced": null,
+    "title": "Suspected sepsis in under 16s: recognition, diagnosis and early management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng254"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG255": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 November 2025",
+    "replaced": null,
+    "title": "Suspected sepsis in pregnant or recently pregnant people: recognition, diagnosis and early management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng255"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG258": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 May 2026",
+    "replaced": null,
+    "title": "Anaphylaxis: assessment and referral after emergency treatment",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng258"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG27": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "01 December 2015",
+    "replaced": null,
+    "title": "Transition between inpatient hospital settings and community or care home settings for adults with social care needs",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng27"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG28": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "02 December 2015",
+    "replaced": null,
+    "title": "Type 2 diabetes in adults: management",
+    "updated": "18 February 2026",
+    "url": "https://www.nice.org.uk/guidance/ng28"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG29": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "09 December 2015",
+    "replaced": null,
+    "title": "Intravenous fluid therapy in children and young people in hospital",
+    "updated": "11 June 2020",
+    "url": "https://www.nice.org.uk/guidance/ng29"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG31": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "16 December 2015",
+    "replaced": null,
+    "title": "Care of dying adults in the last days of life",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng31"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG33": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "13 January 2016",
+    "replaced": null,
+    "title": "Tuberculosis",
+    "updated": "16 February 2024",
+    "url": "https://www.nice.org.uk/guidance/ng33"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG35": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "10 February 2016",
+    "replaced": null,
+    "title": "Myeloma: diagnosis and management",
+    "updated": "25 October 2018",
+    "url": "https://www.nice.org.uk/guidance/ng35"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG37": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "17 February 2016",
+    "replaced": null,
+    "title": "Fractures (complex): assessment and management",
+    "updated": "23 November 2022",
+    "url": "https://www.nice.org.uk/guidance/ng37"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG38": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "17 February 2016",
+    "replaced": null,
+    "title": "Fractures (non-complex): assessment and management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng38"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG39": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "17 February 2016",
+    "replaced": null,
+    "title": "Major trauma: assessment and initial management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng39"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG41": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "17 February 2016",
+    "replaced": null,
+    "title": "Spinal injury: assessment and initial management",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng41"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG5": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "04 March 2015",
+    "replaced": null,
+    "title": "Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng5"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG51": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "13 July 2016",
+    "replaced": "This guideline has been updated and replaced by NICE's guidelines on suspected sepsis in people aged 16 or over (NG253), suspected sepsis in under 16s (NG254) and suspected sepsis in pregnant or recently pregnant people (NG255)",
+    "title": "Suspected sepsis: recognition, diagnosis and early management",
+    "updated": "19 March 2024",
+    "url": "https://www.nice.org.uk/guidance/ng51"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG59": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "30 November 2016",
+    "replaced": null,
+    "title": "Low back pain and sciatica in over 16s: assessment and management",
+    "updated": "29 July 2026",
+    "url": "https://www.nice.org.uk/guidance/ng59"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG60": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "01 December 2016",
+    "replaced": null,
+    "title": "HIV testing: increasing uptake among people who may have undiagnosed HIV",
+    "updated": "26 September 2025",
+    "url": "https://www.nice.org.uk/guidance/ng60"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG71": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "19 July 2017",
+    "replaced": null,
+    "title": "Parkinson’s disease in adults",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng71"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG79": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "27 October 2017",
+    "replaced": null,
+    "title": "Sinusitis (acute): antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng79"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG84": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 January 2018",
+    "replaced": null,
+    "title": "Sore throat (acute): antimicrobial prescribing",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng84"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG9": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "01 June 2015",
+    "replaced": null,
+    "title": "Bronchiolitis in children: diagnosis and management",
+    "updated": "09 August 2021",
+    "url": "https://www.nice.org.uk/guidance/ng9"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG91": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "28 March 2018",
+    "replaced": null,
+    "title": "Otitis media (acute): antimicrobial prescribing",
+    "updated": "11 March 2022",
+    "url": "https://www.nice.org.uk/guidance/ng91"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG95": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "11 April 2018",
+    "replaced": null,
+    "title": "Lyme disease",
+    "updated": "17 October 2018",
+    "url": "https://www.nice.org.uk/guidance/ng95"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG97": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "20 June 2018",
+    "replaced": null,
+    "title": "Dementia: assessment, management and support for people living with dementia and their carers",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ng97"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "NG98": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "21 June 2018",
+    "replaced": null,
+    "title": "Hearing loss in adults: assessment and management",
+    "updated": "02 October 2023",
+    "url": "https://www.nice.org.uk/guidance/ng98"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "PH37": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "23 March 2012",
+    "replaced": "This guideline has been updated and replaced by NICE guideline NG33",
+    "title": "Tuberculosis: identification and management in under-served groups",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ph37"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "PH43": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 December 2012",
+    "replaced": null,
+    "title": "Hepatitis B and C testing: people at risk of infection",
+    "updated": "01 March 2013",
+    "url": "https://www.nice.org.uk/guidance/ph43"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "PH50": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "26 February 2014",
+    "replaced": null,
+    "title": "Domestic violence and abuse: multi-agency working",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ph50"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "QS116": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "29 February 2016",
+    "replaced": null,
+    "title": "Domestic violence and abuse",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/qs116"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "TA1029": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": null,
+    "replaced": null,
+    "title": "Andexanet alfa for reversing anticoagulation in people with intracranial haemorrhage (terminated appraisal)",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/terminated/ta1029"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "TA1148": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "29 April 2026",
+    "replaced": null,
+    "title": "Sodium zirconium cyclosilicate for treating hyperkalaemia",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ta1148"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "TA49": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "04 October 2002",
+    "replaced": null,
+    "title": "Guidance on the use of ultrasound locating devices for placing central venous catheters",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ta49"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "TA518": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "18 April 2018",
+    "replaced": null,
+    "title": "Tocilizumab for treating giant cell arteritis",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ta518"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "TA599": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "04 September 2019",
+    "replaced": "This guidance has been updated and replaced by NICE's technology appraisal guidance on sodium zirconium cyclosilicate for treating hyperkalaemia (TA1148 )",
+    "title": "Sodium zirconium cyclosilicate for treating hyperkalaemia",
+    "updated": "24 January 2022",
+    "url": "https://www.nice.org.uk/guidance/ta599"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "TA697": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "12 May 2021",
+    "replaced": null,
+    "title": "Andexanet alfa for reversing anticoagulation from apixaban or rivaroxaban",
+    "updated": "15 January 2025",
+    "url": "https://www.nice.org.uk/guidance/ta697"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "TA990": {
+   "checked": "2026-12-23",
+   "data": {
+    "published": "24 July 2024",
+    "replaced": null,
+    "title": "Tenecteplase for treating acute ischaemic stroke",
+    "updated": null,
+    "url": "https://www.nice.org.uk/guidance/ta990"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  }
+ },
+ "pending": {
+  "other": [],
+  "recovered": [],
+  "relevant": [],
+  "unreached": []
+ },
+ "replaced_cited": [
+  "CG102:comp-04",
+  "CG102:paed-03",
+  "CG102:pem-03",
+  "CG133:epic-09",
+  "CG133:psych-01",
+  "CG134:res-02",
+  "CG134:sba-x6-slo3-023",
+  "CG137:paed-05",
+  "CG154:csp-10",
+  "CG161:mrcem-b6-slo1-127",
+  "CG161:sba-x6-slo1-022",
+  "CG16:epic-09",
+  "CG16:psych-01",
+  "CG176:cla-02",
+  "CG176:inj-05",
+  "CG176:sba-tr-002",
+  "NG138:mrcem-b-slo1-027",
+  "NG138:mrcem-b6-slo1-030",
+  "NG138:mrcem-b6-slo1-031",
+  "NG138:mrcem-b6-slo2-003",
+  "NG138:mrcem-b7-slo1-026",
+  "NG138:sba-rs-107",
+  "NG51:cla-16",
+  "NG51:comp-06",
+  "NG51:csp-02",
+  "NG51:dept-01",
+  "NG51:mrcem-b6-slo3-010",
+  "NG51:mrcem-b6-slo3-011",
+  "NG51:mrcem-b6-slo5-008",
+  "NG51:paed-03",
+  "NG51:pem-03",
+  "NG51:sba-pd-203",
+  "NG51:sba-x6-slo3-029",
+  "NG51:sba-x7-slo2-003",
+  "NG51:sep-02",
+  "PH37:hfu-03",
+  "TA599:mrcem-osce-slo2-007"
+ ],
+ "sources": {
+  "bsped-dka": {
+   "alerted": true,
+   "checked": "2026-12-23",
+   "fails": 1,
+   "last_error": "blocked"
+  },
+  "bts": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/air-travel/": "Air Travel",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/aspergillus-related-chronic-lung-disease/": "Aspergillus-related Chronic Lung Disease",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/asthma/": "Asthma",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/athletic-individuals/": "Athletic Individuals",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/copd-and-biologic-therapies/": "COPD and Biologic Therapies",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/cough-adults/": "Cough, Adults",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/cough-children/": "Cough, Children",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/high-flow-nasal-therapy/": "High-flow Nasal Therapy",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pavm/": "PAVM",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pleural-procedures/": "Pleural Procedures",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pneumonia-aspiration/": "Pneumonia, Aspiration",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pneumonia-learning-disability/": "Pneumonia, Learning Disability",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/pulmonary-rehabilitation/": "Pulmonary Rehabilitation",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/sarcoidosis/": "Sarcoidosis",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/silicosis/": "Silicosis",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/tb-mdr-tb/": "TB, MDR-TB",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/tb-ocular-tb/": "TB, Ocular TB",
+     "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/tobacco-dependency/": "Tobacco Dependency",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/asthma-chronic/": "Asthma (Chronic)",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/asthma-severe/": "Asthma (Severe)",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/bronchiectasis-in-adults/": "Bronchiectasis in Adults",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/emergency-oxygen-target-oxygen-saturation/": "Emergency Oxygen: Target Oxygen Saturation",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/emergency-oxygen/": "Emergency Oxygen",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/long-term-macrolide-use/": "Long Term Macrolide Use",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/mesothelioma/": "Mesothelioma",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/niv/": "NIV",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/ntm/": "NTM",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/paediatric-sleep-disordered-breathing/": "Paediatric sleep-disordered breathing",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/": "pleural-disease-full-guideline",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease/": "Pleural Disease",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pneumonia-adults/": "Pneumonia Adults",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pulmonary-embolism/": "Pulmonary Embolism",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pulmonary-nodules-guideline-consultation/": "Pulmonary Nodules Guideline consultation",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pulmonary-nodules/": "Pulmonary Nodules",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/tb/": "TB",
+     "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/tobacco-dependency/": "Tobacco dependency"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "das": {
+   "alerted": true,
+   "checked": "2026-12-23",
+   "fails": 1,
+   "last_error": "blocked"
+  },
+  "dvla": {
+   "checked": "2026-12-23",
+   "data": {
+    "note": "Removal of a survey link as the insight exercise it was linked to has now ended.",
+    "title": "Assessing fitness to drive: a guide for medical professionals",
+    "updated": "2025-11-07T00:01:08+00:00"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "green-book": {
+   "checked": "2026-12-23",
+   "data": {
+    "note": "New chapter on chikungunya added.",
+    "title": "Immunisation against infectious disease",
+    "updated": "2026-12-01T16:55:26+00:00"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "jbds-abcd": {
+   "alerted": true,
+   "checked": "2026-12-23",
+   "fails": 1,
+   "last_error": "blocked"
+  },
+  "jbds-diabetes-uk": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.diabetes.org.uk/sites/default/files/2017-09/Use%20of%20variable%20rate%20intravenous%20insulin%20infusion%20in%20medical%20inpatients_0.pdf": "Use of variable rate intravenous insulin infusion (VRIII) in medical inpatients (October 2014)",
+     "https://www.diabetes.org.uk/sites/default/files/2017-10/Condensed%20ADULT%20DIABETIC%20KETOACIDOSIS%20%28DKA%29%20%20MANAGEMENT%20CHART%20Aug%202017.pdf": "Condensed adult Diabetic ketoacidosis (DKA) management chart. August 2017 (PDF, 83KB)",
+     "https://www.diabetes.org.uk/sites/default/files/2017-10/JBDS%20Pregnancy%202017%2020.10.17_0.pdf": "Management of glycaemic control in pregnant women with diabetes on obstetric wards and delivery units",
+     "https://www.diabetes.org.uk/sites/default/files/2017-10/Management%20of%20diabetes%20in%20adults%20and%20children%20with%20psychiatric%20disorders%20in%20inpatient%20settings-August-2017.pdf": "Management of diabetes in adults and children with psychiatric disorders in inpatient settings",
+     "https://www.diabetes.org.uk/sites/default/files/2018-10/DKA%20and%20HHS%20prescription%20JBDS%20April%202018%20.pdf": "Intravenous Insulin Prescription and Fluid Protocol for Diabetic Ketoacidosis (DKA) (PDF, 703KB)",
+     "https://www.diabetes.org.uk/sites/default/files/2021-06/JBDS%20Steroids%20and%20DM%20-%20management%20algorithm%2028.05.21.pdf": "Assessment of hyperglycaemia in people taking steroids: Algorithm",
+     "https://www.diabetes.org.uk/sites/default/files/2021-08/JBDS%20self%20management%20updated%20Aug%202021.pdf": "Self-management of diabetes in hospital ( Revised August 2021)",
+     "https://www.diabetes.org.uk/sites/default/files/2021-09/JBDS%20-%20Oncology%20guideline%20pathways%20September%202021.pdf": "Oncology guideline pathways",
+     "https://www.diabetes.org.uk/sites/default/files/2022-02/JBDS%2006%20HHS%20care%20pathways%20in%20adults%20-%202022.pdf": "Hyperosmolar Hyperglycaemic State (HHS) care pathway in adults (February 2022)",
+     "https://www.diabetes.org.uk/sites/default/files/2022-02/JBDS%2006%20The%20Management%20of%20Hyperosmolar%20Hyperglycaemic%20State%20%28HHS%29%20in%20Adults%20FINAL.pdf": "The Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults (February 2022)",
+     "https://www.diabetes.org.uk/sites/default/files/2022-03/JBDS_Hypo_Algorithm%20March%202022.pdf": "The Hospital Management of Hypoglycaemia Algorithm (March 2022)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-01/DKA%20nursing%20supplement_V1.0%2020.12.22.pdf": "DKA nursing supplement (December 2022) (PDF, 122KB)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-01/Nursing%20management%20for%20Diabetic%20Ketoacidosis_V1.0%2020.12.22.pdf": "Nursing management for Diabetic Ketoacidosis (December 2022) (PDF, 490KB)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-01/Surgical%20CPOC-Diabetes-Guideline-Updated2022.pdf": ")",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2001%20Hypo%20Guideline%20with%20qr%20code.pdf": "The Hospital Management of Hypoglycaemia in Adults with Diabetes Mellitus (January 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2002%20DKA%20Guideline%20with%20qr%20code.pdf": "Management of diabetic ketoacidosis in adults (March 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2004%20Self%20Management%20Guideline%20with%20qr%20code.pdf": "Self-management of diabetes in hospital with QR code (March 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2008%20Steroids%20and%20DM%20Guideline%20with%20qr%20code.pdf": "Management of Hyperglycaemia and Steroid (Glucocorticoid) Therapy (January 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2010%20Discharge%20Planning%20Guideline%20with%20qr%20code.pdf": "Discharge planning for adults with diabetes with QR code (March, 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2011%20Summary%20Renal%20Guideline%20with%20qr%20code.pdf": "Management of adults with diabetes on dialysis - Summary of recommendations",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2012%20Hyperglycaemia%20duirng%20labour%20and%20birth%20with%20qr%20code.pdf": "Managing diabetes and hyperglycaemia during labour and birth (February 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2015%20Frailty%20JBDS-IP%20with%20QR%20code.pdf": "Inpatient Care of the Frail Older Adult with Diabetes (February 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/JBDS%2017%20Oncology%20Guideline%20with%20qr%20code.pdf": "The management of glycaemic control in patients with cancer with QR code (January 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-03/Renal%20Guideline%20Final%2021.03.23%20with%20qr%20code.pdf": "Management of adults with diabetes on dialysis (March 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2023-06/JBDS%2016%20Diabetes%20at%20the%20Front%20Door%20Guideline%20qr%20code.pdf": "Diabetes at the Front Door (May 2023)",
+     "https://www.diabetes.org.uk/sites/default/files/2024-03/JBDS%2020%20Technology%20Guideline.pdf": "Using technology to support diabetes care in hospital (March 2024)",
+     "https://www.diabetes.org.uk/sites/default/files/2024-04/JBDS%2005%20Enteral%20Feeding%20Guideline%20April%2024.pdf": "Glycaemic management during enteral feeding for people with diabetes in hospital",
+     "https://www.diabetes.org.uk/sites/default/files/2024-07/Hyperglycaemic%20Crisis%20Global%20Consensus.pdf": "Hyperglycaemic Crises Global Consensus Publication",
+     "https://www.diabetes.org.uk/sites/default/files/2024-11/CPOC-DiabetesGuideline2023.pdf": "Guideline for Perioperative Care for People with Diabetes Mellitus Undergoing Elective and Emergency Surgery (October 2023",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/JBDS-IP-HHS-Adults.pdf": "Management of the hyperosmolar hyperglycaemic state (HHS) in adults with diabetes (August 2012)",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Rowan%2520Hillson%2520winner%2520-%2520Derby%2520summary.pdf": "2016 joint winner: Best joint pharmacy and diabetes team initiative to improve insulin and prescribing safety in hospital, Derby Diabetes Inpatient Improvement ",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Rowan%2520Hillson%2520winner%2520-%2520Sheffield%2520summary.pdf": "2016 joint winner: Best joint pharmacy and diabetes team initiative to improve insulin and prescribing safety in hospital, A pharmacist led intiative to support",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Runner%2520up%2520-%2520IV%2520insulin%2520ACS%2520chart%2520-%2520East%2520Sussex%2520Healthcare.pdf": "IV insulin ACS chart",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Runner%2520up%2520-%2520IV%2520insulin%2520DKA%2520and%2520HHS%2520chart%2520-East%2520Sussex%2520Healthcare.pdf": "IV insulin DKA and HHS chart",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Runner%2520up%2520-%2520IV%2520insulin%2520chart%2520-%2520East%2520Sussex%2520Healthcare.pdf": "IV insulin surgey NBM chart",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Runner%2520up%2520insulin%2520chart%2520-%2520East%2520Sussex%2520Healthcare.pdf": "2014 runner up: insulin prescription chart, East Sussex Healthcare NHS Trust (PDF, 730KB)",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Volume-2-issue-3-1.pdf": "2016 runner up: Operation Pharmacist: Ending the Highs and Lows of Diabetes, St George’s University Hospitals NHS Foundation Trust (PDF, 637KB)",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/Winning%2520insulin%2520chart%2520-%2520Nottingham%2520University%2520Hospital.pdf": "2014 winner: insulin prescription chart, Nottingham University Hospitals NHS Trust (PDF, 1MB)",
+     "https://www.diabetes.org.uk/sites/default/files/migration/pdf/admissions-avoidance-diabetes-0114.pdf": "Admissions avoidance and diabetes: guidance for Clinical Commissioning Groups and clinical teams (December 2013)",
+     "https://www.diabetes.org.uk/sites/default/files/public/2020-07/99057%20JBDS%20Enteral%20feeding%2006.07.20.pdf": "Glycaemic management during the inpatient enteral feeding of stroke patients with diabetes (November 2019)",
+     "https://www.diabetes.org.uk/sites/default/files/public/2020-07/99057%20JBDS%20Inpatient%20Service%2006.07.20%20%28002%29.pdf": "A good inpatient diabetes service (July 2019)"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "mhra-alerts": {
+   "checked": "2026-12-23",
+   "data": {
+    "seen": [
+     "/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
+     "/drug-device-alerts/mhra-safety-roundup-december-2026",
+     "/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+     "/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
+     "/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
+     "/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
+     "/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
+     "/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
+     "/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
+     "/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
+     "/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
+     "/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
+     "/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
+     "/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
+     "/drug-device-alerts/mhra-safety-roundup-november-2026",
+     "/drug-device-alerts/class-4-medicines-defect-notification-takeda-uk-limited-prostap-pd-dcs-1-dot-88-mg-powder-and-solvent-for-prolonged-release-suspension-for-injection-in-pre-filled-syringe-el-26-a-slash-52",
+     "/drug-device-alerts/class-3-medicines-recall-mercury-pharmaceuticals-limited-bexarotene-75-mg-soft-capsules-el-26-a-slash-51",
+     "/drug-device-alerts/class-4-medicines-defect-notification-atnahs-pharma-uk-limited-toradol-30-mg-slash-ml-solution-for-injection-el-26-a-slash-50",
+     "/drug-device-alerts/field-safety-notices-16-to-20-november-2026",
+     "/drug-device-alerts/class-2-medicines-recall-quadrant-pharmaceuticals-limited-parallel-import-brintellix-5-mg-film-coated-tablets-el-26-a-slash-49"
+    ]
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "mhra-dsu": {
+   "checked": "2026-12-23",
+   "data": {
+    "seen": [
+     "/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
+     "/drug-safety-update/duvyzat-r-v-givinostat-interim-advice-on-risk-mitigation-measures-following-reports-of-deaths-in-patients-while-taking-givinostat",
+     "/drug-safety-update/number-medsafetyweek-2-to-8-november-2026-dont-ignore-suspected-side-effects-report-them-updates-to-the-yellow-card-website-and-app",
+     "/drug-safety-update/ixchiq-chikungunya-vaccine-uk-marketing-authorisation-withdrawn-following-safety-review",
+     "/drug-safety-update/antidepressants-new-safety-measures-for-all-patients-to-improve-communication-of-the-risk-of-suicidal-thoughts-and-behaviours-and-persistent-sexual-dysfunction",
+     "/drug-safety-update/filters-should-be-used-during-the-administration-of-parenteral-nutrition-for-patients-in-all-care-settings",
+     "/drug-safety-update/domperidone-new-contraindication-in-patients-with-phaeochromocytoma-due-to-the-risk-of-severe-hypertension",
+     "/drug-safety-update/botulinum-toxin-type-a-products-updated-warnings-regarding-risk-of-iatrogenic-botulism",
+     "/drug-safety-update/ace-inhibitors-be-aware-of-the-distinction-between-bradykinin-and-histamine-mediated-angioedema-as-treatment-strategies-differ-significantly",
+     "/drug-safety-update/amiodarone-cordarone-x-reminder-of-risks-of-treatment-and-need-for-patient-monitoring-and-supervision",
+     "/drug-safety-update/finasteride-and-dutasteride-updated-safety-warnings-for-psychiatric-side-effects-and-sexual-dysfunction",
+     "/drug-safety-update/nasal-decongestant-sprays-and-drops-containing-xylometazoline-hydrochloride-slash-oxymetazoline-hydrochloride-increased-risk-of-rebound-congestion-rhinitis-medicamentosa-and-tachyphylaxis-with-overuse",
+     "/drug-safety-update/falsified-mounjaro-kwikpen-15mg-pre-filled-pens",
+     "/drug-safety-update/ixchiq-chikungunya-vaccine-temporary-suspension-in-people-aged-65-years-or-older",
+     "/drug-safety-update/ixchiq-chikungunya-vaccine-updates-to-restrictions-of-use-following-safety-review",
+     "/drug-safety-update/semaglutide-wegovy-ozempic-and-rybelsus-risk-of-non-arteritic-anterior-ischemic-optic-neuropathy-naion",
+     "/drug-safety-update/glp-1-receptor-agonists-and-dual-glp-1-slash-gip-receptor-agonists-strengthened-warnings-on-acute-pancreatitis-including-necrotising-and-fatal-cases",
+     "/drug-safety-update/isotretinoin-changes-to-prescribing-guidance-and-additional-risk-minimisation-measures",
+     "/drug-safety-update/improving-information-supplied-with-gabapentinoids-pregabalin-slash-gabapentin-benzodiazepines-and-z-drugs",
+     "/drug-safety-update/rybelsus-r-semaglutide-tablets-transition-to-new-formulation-and-risk-of-medication-error"
+    ]
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "nice-consultation": {
+   "checked": "2026-12-23",
+   "data": {
+    "seen": [
+     "/guidance/gid-ta12607/consultation/html-content|2027-01-25T05:00:00",
+     "/guidance/gid-ta11653/consultation/html-content-4|2027-01-22T05:00:00",
+     "/guidance/gid-ta11958/consultation/html-content-6|2027-01-21T05:00:00",
+     "/guidance/gid-htg10176/consultation/html-content-2|2027-01-18T05:00:00",
+     "/guidance/gid-ta11879/consultation/html-content-2|2027-01-15T05:00:00",
+     "/guidance/gid-ta11552/consultation/html-content-11|2027-01-14T05:00:00",
+     "/guidance/gid-ta11552/consultation/html-content-12|2027-01-14T05:00:00",
+     "/guidance/gid-ta11429/consultation/html-content-8|2027-01-14T05:00:00",
+     "/guidance/gid-htg10860/consultation/html-content-8|2027-01-12T05:00:00",
+     "/guidance/gid-qs10205/consultation/html-content-2|2027-01-11T05:00:00"
+    ]
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "nice-published": {
+   "checked": "2026-12-23",
+   "data": {
+    "seen": [
+     "TA1217|2026-12-16T12:00:00",
+     "TA1218|2026-12-16T12:00:00",
+     "TA1219|2026-12-16T12:00:00",
+     "TA1216|2026-12-08T12:00:00",
+     "TA1213|2026-12-03T12:00:00",
+     "TA315|2026-12-03T12:00:00",
+     "TA336|2026-12-03T12:00:00",
+     "TA572|2026-12-03T12:00:00",
+     "HTG788|2026-12-02T12:00:00",
+     "HTG787|2026-12-01T12:00:00"
+    ]
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "pip": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://partnersinpaediatrics.org/clinical-guidelines/": "Clinical Guidelines",
+     "https://www.partnersinpaediatrics.org/clinical-guidelines/": "CLINICAL GUIDELINES",
+     "https://www.partnersinpaediatrics.org/news-events/celebrating-25-years-the-history-of-our-guidelines/": "Celebrating 25 years – The history of our guidelines"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcem-clinical": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://rcem.ac.uk/wp-content/uploads/2025/12/A-Brief-Guide-to-Section-136-for-Emergency-Departments-RCEM-Guideline-V3.pdf": "A Brief Guide to Section 136 for Emergency Department",
+     "https://rcem.ac.uk/wp-content/uploads/2025/12/Care-for-Patients-in-the-Emergency-Department-Awaiting-a-Mental-Health-Bed-Advisory-Statement-V2.pdf": "Care for Patients in the Emergency Department Awaiting a Mental Health Bed",
+     "https://rcem.ac.uk/wp-content/uploads/2025/12/Safety_Flash_phenytoin_toxicity_2016.pdf": "Phenytoin Toxicity",
+     "https://rcem.ac.uk/wp-content/uploads/2026/01/Management-of-Adult-Patients-who-attend-Emergency-Departments-after-Sexual-Assault-and-or-Rape.pdf": "Management of Adult Patients who attend Emergency Departments after Sexual Assault and-or Rape",
+     "https://rcem.ac.uk/wp-content/uploads/2026/01/Management-of-patients-with-Haemophilia-in-Emergency-Departments.pdf": "Management of patients with Haemophilia in Emergency Departments",
+     "https://rcem.ac.uk/wp-content/uploads/2026/03/BPG-Care-of-children-families-and-young-people-who-attend-frequently.pdf": "Facing the Future: Standards for children and Young People in Emergency Care",
+     "https://rcem.ac.uk/wp-content/uploads/2026/04/Acute-Behavioural-Disturbance-in-Emergency-Departments-April-2026-Update.pdf": "Acute Behavioural Disturbance in Emergency Departments - April 2026 Update",
+     "https://rcem.ac.uk/wp-content/uploads/2026/05/Acute-Behavioural-Disturbance-in-Emergency-Departments-April-2026.pdf": "Acute Behavioural Disturbance in the Emergency Department",
+     "https://rcem.ac.uk/wp-content/uploads/2026/07/Female-genital-mutilation-FGM-Child-Protection-Medical-Assessment-Summary-Guidance-Jul-26.pdf": "Female Genital Mutilation Mandatory Reporting Duty",
+     "https://rcem.ac.uk/wp-content/uploads/2026/07/RCEM_BP_TAD_June-26-FINAL_COBADGE-1.pdf": "Diagnosis of Thoracic Aortic Dissection in the Emergency Department",
+     "https://rcem.ac.uk/wp-content/uploads/2026/08/Deprivation-of-Liberty-Safeguards-DoLS-Position-Statement.pdf": "Deprivation of Liberty Safeguards (DoLS) Position Statement",
+     "https://rcem.ac.uk/wp-content/uploads/2026/09/RCEM-SAFETY-FLASH-EATING-DISORDERS-RED-FLAGS-V1-09.2026.pdf": "Eating Disorders Red Flags",
+     "https://rcem.ac.uk/wp-content/uploads/2026/09/RCEM-Toolkit-Prevention-and-Management-of-Violence-in-the-ED.pdf": "Prevention and Management of Violence in the ED",
+     "https://rcem.ac.uk/wp-content/uploads/2026/10/Clinical-Lead-Guideline.pdf": "Clinical Lead Guideline",
+     "https://rcem.ac.uk/wp-content/uploads/2026/10/Leadership-Charter.pdf": "Leadership Charter",
+     "https://rcem.ac.uk/wp-content/uploads/2026/10/RCEM-Safety-Flash_Management-of-Arterial-Trauma_10.26.pdf": "Management of Arterial Trauma",
+     "https://rcem.ac.uk/wp-content/uploads/2026/10/RCEM-Safety-Flash_Weight-Loss-Drugs_10.26.pdf": "Weight Loss Drugs",
+     "https://rcem.ac.uk/wp-content/uploads/2026/12/Discharge-to-General-Practice.pdf": "Discharge to General Practice",
+     "https://rcem.ac.uk/wp-content/uploads/2026/12/Management-of-Investigation-Results-in-the-Emergency-Department.pdf": "Management of Investigation Results in the Emergency Department",
+     "https://rcem.ac.uk/wp-content/uploads/2026/12/Reporting-Dog-Bites.pdf": "Reporting Dog Bites"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcem-exam-regs": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://rcem.ac.uk/wp-content/uploads/2024/11/FRCEM_Exam_Regulations_2025_V1.pdf": "FRCEM Exam Regulations",
+     "https://rcem.ac.uk/wp-content/uploads/2024/11/MRCEM_Exam_Regulations_2025_V1.pdf": "MRCEM Exam Regulations",
+     "https://rcem.ac.uk/wp-content/uploads/2026/07/Candidate_Code_of_Conduct_and_Misconduct_Policy_for_MRCEM_and_FRCEM_Exams_v4.pdf": "Candidate Code of Conduct and the Misconduct Policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcem-frcem": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://rcem.ac.uk/wp-content/uploads/2022/08/FRCEM_OSCE_Sample_Journal_Article_and_Questions.pdf": "FRCEM OSCE Sample Journal Article & Questions",
+     "https://rcem.ac.uk/wp-content/uploads/2023/11/Angoff_Explained_2023_v1.pdf": "Angoff Explained.",
+     "https://rcem.ac.uk/wp-content/uploads/2023/11/FRCEM_Regulations_and_Information_Pack.pdf": "FRCEM Regulations & Information pack.",
+     "https://rcem.ac.uk/wp-content/uploads/2024/09/Glossary_of_Examination_Terminology_v1.pdf": "Glossary of terms used in RCEM examinations",
+     "https://rcem.ac.uk/wp-content/uploads/2025/07/Domain_Based_Marking.pdf": "Domain Based Marking"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcem-mrcem": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://rcem.ac.uk/wp-content/uploads/2023/04/RCEM_SBA_Exam_Glossary_2023_v1.pdf": "Glossary of terms used in RCEM examinations",
+     "https://rcem.ac.uk/wp-content/uploads/2023/11/Angoff_Explained_2023_v1.pdf": "Angoff Explained.",
+     "https://rcem.ac.uk/wp-content/uploads/2023/11/MRCEM_OSCE_Regulations_and_Information_Pack.pdf": "MRCEM OSCE Regulations & Information pack",
+     "https://rcem.ac.uk/wp-content/uploads/2023/11/MRCEM_SBA_Regulations_and_Information_Pack.pdf": "MRCEM SBA Regulations & Information pack",
+     "https://rcem.ac.uk/wp-content/uploads/2025/07/Domain_Based_Marking.pdf": "Domain Based Marking",
+     "https://rcem.ac.uk/wp-content/uploads/2026/05/Setting_the_Pass_Mark_Angoff_Method.pdf": "Further Information on the Angoff method",
+     "https://rcem.ac.uk/wp-content/uploads/2026/10/MRCEM_Primary_Regulations_and_Information_Pack.pdf": "MRCEM Primary Regulations & Information pack"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcog-gtg": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/amniocentesis-and-chorionic-villus-sampling-green-top-guideline-no-8/": "Amniocentesis and Chorionic Villus Sampling (No. 8)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/antenatal-corticosteroids-to-reduce-neonatal-morbidity-and-mortality-green-top-guideline-no-74/": "Antenatal corticosteroids to reduce neonatal morbidity and mortality (No. 74)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/antenatal-corticosteroids-to-reduce-neonatal-morbidity-green-top-guideline-no-7/": "Antenatal Corticosteroids to Reduce Neonatal Morbidity (No. 7) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/antepartum-haemorrhage-green-top-guideline-no-63/": "Antepartum Haemorrhage (No. 63)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/assisted-vaginal-birth-green-top-guideline-no-26/": "Assisted Vaginal Birth (No. 26)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/birth-after-previous-caesarean-birth-green-top-guideline-no-45/": "Birth after Previous Caesarean Birth (No. 45)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/blood-transfusions-in-obstetrics-green-top-guideline-no-47/": "Blood Transfusions in Obstetrics (No. 47)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/care-of-late-intrauterine-fetal-death-and-stillbirth-green-top-guideline-no-55/": "Care of late intrauterine fetal death and stillbirth (No. 55)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/care-of-women-presenting-with-suspected-preterm-prelabour-rupture-of-membranes-from-24plus0-weeks-of-gestation-green-top-guideline-no-73/": "Care of Women Presenting with Suspected Preterm Prelabour Rupture of Membranes from 24+0 Weeks of Gestation (No. 73)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/care-of-women-with-obesity-in-pregnancy-green-top-guideline-no-72/": "Care of Women with Obesity in Pregnancy (No. 72)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/cell-free-fetal-dna-screening-for-chromosomal-anomalies-green-top-guideline-no-77/": "Cell-Free Fetal DNA Screening for Chromosomal Anomalies (Green-top Guideline No. 77)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/cervical-cerclage-green-top-guideline-no-60/": "Cervical Cerclage (No. 60) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/cervical-cerclage-green-top-guideline-no-75/": "Cervical cerclage (No. 75)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/chickenpox-in-pregnancy-green-top-guideline-no-13/": "Chickenpox in Pregnancy (No. 13)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/diagnosis-and-management-of-ectopic-pregnancy-green-top-guideline-no-21/": "Diagnosis and Management of Ectopic Pregnancy (No. 21)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/early-pregnancy-loss-management-green-top-guideline-no-25/": "Early Pregnancy Loss, Management (No. 25) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/endometriosis-investigation-and-management-green-top-guideline-no-24/": "Endometriosis, Investigation and Management (No. 24) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/epilepsy-in-pregnancy-green-top-guideline-no-68/": "Epilepsy in Pregnancy (No. 68)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/external-cephalic-version-and-reducing-the-incidence-of-term-breech-presentation-green-top-guideline-no-20a/": "External Cephalic Version and Reducing the Incidence of Term Breech Presentation (No. 20a)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/female-genital-mutilation-and-its-management-green-top-guideline-no-53/": "Female Genital Mutilation and its Management (No. 53)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/genital-herpes-in-pregnancy-management-green-top-guideline-no-30/": "Genital Herpes in Pregnancy, Management (No. 30) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/gestational-trophoblastic-disease-green-top-guideline-no-38/": "Gestational Trophoblastic Disease (No. 38)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/hiv-in-pregnancy-management-green-top-guideline-no-39/": "HIV in Pregnancy, Management (No. 39) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/identification-and-management-of-maternal-sepsis-during-and-following-pregnancy-green-top-guideline-no-64/": "Identification and management of maternal sepsis during and following pregnancy (No. 64)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/intrahepatic-cholestasis-of-pregnancy-green-top-guideline-no-43/": "Intrahepatic cholestasis of pregnancy (No. 43)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/laparoscopic-injuries-green-top-guideline-no-49/": "Laparoscopic Injuries (No. 49)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/long-term-consequences-of-polycystic-ovary-syndrome-green-top-guideline-no-33/": "Long-term Consequences of Polycystic Ovary Syndrome (No. 33) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/malaria-in-pregnancy-prevention-green-top-guideline-no-54a/": "Malaria in Pregnancy, Prevention (No. 54a)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-beta-thalassaemia-in-pregnancy-green-top-guideline-no-66/": "Management of Beta Thalassaemia in Pregnancy (No. 66) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-bladder-pain-syndrome-green-top-guideline-no-70/": "Management of Bladder Pain Syndrome (No. 70)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-breech-presentation-green-top-guideline-no-20b/": "Management of Breech Presentation (No. 20b)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-endometrial-hyperplasia-green-top-guideline-no-67/": "Management of Endometrial Hyperplasia (No. 67)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-inherited-bleeding-disorders-in-pregnancy-green-top-guideline-no-71/": "Management of Inherited Bleeding Disorders in Pregnancy (No. 71)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-monochorionic-twin-pregnancy-green-top-guideline-no-51/": "Management of Monochorionic Twin Pregnancy (No. 51)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/management-of-thyroid-disorders-in-pregnancy-no-76/": "Management of Thyroid Disorders in Pregnancy (No. 76)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/maternal-collapse-in-pregnancy-and-the-puerperium-green-top-guideline-no-56/": "Maternal Collapse in Pregnancy and the Puerperium (No. 56)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/outpatient-hysteroscopy-green-top-guideline-no-59/": "Outpatient Hysteroscopy (No. 59)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/ovarian-cysts-in-postmenopausal-women-green-top-guideline-no-34/": "Ovarian Cysts in Postmenopausal Women (No. 34)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/ovarian-masses-in-premenopausal-women-management-of-suspected-green-top-guideline-no-62/": "Management of Suspected Ovarian Masses in Premenopausal Women (No. 62)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/pelvic-inflammatory-disease-green-top-guideline-no-32/": "Pelvic Inflammatory Disease (No. 32) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/": "Placenta Praevia and Placenta Accreta: Diagnosis and Management (No. 27a)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-placenta-praevia-accreta-and-vasa-praevia-diagnosis-and-management-green-top-guideline-no-27/": "Placenta Praevia, Placenta Praevia Accreta and Vasa Praevia: Diagnosis and Management (No. 27)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/post-hysterectomy-vaginal-vault-prolapse-green-top-guideline-no-46/": "Post-Hysterectomy Vaginal Vault Prolapse (No. 46)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/pregnancy-and-breast-cancer-green-top-guideline-no-12/": "Pregnancy and Breast Cancer (No. 12)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/premenstrual-syndrome-management-green-top-guideline-no-48/": "Premenstrual Syndrome, Management (No. 48)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/preterm-labour-tocolytic-drugs-green-top-guideline-no-1b/": "Preterm Labour, Tocolytic Drugs (No. 1b) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/preterm-prelabour-rupture-of-membranes-green-top-guideline-no-44/": "Preterm Prelabour Rupture of Membranes (No. 44) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-and-management-of-postpartum-haemorrhage-green-top-guideline-no-52/": "Prevention and Management of Postpartum Haemorrhage (No. 52)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-of-early-onset-group-b-streptococcal-disease-green-top-guideline-no-36/": "Prevention of Early-onset Group B Streptococcal Disease (No. 36)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/rcog-green-top-guidelines-in-development-quarterly-update/": "RCOG Green-top guidelines in development: quarterly update",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/recurrent-miscarriage-green-top-guideline-no-17/": "Recurrent Miscarriage (No. 17)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reduced-fetal-movements-green-top-guideline-no-57/": "Reduced Fetal Movements (No. 57)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reducing-the-risk-of-thrombosis-and-embolism-during-pregnancy-and-the-puerperium-green-top-guideline-no-37a/": "Reducing the Risk of Thrombosis and Embolism during Pregnancy and the Puerperium (No. 37a)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/severe-pre-eclampsiaeclampsia-management-green-top-guideline-no-10a/": "Severe Pre-eclampsia/Eclampsia, Management (No. 10a) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/shoulder-dystocia-green-top-guideline-no-42/": "Shoulder Dystocia (No. 42)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/sickle-cell-disease-in-pregnancy-management-of-green-top-guideline-no-61/": "Sickle Cell Disease in Pregnancy, Management of (No. 61) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/small-for-gestational-age-fetus-and-a-growth-restricted-fetus-investigation-and-care-green-top-guideline-no-31/": "Small-for-Gestational-Age Fetus and a Growth Restricted Fetus, Investigation and Care (No. 31)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-diagnosis-and-treatment-of-malaria-in-pregnancy-green-top-guideline-no-54b/": "The Diagnosis and Treatment of Malaria in Pregnancy (No. 54b)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-initial-management-of-chronic-pelvic-pain-green-top-guideline-no-41/": "The Initial Management of Chronic Pelvic Pain (No. 41)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-nausea-and-vomiting-of-pregnancy-and-hyperemesis-gravidarum-green-top-guideline-no-69/": "The Management of Nausea and Vomiting of Pregnancy and Hyperemesis Gravidarum (No. 69)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-ovarian-hyperstimulation-syndrome-green-top-guideline-no-5/": "The Management of Ovarian Hyperstimulation Syndrome (No. 5)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-management-of-women-with-red-cell-antibodies-during-pregnancy-green-top-guideline-no-65/": "The Management of Women with Red Cell Antibodies during Pregnancy (No. 65) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/the-use-of-anti-d-immunoglobulin-for-rhesus-d-prophylaxis-green-top-guideline-no-22/": "The Use of Anti-D Immunoglobulin for Rhesus D Prophylaxis (No. 22) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/third-and-fourth-degree-perineal-tears-management-green-top-guideline-no-29/": "Third- and Fourth-degree Perineal Tears, Management (No. 29)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/thrombosis-and-embolism-during-pregnancy-and-the-puerperium-acute-management-green-top-guideline-no-37b/": "Thrombosis and Embolism during Pregnancy and the Puerperium: Acute Management (No. 37b)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/umbilical-cord-prolapse-green-top-guideline-no-50/": "Umbilical Cord Prolapse (No. 50)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/urodynamic-stress-incontinence-surgical-treatment-green-top-guideline-no-35/": "Urodynamic Stress Incontinence, Surgical Treatment (No. 35) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/": "Vasa Praevia: Diagnosis and Management (No. 27b)",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/venous-thromboembolism-and-hormonal-contraception-green-top-guideline-no-40/": "Venous Thromboembolism and Hormonal Contraception (No. 40) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/venous-thromboembolism-and-hormone-replacement-therapy-green-top-guideline-no-19/": "Venous Thromboembolism and Hormone Replacement Therapy (No. 19) [Archived]",
+     "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vulval-skin-disorders-management-green-top-guideline-no-58/": "Vulval Skin Disorders, Management (No. 58) [Archived]"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcr-paeds-trauma": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.rcr.ac.uk/media/1anfh45c/ct-scan-exclusion-tool-for-blunt-polytrauma.pdf": "CT Scan Exclusion Tool For Blunt Polytrauma",
+     "https://www.rcr.ac.uk/media/1q2eroqj/rcr-major-paediatric-trauma-radiology-2024_.pdf": "RCR Major Paediatric Trauma Radiology 2024",
+     "https://www.rcr.ac.uk/media/l3ppuitt/imaging-algorithm-for-paediatric-blast-injuries.pdf": "Imaging Algorithm For Paediatric Blast Injuries",
+     "https://www.rcr.ac.uk/media/raofgyy2/imaging-algorithm-for-penetrating-trauma.pdf": "Imaging Algorithm For Penetrating Trauma",
+     "https://www.rcr.ac.uk/media/xg5jtvz0/acute-primary-assessment-report-for-paediatric-ct-with-major-trauma.pdf": "Acute Primary Assessment Report For Paediatric CT With Major Trauma",
+     "https://www.rcr.ac.uk/media/y3qf4iei/camp-bastion-contrast-calculator-and-ct-dose-optimisation.pdf": "Camp Bastion Contrast Calculator And CT Dose Optimisation"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-2025-index": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines": "Adult advanced life support",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines": "Adult basic life support",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/education-guidelines": "Education of resuscitation",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/epidemiology-cardiac-arrest-guidelines": "Epidemiology of Cardiac Arrest",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/ethics-guidelines": "Ethics in resuscitation",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/executive-summary-main-changes-2021-guidelines": "Executive summary of the main changes since the 2021 Resuscitation Guidelines …",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines": "First Aid Guidelines",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/guidelines-process": "Guidelines process",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/newborn-resuscitation-and-support-transition-infants-birth": "Newborn resuscitation and support of transition of infants at birth",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines": "Paediatric life support (basic and advanced)",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines": "Post-resuscitation care",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines": "Special circumstances",
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/systems-saving-lives-guidelines": "Systems saving lives",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK_Complaints_Policy_2026.03_v2.5.pdf": "Complaints policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-adult-als": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20ALS%20algorithm%202025.pdf": "Adult ALS algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20bradyarrhythmia%202025.pdf": "Adult bradyarrhythmia 2025",
+     "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20in%20hospital%20algorithm%202025.pdf": "Adult in hospital algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-03/Adult%20tachyarrhythmia%20algorithm%20V3%20March%202026.pdf": "Adult tachyarrhythmia algorithm V3 March 2026",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK_Complaints_Policy_2026.03_v2.5.pdf": "Complaints policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-anaphylaxis": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/sites/default/files/2021-04/Anaphylaxis%20Summary%20Document.pdf": "quick-read Introduction and summary of key changes document (PDF)",
+     "https://www.resus.org.uk/sites/default/files/2021-04/Anaphylaxis%20algorithm%202021.pdf": "Anaphylaxis algorithm (PDF)",
+     "https://www.resus.org.uk/sites/default/files/2021-04/Refractory%20anaphylaxis%20algorithm%202021.pdf": "Refractory anaphylaxis algorithm (PDF)",
+     "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf": "Download the 2021 Emergency treatment of anaphylaxis: Guidelines for healthcare providers Guideline (PDF)",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK_Complaints_Policy_2026.03_v2.5.pdf": "Complaints policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-library": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines": "2025 Resuscitation Guidelines",
+     "https://www.resus.org.uk/professional-library/additional-guidance": "Additional guidance",
+     "https://www.resus.org.uk/professional-library/faqs": "FAQs",
+     "https://www.resus.org.uk/professional-library/iresus": "iResus"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-newborn": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/sites/default/files/2023-01/Minimum%20equipment%20for%20newborn%20resuscitation%20and%20the%20support%20of%20transition%20of%20infants%20at%20birth%20in%20the%20pre-hospital%20setting.pdf": "Minimum equipment for newborn resuscitation and the support of transition of infants at birth in the pre-hospital setting",
+     "https://www.resus.org.uk/sites/default/files/2025-12/RCUK%20G2025%20NEO%20OH-NLS%20Nov%20V2.pdf": "Out-of-hospital newborn life support algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-01/RCUK%20G2025%20NEO%20ARNI%20Dec%20V3.pdf": "Advanced resuscitation of the newborn infant algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK%20G2025%20NEO%20NLS%20Mar%20V4.1.pdf": "Newborn life support algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK_Complaints_Policy_2026.03_v2.5.pdf": "Complaints policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-paeds": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/sites/default/files/2025-10/Paediatric%20arrhythmia%20algorithm%202025.pdf": "Paediatric arrhythmia algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2025-10/Paediatric%20choking%20algorithm%202025.pdf": "Paediatric choking algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2025-10/Paediatric%20in-hospital%20BLS%20algorithm%202025.pdf": "Paediatric in-hospital BLS algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2025-10/Paediatric%20out-of-hospital%20BLS%20algorithm%202025.pdf": "Paediatric out-of-hospital BLS algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2025-12/Paediatric%20advanced%20life%20support%20algorithm%20Nov%202025%20V2.pdf": "Paediatric advanced life support algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-02/RCUK%20G2025%20PAED%20PET%20Feb%2026%20V3.pdf": "Paediatric Emergency Chart",
+     "https://www.resus.org.uk/sites/default/files/2026-02/RCUK%20Paediatric%20emergency%20algorithms%20and%20resources%20Feb%2026%20V6.pdf": "RCUK Paediatric emergency algorithms and resources V6",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK_Complaints_Policy_2026.03_v2.5.pdf": "Complaints policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-prc": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20neuroprognostication%202025.pdf": "Adult neuroprognostication",
+     "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20post-cardiac%20arrest%20functional%20assessment-rehabilitation%202025.pdf": "Adult post-cardiac arrest functional assessment-rehabilitation 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK%20G2025%20ADULT%20PRC%20March%20V3.pdf": "Adult post-resuscitation care 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK_Complaints_Policy_2026.03_v2.5.pdf": "Complaints policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "rcuk-special": {
+   "checked": "2026-12-23",
+   "data": {
+    "links": {
+     "https://www.resus.org.uk/sites/default/files/2025-10/Traumatic%20cardiac%20arrest%20algorithm%202025.pdf": "Figure 1 [Adult traumatic cardiac arrest/peri-arrest]",
+     "https://www.resus.org.uk/sites/default/files/2025-10/heartjnl-2022-June-108-12-e1-F1.pdf": "Download the Cath lab algorithm 2025",
+     "https://www.resus.org.uk/sites/default/files/2026-03/RCUK_Complaints_Policy_2026.03_v2.5.pdf": "Complaints policy"
+    }
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "sps-iv-paracetamol": {
+   "checked": "2026-12-23",
+   "data": {
+    "date": "22 June 2026"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "stats19": {
+   "checked": "2026-12-23",
+   "data": {
+    "note": null,
+    "title": null,
+    "updated": "2026-05-28T09:30:10+01:00"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "ukhsa-rabies": {
+   "checked": "2026-12-23",
+   "data": {
+    "note": "In Table 1, corrected 20 IU/mg to 20 IU/kg.",
+    "title": "Rabies post-exposure treatment: management guidelines",
+    "updated": "2025-06-30T14:51:48+01:00"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  },
+  "ukhsa-tetanus": {
+   "checked": "2026-12-23",
+   "data": {
+    "note": "Guidance updated July 2026: Clarification of use of IVIG, clarification of risk assessment approaches, updated NIBSC testing results of treatment products. ",
+    "title": "Tetanus: advice for health professionals",
+    "updated": "2026-08-12T17:10:22+01:00"
+   },
+   "fails": 0,
+   "last_ok": "2026-12-23"
+  }
+ }
+}
