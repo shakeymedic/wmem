@@ -34,7 +34,10 @@ FAIL_ALERT = 3       # report a source once it has failed this many runs in a ro
 MAX_IDS = 12         # question ids listed per change before "and N more"
 NICE_CODE = re.compile(r"\b(NG|CG|QS|TA|IPG|HTG|DG|MTG|PH)\s?(\d{1,4})\b")
 
+HOST_GIVE_UP = 4     # after this many failed pages in a row on one host, skip that host for the rest of the run
+
 _last_hit = {}
+_host_fails = {}
 
 
 def load_json(path, default):
@@ -47,6 +50,14 @@ def load_json(path, default):
 def fetch(url, tries=3):
     """Return (status, text, final_url). status is 'ok', 'blocked' or 'error: ...'."""
     host = urllib.parse.urlparse(url).netloc
+    if _host_fails.get(host, 0) >= HOST_GIVE_UP:
+        return "error: skipped (this site failed several times in a row this run)", "", url
+    status, text, final = _fetch(url, host, tries)
+    _host_fails[host] = 0 if status == "ok" else _host_fails.get(host, 0) + 1
+    return status, text, final
+
+
+def _fetch(url, host, tries):
     wait = DELAY - (time.time() - _last_hit.get(host, 0))
     if wait > 0:
         time.sleep(wait)
@@ -60,7 +71,7 @@ def fetch(url, tries=3):
             "Accept-Language": "en-GB,en;q=0.8",
         })
         try:
-            with urllib.request.urlopen(req, timeout=40) as r:
+            with urllib.request.urlopen(req, timeout=25) as r:
                 raw = r.read()
                 enc = r.headers.get("Content-Encoding", "")
                 if enc == "gzip":
@@ -83,7 +94,8 @@ def fetch(url, tries=3):
                 last = f"error: HTTP {e.code}"
         except Exception as e:  # network reset, timeout, bad gzip
             last = f"error: {type(e).__name__}"
-        time.sleep(5 * (attempt + 1))
+        if attempt < tries - 1:
+            time.sleep(4 * (attempt + 1))
     return last, "", url
 
 
@@ -348,6 +360,7 @@ def main():
                 rec["alerted"] = True
                 unreached.append((label, status, rec.get("last_ok")))
         rec["checked"] = today
+        print(f"{label}: {status}", flush=True)
         return rec
 
     # 1. listing pages and document pages
