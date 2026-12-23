@@ -246,7 +246,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q3-em.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "EM Evidence — Q3 2026 State of the Science", driveId: "1PFQZOHW0l4JklFbM-sWHdrv0wpVfic4Q" }
+      { title: "EM Evidence — Q3 2026 State of the Science", driveId: "19ERzlQBRsiHJlaYqfkrlz5_vpoX0b416" }
     ]
   },
   {
@@ -457,7 +457,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q2-em.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "EM Evidence — Q2 2026 State of the Science", driveId: "1yaVJ-wsa9nQ_T9lKI5v5-R5t7yO2Yc-7" }
+      { title: "EM Evidence — Q2 2026 State of the Science", driveId: "1aKyhuHXbtkCaTBKgdAFU7sOL7-n4b07i" }
     ]
   },
   {
