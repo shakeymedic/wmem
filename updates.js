@@ -71,7 +71,7 @@ const updates = [
     htmlPath: "/newsletters/anaes/issue-11.html",
     tags: [],
     links: [
-      { title: "Anaesthetics & ICU Evidence Rundown — Issue 11 (December 2026)", driveId: "1bkkF6uamn_0s924xlFAnjxLAi9LwP5SY", audioId: "1i0NkJwB1Khr8Gvlk2q22icf_nxzW1Bi6", audioBytes: 9324951, audioSeconds: 1165 }
+      { title: "Anaesthetics & ICU Evidence Rundown — Issue 11 (December 2026)", driveId: "18H_XRwcG5orIQNROVN3j3SsUGi-566gS", audioId: "1i0NkJwB1Khr8Gvlk2q22icf_nxzW1Bi6", audioBytes: 9324951, audioSeconds: 1165 }
     ]
   },
   {
@@ -246,7 +246,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q3-anaes.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "Anaesthetics & ICU Evidence — Q3 2026 State of the Science", driveId: "1Q6Y1QVhwcLamOCZRwuBS_Cgb_od1T5ZT" }
+      { title: "Anaesthetics & ICU Evidence — Q3 2026 State of the Science", driveId: "17lt7ugv2WH24ZYhLiEaOvWtbKsquScMd" }
     ]
   },
   {
@@ -255,7 +255,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q3-phem.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "PHEM Evidence — Q3 2026 State of the Science", driveId: "1yrYjm10aUVXD8LNzH13GMjfyCAHmgCt6" }
+      { title: "PHEM Evidence — Q3 2026 State of the Science", driveId: "14CLKUduuqpWpha5anRGOI7g2-7QRdQcY" }
     ]
   },
   {
@@ -312,7 +312,7 @@ const updates = [
     label: "Anaesthetics & ICU Evidence Rundown — Issue 8 (September 2026)",
     htmlPath: "/newsletters/anaes/issue-8.html",
     links: [
-      { title: "Anaesthetics & ICU Evidence Rundown — September 2026", driveId: "1qHBMqAwAvcCw_ASgx0fpIr8qtBJkd0ci" }
+      { title: "Anaesthetics & ICU Evidence Rundown — September 2026", driveId: "1_xyGlBqPOMmgRh7KEL-8KgTRdmHbOPJC" }
     ]
   },
   {
@@ -320,7 +320,7 @@ const updates = [
     label: "PHEM Evidence Rundown — Issue 8 (September 2026)",
     htmlPath: "/newsletters/phem/issue-8.html",
     links: [
-      { title: "PHEM Evidence Rundown — September 2026", driveId: "1U7jo6g8KecvA5rebMLPgELCl9cSCq_xh" }
+      { title: "PHEM Evidence Rundown — September 2026", driveId: "1TtbinzzO1hPY5eCsNaO4k53-MwpeNJBu" }
     ]
   },
   {
@@ -360,7 +360,7 @@ const updates = [
     label: "Major Trauma Evidence Rundown — August 2026 (Issue 2)",
     htmlPath: "/newsletters/trauma/issue-2.html",
     links: [
-      { title: "Major Trauma Evidence Rundown — Issue 2 (August 2026)", driveId: "14YxbursTYgdawicSEhbXT1AZqWnh8Osa" }
+      { title: "Major Trauma Evidence Rundown — Issue 2 (August 2026)", driveId: "1BBHIqWsltbWLIy052P3N3HsEQgRE9f_C" }
     ]
   },
   {
@@ -368,7 +368,7 @@ const updates = [
     label: "Anaesthetics & ICU Evidence Rundown — August 2026 (Issue 7)",
     htmlPath: "/newsletters/anaes/issue-7.html",
     links: [
-      { title: "Anaesthetics & ICU Evidence Rundown — August 2026", driveId: "11cOfjd1M0mcbCXbmqAEtV99oghrsO6yq" }
+      { title: "Anaesthetics & ICU Evidence Rundown — August 2026", driveId: "14_9RvIfnUe7GinF_dMSWL45I9fJhHNdm" }
     ]
   },
   {
@@ -376,7 +376,7 @@ const updates = [
     label: "PHEM Evidence Rundown — August 2026 (Issue 7)",
     htmlPath: "/newsletters/phem/issue-7.html",
     links: [
-      { title: "PHEM Evidence Rundown — August 2026", driveId: "15wYLNWmWjylh57sfZut_p83geee5jJOS" }
+      { title: "PHEM Evidence Rundown — August 2026", driveId: "1pJzIC6JaE0PIzXioTwiHrDuVRS8VzDcJ" }
     ]
   },
   {
@@ -416,7 +416,7 @@ const updates = [
     label: "Major Trauma Evidence Rundown — Issue 1 (July 2026)",
     htmlPath: "/newsletters/trauma/issue-1.html",
     links: [
-      { title: "Major Trauma Evidence Rundown — Issue 1 (July 2026)", driveId: "18bg9jD3d-KiqsSpPOs1D8WlI9zxuptWl" }
+      { title: "Major Trauma Evidence Rundown — Issue 1 (July 2026)", driveId: "1YoumbgTt7GSH6kFwrnydusyRXd4W4rPt" }
     ]
   },
   {
@@ -424,7 +424,7 @@ const updates = [
     label: "Anaesthetics & ICU Evidence Rundown — July 2026",
     htmlPath: "/newsletters/anaes/2026-07-02.html",
     links: [
-      { title: "Anaesthetics & ICU Evidence Rundown — July 2026", driveId: "1d8zsIeG7TC2IrvmrYlkqeLpe5WJfOGRR" }
+      { title: "Anaesthetics & ICU Evidence Rundown — July 2026", driveId: "1pBAFYvjGfWatSK936qa9K461RJ7Pa-3H" }
     ]
   },
   {
@@ -432,7 +432,7 @@ const updates = [
     label: "PHEM Evidence Rundown — Issue 6 (July 2026)",
     htmlPath: "/newsletters/phem/issue-6.html",
     links: [
-      { title: "PHEM Evidence Rundown — Issue 6 (July 2026)", driveId: "1TCkY5vUHY1PzQ1tad-pC7Ar46r5HKEMX" }
+      { title: "PHEM Evidence Rundown — Issue 6 (July 2026)", driveId: "170wva0y8IxxdrgdcdQdV5ePZffWEfMko" }
     ]
   },
   {
@@ -449,7 +449,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q2-anaes.html",
     tags: ["quarterly", "ebook", "anaesthetics"],
     links: [
-      { title: "Anaesthetics & ICU Evidence — Q2 2026 State of the Science", driveId: "1cvRSi0m_ilBzV9EtNol9ZgsTvobQZbyJ" }
+      { title: "Anaesthetics & ICU Evidence — Q2 2026 State of the Science", driveId: "1hEgBpXkV3nbLXKgiHpqKXnKnpDVb60mM" }
     ]
   },
   {
@@ -458,7 +458,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q2-phem.html",
     tags: ["quarterly", "ebook", "phem"],
     links: [
-      { title: "PHEM Evidence — Q2 2026 State of the Science", driveId: "1VGI3L6aBDmPcYKQ5GF7Q8Lp6raFzvkDM" }
+      { title: "PHEM Evidence — Q2 2026 State of the Science", driveId: "12Hd13R8SZBvdIvRHZ0EjDV3INnx8OVdQ" }
     ]
   },
   {
@@ -466,7 +466,7 @@ const updates = [
     label: "Major Trauma Evidence Rundown — Issue 1 (earlier version, 29 June)",
     htmlPath: "/newsletters/trauma/issue-1-2026-06-29.html",
     links: [
-      { title: "Major Trauma Evidence Rundown — Issue 1 (earlier version, 29 June)", driveId: "1Fpm_6HfP2KuBWWXsyFihiGu81YUXyg84" }
+      { title: "Major Trauma Evidence Rundown — Issue 1 (earlier version, 29 June)", driveId: "1Ib-7135V69aS-mTkQYQxnK03e6X7jxKV" }
     ]
   },
   {
@@ -475,7 +475,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q2-em.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "EM Evidence — Q2 2026 State of the Science", driveId: "1aKyhuHXbtkCaTBKgdAFU7sOL7-n4b07i" }
+      { title: "EM Evidence — Q2 2026 State of the Science", driveId: "1FPyUHoF7em4OEUBh7bdnzlAuhttwqXHR" }
     ]
   },
   {
@@ -517,7 +517,7 @@ const updates = [
     htmlPath: "/newsletters/anaes/2026-06-02.html",
     tags: ["anaesthetics", "icu", "airway", "safety", "resus", "obstetric", "periop"],
     links: [
-      { title: "Anaesthetics & ICU Evidence Rundown — June 2026", driveId: "1EQ2zhyC7nOurdp8euaRnRlKGWKhGps6x" }
+      { title: "Anaesthetics & ICU Evidence Rundown — June 2026", driveId: "1ru1fSB0fismWPu1R7gohZtT6PR4_XM-o" }
     ]
   },
   {
@@ -526,7 +526,7 @@ const updates = [
     htmlPath: "/newsletters/phem/2026-06-01.html",
     tags: ["trauma", "resus", "airway", "phem", "blood", "safety"],
     links: [
-      { title: "PHEM Evidence Rundown — June 2026", driveId: "1-IaoS0JBzVg3iOXMcPmdwSX1ILLMMd4w" }
+      { title: "PHEM Evidence Rundown — June 2026", driveId: "1YAdwBZe9_ASqfylETrnQheUE4mZHcDhC" }
     ]
   },
   {
@@ -544,7 +544,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-13.html",
     tags: ["trauma", "resus", "sepsis", "paeds", "airway", "cardiac"],
     links: [
-      { title: "EM Evidence Rundown — Issue 13", driveId: "1CONdPGX0_fLnR5O6FS3hz0wfVfIyUbQt" }
+      { title: "EM Evidence Rundown — Issue 13", driveId: "13YWaJTbm6h8niWJXie55ykXsJ7_ilMGF" }
     ]
   },
   {
@@ -552,7 +552,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 12",
     htmlPath: "/newsletters/em/issue-12.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 12", driveId: "1AnrZgedE4PRxl3Ebfj2oV02mVXiK5bEG" }
+      { title: "EM Evidence Rundown — Issue 12", driveId: "1DjhhzSFwnoaz14Z-0W_-yS5RIaH9wHlq" }
     ]
   },
   {
@@ -561,7 +561,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-11.html",
     tags: ["resus", "stroke", "sepsis", "paeds", "airway", "cardiac"],
     links: [
-      { title: "EM Evidence Rundown — Issue 11", driveId: "1W5u1q4MQ_6xuPqdCAEnUMW-4PqgppbbU" }
+      { title: "EM Evidence Rundown — Issue 11", driveId: "1enr-c5yvok7ezPU6UGAvcOcps2EbRy0j" }
     ]
   },
   {
@@ -569,9 +569,9 @@ const updates = [
     label: "EM Evidence Rundown — Issue 10 + Anaesthetics & ICU Evidence Rundown — May 2026 + PHEM Evidence Rundown — May 2026",
     tags: ["sepsis", "airway", "resus", "cardiac", "trauma", "paeds", "safety"],
     links: [
-      { title: "EM Evidence Rundown — Issue 10", driveId: "1rH82sJmngV6qVosYVJ6CeTVWe0OYw0RF", htmlPath: "/newsletters/em/issue-10.html" },
-      { title: "Anaesthetics & ICU Evidence Rundown — May 2026", driveId: "1IIfC6NbsyUpFKrh0Og4Kzcjv6co1WJFO", htmlPath: "/newsletters/anaes/2026-04-30.html" },
-      { title: "PHEM Evidence Rundown — May 2026", driveId: "10L-KCrjHLdpePs0OgkoTxq698d4QpUDy", htmlPath: "/newsletters/phem/2026-04-30.html" }
+      { title: "EM Evidence Rundown — Issue 10", driveId: "1rXcqzjdfe5bK_BW4FxQRFta99zFVsi54", htmlPath: "/newsletters/em/issue-10.html" },
+      { title: "Anaesthetics & ICU Evidence Rundown — May 2026", driveId: "17wJrkzXuPNi4LI4tTJHfpmum29_54Vhi", htmlPath: "/newsletters/anaes/2026-04-30.html" },
+      { title: "PHEM Evidence Rundown — May 2026", driveId: "1DMXP1zXyjLy_RMzvbYn-MIFwPL-Y8buR", htmlPath: "/newsletters/phem/2026-04-30.html" }
     ]
   },
   {
@@ -580,7 +580,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-9.html",
     tags: ["cardiac", "stroke", "sepsis", "resus", "paeds", "airway"],
     links: [
-      { title: "EM Evidence Rundown — Issue 9", driveId: "13U0WNszudqXVOUiwyHzL6xG8sxxezkVR" }
+      { title: "EM Evidence Rundown — Issue 9", driveId: "1TNuXZBLKQhhP80VMxymUAmIB6OBCbClL" }
     ]
   },
   {
@@ -589,7 +589,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-7.html",
     tags: ["resus", "airway", "stroke", "sepsis", "paeds", "safety"],
     links: [
-      { title: "EM Evidence Rundown — Issue 7 (Final)", driveId: "1JYbAuyVX_i4X--aSPew83yhhVho912cy" }
+      { title: "EM Evidence Rundown — Issue 7 (Final)", driveId: "1-KnDbIZH0r9-uK_oGdlC7dxqrh0WTbxJ" }
     ]
   },
   {
@@ -606,9 +606,9 @@ const updates = [
     label: "April 2026",
     tags: ["airway", "sepsis", "trauma", "cardiac", "resus", "paeds"],
     links: [
-      { title: "EM Evidence Rundown — Issue 4", driveId: "1kbjocLoOfZzU7g7hnbTdlGcu-MR4nkhN", htmlPath: "/newsletters/em/issue-4.html" },
-      { title: "Anaesthetics & ICU Evidence Rundown — April 2026", driveId: "1bFP0T7J829m386cf6f2lK7RXFBXBZxVg", htmlPath: "/newsletters/anaes/2026-04-03.html" },
-      { title: "PHEM Evidence Rundown — April 2026", driveId: "1OYpPE4mY2AEAimJsjQJBo6HCofc-ekz1", htmlPath: "/newsletters/phem/2026-04-03.html" }
+      { title: "EM Evidence Rundown — Issue 4", driveId: "1uokAqt3QHN2L9spPO7DUIGvIYu2Rcp10", htmlPath: "/newsletters/em/issue-4.html" },
+      { title: "Anaesthetics & ICU Evidence Rundown — April 2026", driveId: "1WAg-DQiCA-wsrCpa8zYfnxgX90pZnrFZ", htmlPath: "/newsletters/anaes/2026-04-03.html" },
+      { title: "PHEM Evidence Rundown — April 2026", driveId: "1Ip__BJmCkkaxEA-UkFU1CeXe9JSLo7iG", htmlPath: "/newsletters/phem/2026-04-03.html" }
     ]
   },
   {
@@ -616,8 +616,8 @@ const updates = [
     label: "Early April 2026",
     tags: ["airway", "resus", "trauma"],
     links: [
-      { title: "Anaesthetics & ICU Evidence Rundown", driveId: "1wLP_sv8rcpJo2rROiFm66CVevN04kbRM", htmlPath: "/newsletters/anaes/2026-04-02.html" },
-      { title: "PHEM Evidence Rundown", driveId: "1eMPha3GrJk_RC31p-VGTXNFcsjCOvznV", htmlPath: "/newsletters/phem/2026-04-02.html" }
+      { title: "Anaesthetics & ICU Evidence Rundown", driveId: "1W99zy9jQ3IQMMeAUWkmDzV5jfqNdDZqS", htmlPath: "/newsletters/anaes/2026-04-02.html" },
+      { title: "PHEM Evidence Rundown", driveId: "15WDW3nG50StPYhXRD-BQQPPUMo-v7pDb", htmlPath: "/newsletters/phem/2026-04-02.html" }
     ]
   },
   {
@@ -626,7 +626,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q1-phem.html",
     tags: ["resus", "trauma", "airway"],
     links: [
-      { title: "PHEM Q1 2026 Quarterly", driveId: "1eVlEqxECiDFy4F-aFT5XC4d9FaO5Pyrh" }
+      { title: "PHEM Q1 2026 Quarterly", driveId: "15S2ezWZl0NIsdyOa_Ras7eCO8mvbwkJP" }
     ]
   },
   {
@@ -643,7 +643,7 @@ const updates = [
     label: "EM Evidence Rundown + Anaesthetics & ICU Evidence Rundown",
     tags: ["airway", "sepsis"],
     links: [
-      { title: "EM Evidence Rundown", driveId: "1AMQr_qyWtUqGC06oc6OlZh7xJZr0eYha", htmlPath: "/newsletters/em/2026-03-14.html" },
+      { title: "EM Evidence Rundown", driveId: "1HWLOi69VANAYO5UiRnKpjfhVm1DYl5T1", htmlPath: "/newsletters/em/2026-03-14.html" },
       { title: "Anaesthetics & ICU Evidence Rundown", driveId: "1t8Cb4oLLIomrR2Uk6sZ0jhiVsiuOpocu", htmlPath: "/newsletters/anaes/2026-03-14.html" }
     ]
   },
@@ -653,7 +653,7 @@ const updates = [
     htmlPath: "/newsletters/em/2026-03-05.html",
     tags: ["resus", "sepsis", "stroke"],
     links: [
-      { title: "EM Evidence Rundown", driveId: "1l_gmMRVScIZh1vnSujOulQc6foDqH2Ek" }
+      { title: "EM Evidence Rundown", driveId: "19BsKpiffYO1xgyp6I4Z4dTBmTlEfVXz3" }
     ]
   }
 ];
