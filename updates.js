@@ -544,7 +544,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-13.html",
     tags: ["trauma", "resus", "sepsis", "paeds", "airway", "cardiac"],
     links: [
-      { title: "EM Evidence Rundown — Issue 13", driveId: "1CONdPGX0_fLnR5O6FS3hz0wfVfIyUbQt", audioId: "1jYIborqVfxbZhPvcGnyzadw3b--DBph0" }
+      { title: "EM Evidence Rundown — Issue 13", driveId: "1CONdPGX0_fLnR5O6FS3hz0wfVfIyUbQt" }
     ]
   },
   {
@@ -552,7 +552,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 12",
     htmlPath: "/newsletters/em/issue-12.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 12", driveId: "1AnrZgedE4PRxl3Ebfj2oV02mVXiK5bEG", audioId: "1d4vOvcv9OpaOi08BO2epMR8HjLT1lyJd" }
+      { title: "EM Evidence Rundown — Issue 12", driveId: "1AnrZgedE4PRxl3Ebfj2oV02mVXiK5bEG" }
     ]
   },
   {
@@ -561,7 +561,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-11.html",
     tags: ["resus", "stroke", "sepsis", "paeds", "airway", "cardiac"],
     links: [
-      { title: "EM Evidence Rundown — Issue 11", driveId: "1W5u1q4MQ_6xuPqdCAEnUMW-4PqgppbbU", audioId: "1aBLNMe-dwaTsSnN7SurLuyGjLAnWIppg" }
+      { title: "EM Evidence Rundown — Issue 11", driveId: "1W5u1q4MQ_6xuPqdCAEnUMW-4PqgppbbU" }
     ]
   },
   {
