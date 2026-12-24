@@ -22,6 +22,15 @@ const docIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" 
 const updates = [
   {
     date: "24 Dec 2026",
+    label: "Extrication Evidence Rundown — Issue 1 (December 2026)",
+    htmlPath: "/newsletters/extrication/issue-1.html",
+    tags: ["fire and rescue", "pre-hospital"],
+    links: [
+      { title: "Extrication Evidence Rundown — Issue 1 (December 2026)", driveId: "1eeula5-eoNekObTYgt6T9ZK-Og54jvhM", audioId: "15y3qmkCXM_8NM0IXnO3oKtwM1NOIJWZh", audioBytes: 8268183, audioSeconds: 1033 }
+    ]
+  },
+  {
+    date: "24 Dec 2026",
     label: "EM Evidence Rundown — Issue 44",
     htmlPath: "/newsletters/em/issue-44.html",
     tags: [],
