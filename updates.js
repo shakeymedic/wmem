@@ -475,7 +475,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q2-em.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "EM Evidence — Q2 2026 State of the Science", driveId: "1FPyUHoF7em4OEUBh7bdnzlAuhttwqXHR" }
+      { title: "EM Evidence — Q2 2026 State of the Science", driveId: "1jTrC4nDsY_oa-HdiZqNJW5yFbysgBvwT" }
     ]
   },
   {
