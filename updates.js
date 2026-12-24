@@ -449,7 +449,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q2-anaes.html",
     tags: ["quarterly", "ebook", "anaesthetics"],
     links: [
-      { title: "Anaesthetics & ICU Evidence — Q2 2026 State of the Science", driveId: "1hEgBpXkV3nbLXKgiHpqKXnKnpDVb60mM" }
+      { title: "Anaesthetics & ICU Evidence — Q2 2026 State of the Science", driveId: "1NWOipdnf-sJ8eZUaeig7TLD1l4f5vJYI" }
     ]
   },
   {
@@ -458,7 +458,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q2-phem.html",
     tags: ["quarterly", "ebook", "phem"],
     links: [
-      { title: "PHEM Evidence — Q2 2026 State of the Science", driveId: "12Hd13R8SZBvdIvRHZ0EjDV3INnx8OVdQ" }
+      { title: "PHEM Evidence — Q2 2026 State of the Science", driveId: "1kiKd9PqFfiz010LqfxzU2r_1Dnj9K2VZ" }
     ]
   },
   {
