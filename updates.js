@@ -264,7 +264,7 @@ const updates = [
     htmlPath: "/newsletters/quarterly/2026-q3-em.html",
     tags: ["quarterly", "ebook"],
     links: [
-      { title: "EM Evidence — Q3 2026 State of the Science", driveId: "19ERzlQBRsiHJlaYqfkrlz5_vpoX0b416" }
+      { title: "EM Evidence — Q3 2026 State of the Science", driveId: "1qjJxV99iBy9JhcY-c7x5NDnq-3k3pyMN" }
     ]
   },
   {
@@ -272,7 +272,7 @@ const updates = [
     label: "Issue 31 — EM Evidence Rundown",
     htmlPath: "/newsletters/em/issue-31.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 31", driveId: "1OBaIh8z75huuujArd-NIDuwVI8xASWjc" }
+      { title: "EM Evidence Rundown — Issue 31", driveId: "1NBIWrsiDVYVgy9e53BEPU-1MqaxMYM2r" }
     ]
   },
   {
@@ -328,7 +328,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 27 (28 Aug 2026)",
     htmlPath: "/newsletters/em/issue-27.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 27", driveId: "1C_q-ta-HuxoWsO8nthw9nCmW2k3IGMKX" }
+      { title: "EM Evidence Rundown — Issue 27", driveId: "1IP4zBUPnWmSUIemB8w43hU42GyCo2jog" }
     ]
   },
   {
@@ -336,7 +336,7 @@ const updates = [
     label: "EM Evidence Rundown — Issue 26 (21 Aug 2026)",
     htmlPath: "/newsletters/em/issue-26.html",
     links: [
-      { title: "EM Evidence Rundown — Issue 26", driveId: "1UHIkouvSKgZ5FjXB4O0sDxzQwjZZPghl" }
+      { title: "EM Evidence Rundown — Issue 26", driveId: "1rjK8UT78rB-UVP5mluDZiqa6SJn7EAch" }
     ]
   },
   {
