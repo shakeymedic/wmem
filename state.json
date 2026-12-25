@@ -1,6 +1,6 @@
 {
  "last_published": "2026-12-23",
- "last_run": "2026-12-24",
+ "last_run": "2026-12-25",
  "last_run_full": "2026-12-23",
  "nice": {
   "CG100": {
@@ -28,7 +28,7 @@
    "last_ok": "2026-12-23"
   },
   "CG103": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "28 July 2010",
     "replaced": null,
@@ -37,10 +37,10 @@
     "url": "https://www.nice.org.uk/guidance/cg103"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG109": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "25 August 2010",
     "replaced": null,
@@ -49,7 +49,7 @@
     "url": "https://www.nice.org.uk/guidance/cg109"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG115": {
    "checked": "2026-12-23",
@@ -64,7 +64,7 @@
    "last_ok": "2026-12-23"
   },
   "CG124": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "22 June 2011",
     "replaced": null,
@@ -73,7 +73,7 @@
     "url": "https://www.nice.org.uk/guidance/cg124"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG133": {
    "checked": "2026-12-23",
@@ -136,7 +136,7 @@
    "last_ok": "2026-12-23"
   },
   "CG143": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "27 June 2012",
     "replaced": null,
@@ -145,7 +145,7 @@
     "url": "https://www.nice.org.uk/guidance/cg143"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG150": {
    "checked": "2026-12-23",
@@ -160,7 +160,7 @@
    "last_ok": "2026-12-23"
   },
   "CG151": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "19 September 2012",
     "replaced": null,
@@ -169,7 +169,7 @@
     "url": "https://www.nice.org.uk/guidance/cg151"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG154": {
    "checked": "2026-12-23",
@@ -244,7 +244,7 @@
    "last_ok": "2026-12-23"
   },
   "CG174": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "10 December 2013",
     "replaced": null,
@@ -253,7 +253,7 @@
     "url": "https://www.nice.org.uk/guidance/cg174"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG176": {
    "checked": "2026-12-23",
@@ -292,7 +292,7 @@
    "last_ok": "2026-12-23"
   },
   "CG187": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "08 October 2014",
     "replaced": null,
@@ -301,7 +301,7 @@
     "url": "https://www.nice.org.uk/guidance/cg187"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG188": {
    "checked": "2026-12-23",
@@ -388,7 +388,7 @@
    "last_ok": "2026-12-23"
   },
   "CG95": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "24 March 2010",
     "replaced": null,
@@ -397,7 +397,7 @@
     "url": "https://www.nice.org.uk/guidance/cg95"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CG97": {
    "checked": "2026-12-23",
@@ -616,7 +616,7 @@
    "last_ok": "2026-12-23"
   },
   "NG126": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "17 April 2019",
     "replaced": null,
@@ -625,7 +625,7 @@
     "url": "https://www.nice.org.uk/guidance/ng126"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG127": {
    "checked": "2026-12-23",
@@ -640,7 +640,7 @@
    "last_ok": "2026-12-23"
   },
   "NG128": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "01 May 2019",
     "replaced": null,
@@ -649,7 +649,7 @@
     "url": "https://www.nice.org.uk/guidance/ng128"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG130": {
    "checked": "2026-12-23",
@@ -664,7 +664,7 @@
    "last_ok": "2026-12-23"
   },
   "NG133": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "25 June 2019",
     "replaced": null,
@@ -673,7 +673,7 @@
     "url": "https://www.nice.org.uk/guidance/ng133"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG136": {
    "checked": "2026-12-23",
@@ -712,7 +712,7 @@
    "last_ok": "2026-12-23"
   },
   "NG143": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "07 November 2019",
     "replaced": null,
@@ -721,7 +721,7 @@
     "url": "https://www.nice.org.uk/guidance/ng143"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG145": {
    "checked": "2026-12-23",
@@ -796,7 +796,7 @@
    "last_ok": "2026-12-23"
   },
   "NG158": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "26 March 2020",
     "replaced": null,
@@ -805,7 +805,7 @@
     "url": "https://www.nice.org.uk/guidance/ng158"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG17": {
    "checked": "2026-12-23",
@@ -856,7 +856,7 @@
    "last_ok": "2026-12-23"
   },
   "NG185": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "18 November 2020",
     "replaced": null,
@@ -865,7 +865,7 @@
     "url": "https://www.nice.org.uk/guidance/ng185"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG19": {
    "checked": "2026-12-23",
@@ -904,7 +904,7 @@
    "last_ok": "2026-12-23"
   },
   "NG196": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "27 April 2021",
     "replaced": null,
@@ -913,7 +913,7 @@
     "url": "https://www.nice.org.uk/guidance/ng196"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG199": {
    "checked": "2026-12-23",
@@ -952,7 +952,7 @@
    "last_ok": "2026-12-23"
   },
   "NG217": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "27 April 2022",
     "replaced": null,
@@ -961,7 +961,7 @@
     "url": "https://www.nice.org.uk/guidance/ng217"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG219": {
    "checked": "2026-12-23",
@@ -1024,7 +1024,7 @@
    "last_ok": "2026-12-23"
   },
   "NG232": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "18 May 2023",
     "replaced": null,
@@ -1033,7 +1033,7 @@
     "url": "https://www.nice.org.uk/guidance/ng232"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG234": {
    "checked": "2026-12-23",
@@ -1072,7 +1072,7 @@
    "last_ok": "2026-12-23"
   },
   "NG240": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "19 March 2024",
     "replaced": null,
@@ -1081,7 +1081,7 @@
     "url": "https://www.nice.org.uk/guidance/ng240"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG243": {
    "checked": "2026-12-23",
@@ -1096,7 +1096,7 @@
    "last_ok": "2026-12-23"
   },
   "NG245": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "27 November 2024",
     "replaced": null,
@@ -1105,7 +1105,7 @@
     "url": "https://www.nice.org.uk/guidance/ng245"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG249": {
    "checked": "2026-12-23",
@@ -1132,7 +1132,7 @@
    "last_ok": "2026-12-23"
   },
   "NG253": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "19 November 2025",
     "replaced": null,
@@ -1141,10 +1141,10 @@
     "url": "https://www.nice.org.uk/guidance/ng253"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG254": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "19 November 2025",
     "replaced": null,
@@ -1153,10 +1153,10 @@
     "url": "https://www.nice.org.uk/guidance/ng254"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG255": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "19 November 2025",
     "replaced": null,
@@ -1165,10 +1165,10 @@
     "url": "https://www.nice.org.uk/guidance/ng255"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG258": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "27 May 2026",
     "replaced": null,
@@ -1177,7 +1177,7 @@
     "url": "https://www.nice.org.uk/guidance/ng258"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG27": {
    "checked": "2026-12-23",
@@ -1252,7 +1252,7 @@
    "last_ok": "2026-12-23"
   },
   "NG37": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "17 February 2016",
     "replaced": null,
@@ -1261,7 +1261,7 @@
     "url": "https://www.nice.org.uk/guidance/ng37"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG38": {
    "checked": "2026-12-23",
@@ -1276,7 +1276,7 @@
    "last_ok": "2026-12-23"
   },
   "NG39": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "17 February 2016",
     "replaced": null,
@@ -1285,10 +1285,10 @@
     "url": "https://www.nice.org.uk/guidance/ng39"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG41": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "published": "17 February 2016",
     "replaced": null,
@@ -1297,7 +1297,7 @@
     "url": "https://www.nice.org.uk/guidance/ng41"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NG5": {
    "checked": "2026-12-23",
@@ -1629,12 +1629,12 @@
  "sources": {
   "bsped-dka": {
    "alerted": true,
-   "checked": "2026-12-24",
-   "fails": 3,
+   "checked": "2026-12-25",
+   "fails": 4,
    "last_error": "blocked"
   },
   "bts": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.brit-thoracic.org.uk/clinical-resources/clinical-statements/air-travel/": "Air Travel",
@@ -1676,10 +1676,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "das": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://das.uk.com/guidelines/cervical-spine-injury/": "cervical-spine-injury",
@@ -1692,38 +1692,38 @@
      "https://das.uk.com/guidelines/paediatric-difficult-airway-guidelines/": "paediatric-difficult-airway-guidelines"
     }
    },
-   "fails": 1,
+   "fails": 0,
    "last_error": "blocked",
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-25"
   },
   "dvla": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "note": "Removal of a survey link as the insight exercise it was linked to has now ended.",
     "title": "Assessing fitness to drive: a guide for medical professionals",
     "updated": "2025-11-07T00:01:08+00:00"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "green-book": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "note": "New chapter on chikungunya added.",
     "title": "Immunisation against infectious disease",
     "updated": "2026-12-01T16:55:26+00:00"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "jbds-abcd": {
    "alerted": true,
-   "checked": "2026-12-24",
-   "fails": 3,
+   "checked": "2026-12-25",
+   "fails": 4,
    "last_error": "blocked"
   },
   "jbds-diabetes-uk": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.diabetes.org.uk/sites/default/files/2017-09/Use%20of%20variable%20rate%20intravenous%20insulin%20infusion%20in%20medical%20inpatients_0.pdf": "Use of variable rate intravenous insulin infusion (VRIII) in medical inpatients (October 2014)",
@@ -1770,10 +1770,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "mhra-alerts": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "seen": [
      "/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
@@ -1799,10 +1799,10 @@
     ]
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "mhra-dsu": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "seen": [
      "/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products",
@@ -1828,10 +1828,10 @@
     ]
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "nice-consultation": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "seen": [
      "/guidance/gid-ta12607/consultation/html-content|2027-01-25T05:00:00",
@@ -1847,10 +1847,10 @@
     ]
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "nice-published": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "seen": [
      "TA1217|2026-12-16T12:00:00",
@@ -1866,10 +1866,10 @@
     ]
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "pip": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://partnersinpaediatrics.org/clinical-guidelines/": "Clinical Guidelines",
@@ -1878,10 +1878,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcem-clinical": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://rcem.ac.uk/wp-content/uploads/2025/12/A-Brief-Guide-to-Section-136-for-Emergency-Departments-RCEM-Guideline-V3.pdf": "A Brief Guide to Section 136 for Emergency Department",
@@ -1907,10 +1907,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcem-exam-regs": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://rcem.ac.uk/wp-content/uploads/2024/11/FRCEM_Exam_Regulations_2025_V1.pdf": "FRCEM Exam Regulations",
@@ -1919,10 +1919,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcem-frcem": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://rcem.ac.uk/wp-content/uploads/2022/08/FRCEM_OSCE_Sample_Journal_Article_and_Questions.pdf": "FRCEM OSCE Sample Journal Article & Questions",
@@ -1933,10 +1933,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcem-mrcem": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://rcem.ac.uk/wp-content/uploads/2023/04/RCEM_SBA_Exam_Glossary_2023_v1.pdf": "Glossary of terms used in RCEM examinations",
@@ -1949,10 +1949,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcog-gtg": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/amniocentesis-and-chorionic-villus-sampling-green-top-guideline-no-8/": "Amniocentesis and Chorionic Villus Sampling (No. 8)",
@@ -2029,10 +2029,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcr-paeds-trauma": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.rcr.ac.uk/media/1anfh45c/ct-scan-exclusion-tool-for-blunt-polytrauma.pdf": "CT Scan Exclusion Tool For Blunt Polytrauma",
@@ -2044,10 +2044,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-2025-index": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines": "Adult advanced life support",
@@ -2067,10 +2067,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-adult-als": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20ALS%20algorithm%202025.pdf": "Adult ALS algorithm 2025",
@@ -2081,10 +2081,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-anaphylaxis": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/sites/default/files/2021-04/Anaphylaxis%20Summary%20Document.pdf": "quick-read Introduction and summary of key changes document (PDF)",
@@ -2095,10 +2095,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-library": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines": "2025 Resuscitation Guidelines",
@@ -2108,10 +2108,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-newborn": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/sites/default/files/2023-01/Minimum%20equipment%20for%20newborn%20resuscitation%20and%20the%20support%20of%20transition%20of%20infants%20at%20birth%20in%20the%20pre-hospital%20setting.pdf": "Minimum equipment for newborn resuscitation and the support of transition of infants at birth in the pre-hospital setting",
@@ -2122,10 +2122,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-paeds": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/sites/default/files/2025-10/Paediatric%20arrhythmia%20algorithm%202025.pdf": "Paediatric arrhythmia algorithm 2025",
@@ -2139,10 +2139,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-prc": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/sites/default/files/2025-10/Adult%20neuroprognostication%202025.pdf": "Adult neuroprognostication",
@@ -2152,10 +2152,10 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "rcuk-special": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "links": {
      "https://www.resus.org.uk/sites/default/files/2025-10/Traumatic%20cardiac%20arrest%20algorithm%202025.pdf": "Figure 1 [Adult traumatic cardiac arrest/peri-arrest]",
@@ -2164,45 +2164,45 @@
     }
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "sps-iv-paracetamol": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "date": "22 June 2026"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "stats19": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "note": null,
     "title": null,
     "updated": "2026-05-28T09:30:10+01:00"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "ukhsa-rabies": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "note": "In Table 1, corrected 20 IU/mg to 20 IU/kg.",
     "title": "Rabies post-exposure treatment: management guidelines",
     "updated": "2025-06-30T14:51:48+01:00"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "ukhsa-tetanus": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "data": {
     "note": "Guidance updated July 2026: Clarification of use of IVIG, clarification of risk assessment approaches, updated NIBSC testing results of treatment products. ",
     "title": "Tetanus: advice for health professionals",
     "updated": "2026-08-12T17:10:22+01:00"
    },
    "fails": 0,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   }
  }
 }
