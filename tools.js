@@ -197,7 +197,7 @@ const tools = [
     {
         id: "paed-first-seizure",
         name: "Paediatric First Seizure Assessment",
-        description: "Structured assessment and documentation tool for children presenting with a first seizure, referencing NICE CG137 / NG217 and RCPCH guidance, with red-flag prompts and a pre-populated EPR note",
+        description: "Structured assessment and documentation tool for children presenting with a first seizure, referencing NICE NG217 and RCPCH guidance, with red-flag prompts and a pre-populated EPR note",
         category: "Paediatrics",
         tags: ["paediatrics", "seizure", "epilepsy", "NICE", "RCPCH", "documentation", "red flags"],
         url: "https://paedfirstseizure.netlify.app",
@@ -284,9 +284,9 @@ const tools = [
     {
         id: "mass-casualty-triage",
         name: "Mass Casualty Triage",
-        description: "Training application for mass casualty triage sorting using standard sieve and sort methods",
+        description: "Training application for mass casualty triage using the Ten Second Triage tool (TST) and the NHS Major Incident Triage Tool (MITT)",
         category: "Simulation",
-        tags: ["major incident", "triage", "training", "sieve", "sort"],
+        tags: ["major incident", "triage", "training", "TST", "MITT"],
         url: "https://tstmitt.netlify.app",
         featured: false,
         icon: "trauma",
