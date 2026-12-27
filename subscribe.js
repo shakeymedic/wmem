@@ -11,6 +11,7 @@
     "Monthly PHEM Evidence Updates":                 "cmpy60jzs05gt0jzi26tj1acx",
     "Monthly Anaesthetics and ICM Evidence Updates": "cmpy6170t05ob0j0cfkut3vio",
     "Monthly Major Trauma Evidence Updates":         "cmv2lhvv715k00jzednc949dh",
+    "Monthly Extrication Evidence Updates":          "cmy5i7v67qbgp0kw33s7c23fi",
     "Website Updates":                               "cmpy61pvr05uz0j0efg7c20v5"
   };
 
