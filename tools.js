@@ -184,6 +184,19 @@ const tools = [
         screenshot: "screenshots/paeds-rashes.png"
     },
     {
+        id: "before-you-see",
+        name: "Before You See",
+        description: "Five-minute educational guides for new ED starters to read before seeing a patient: headache, dental pain, chest pain, abdominal pain, dizziness and early pregnancy bleeding, each starting with what you must not miss",
+        category: "Bedside Aids",
+        tags: ["new starters", "FY doctors", "headache", "dental", "chest pain", "abdominal pain", "dizziness", "early pregnancy", "red flags", "education"],
+        url: "https://beforeyousee.netlify.app",
+        featured: false,
+        // Wave 1 (six guides), committee reviewed and sources checked 28 Dec 2026
+        lastReviewed: "2026-12-28",
+        icon: "guidelines",
+        screenshot: "screenshots/before-you-see.png"
+    },
+    {
         id: "visual-acuity",
         name: "Visual Acuity Screen",
         description: "Teaching guide for ED clinicians on how to test, interpret and document visual acuity, with a record builder and red flags",
