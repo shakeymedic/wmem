@@ -186,12 +186,12 @@ const tools = [
     {
         id: "before-you-see",
         name: "Before You See",
-        description: "Five-minute educational guides for new ED starters to read before seeing a patient: headache, dental pain, chest pain, abdominal pain, dizziness and early pregnancy bleeding, each starting with what you must not miss",
+        description: "Five-minute educational guides for new ED starters to read before seeing a patient, covering 14 common complaints from headache and chest pain to sore throat, nosebleed, red eye, testicular pain, hot joint and rash, each starting with what you must not miss",
         category: "Bedside Aids",
-        tags: ["new starters", "FY doctors", "headache", "dental", "chest pain", "abdominal pain", "dizziness", "early pregnancy", "red flags", "education"],
+        tags: ["new starters", "FY doctors", "headache", "dental", "chest pain", "abdominal pain", "dizziness", "early pregnancy", "sore throat", "nosebleed", "ear pain", "red eye", "testicular pain", "loin pain", "hot joint", "rash", "red flags", "education"],
         url: "https://beforeyousee.netlify.app",
         featured: false,
-        // Wave 1 (six guides), committee reviewed and sources checked 28 Dec 2026
+        // Waves 1 and 2 (14 guides), committee reviewed and sources checked 28 Dec 2026
         lastReviewed: "2026-12-28",
         icon: "guidelines",
         screenshot: "screenshots/before-you-see.png"
