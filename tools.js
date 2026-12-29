@@ -186,13 +186,13 @@ const tools = [
     {
         id: "before-you-see",
         name: "Before You See",
-        description: "Five-minute educational guides for new ED starters to read before seeing a patient, covering 14 common complaints from headache and chest pain to sore throat, nosebleed, red eye, testicular pain, hot joint and rash, each starting with what you must not miss",
+        description: "Five-minute educational guides for new ED starters to read before seeing a patient, covering 23 common complaints from headache and chest pain to breathlessness, collapse, first fit, stroke symptoms, confusion and falls in older people, GI bleeding and swollen leg, each starting with what you must not miss",
         category: "Bedside Aids",
-        tags: ["new starters", "FY doctors", "headache", "dental", "chest pain", "abdominal pain", "dizziness", "early pregnancy", "sore throat", "nosebleed", "ear pain", "red eye", "testicular pain", "loin pain", "hot joint", "rash", "red flags", "education"],
+        tags: ["new starters", "FY doctors", "headache", "dental", "chest pain", "abdominal pain", "dizziness", "early pregnancy", "sore throat", "nosebleed", "ear pain", "red eye", "testicular pain", "loin pain", "hot joint", "rash", "breathlessness", "palpitations", "collapse", "syncope", "seizure", "stroke", "TIA", "delirium", "falls", "GI bleed", "DVT", "cellulitis", "red flags", "education"],
         url: "https://beforeyousee.netlify.app",
         featured: false,
-        // Waves 1 and 2 (14 guides), committee reviewed and sources checked 28 Dec 2026
-        lastReviewed: "2026-12-28",
+        // Waves 1 to 3 (23 guides), committee reviewed and sources checked 28-29 Dec 2026
+        lastReviewed: "2026-12-29",
         icon: "guidelines",
         screenshot: "screenshots/before-you-see.png"
     },
