@@ -263,6 +263,8 @@ def check_links(src, prev):
         links.setdefault(url, name)
     if not links:
         return "error: no matching links found (page layout may have changed)", prev, []
+    if src.get("rolling"):
+        return check_rolling(links, prev)
     changes = []
     if prev and "links" in prev:
         old = prev["links"]
@@ -273,6 +275,54 @@ def check_links(src, prev):
             if url not in links:
                 changes.append(("removed", name, url))
     return "ok", {"links": links}, changes
+
+
+def check_rolling(links, prev):
+    """For a page that lists only its newest documents (for example RCEM's newest 20).
+
+    Older documents drop off the end as new ones are posted, and can come back on,
+    so a link leaving the list is not news. Every link ever listed is kept in
+    'seen': only a link never seen before is reported as added. A link that drops
+    off is reported as removed only if the file itself is gone from its address.
+    """
+    prev = prev or {}
+    seen = dict(prev.get("seen") or prev.get("links") or {})
+    changes = []
+    # Moving an old 'links' state over to 'seen': it only knows the last list, so an
+    # older document coming back onto the list would look new. That one time, only
+    # report documents uploaded in the last two months (WordPress upload folder).
+    moving = "seen" not in prev
+    cutoff = (dt.date.today() - dt.timedelta(days=62)).strftime("%Y/%m")
+    if seen:  # nothing to compare with on a source's very first run
+        for url, name in links.items():
+            if url not in seen:
+                m = re.search(r"/uploads/(\d{4}/\d{2})/", url)
+                if moving and m and m.group(1) < cutoff:
+                    continue
+                changes.append(("added", name, url))
+        for url, name in (prev.get("links") or {}).items():
+            if url not in links and url_gone(url):
+                changes.append(("removed", name, url))
+    seen.update(links)
+    return "ok", {"links": links, "seen": seen}, changes
+
+
+def url_gone(url):
+    """True only if the document answers 404 or 410. Any other answer, or no answer,
+    counts as still there, so a slow or blocked site never raises a false alarm."""
+    host = urllib.parse.urlparse(url).netloc
+    wait = DELAY - (time.time() - _last_hit.get(host, 0))
+    if wait > 0:
+        time.sleep(wait)
+    _last_hit[host] = time.time()
+    req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=25):
+            return False
+    except urllib.error.HTTPError as e:
+        return e.code in (404, 410)
+    except Exception:
+        return False
 
 
 def check_govuk(src, prev):
@@ -391,7 +441,9 @@ def main():
                 codes = nice_codes(text)
                 a = imp.assess(text, codes, base_tools, base_topics)
                 head = f"{src['label']}: document **{how}**: [{name}]({url})"
-                if how == "removed":
+                if how == "removed" and src.get("rolling"):
+                    head += " (the file itself is no longer at its address, so it has probably been withdrawn or replaced; check the added links on the same page)"
+                elif how == "removed":
                     head += " (a removed link often means a newer version replaced it; check the added links on the same page)"
             elif kind == "govuk_search":
                 # Only the article title decides relevance: most safety updates touch no tool.

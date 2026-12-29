@@ -70,6 +70,11 @@ Netlify deploy. `netlify.toml` keeps this folder off the public site.
   NICE publications, the oldest may be missed by that list. Guidelines the tools and
   questions cite are still caught by their own page checks (daily for the watched codes,
   weekly for every cited code).
+- **RCEM's clinical guidance page lists only its 20 or so newest documents**, so older
+  ones drop off and come back as new ones are posted. That source is marked `"rolling"`:
+  it reports a link only the first time it is ever seen, and reports a link that drops
+  off only if the PDF itself now answers 404 or 410. An older RCEM document deleted
+  after it has already dropped off the list won't be noticed.
 - The tool links come from `topics.json` and the curated list in the monthly check's
   watchlist, not from reading each tool's code, so a tool that covers a topic but isn't
   listed won't be named.
