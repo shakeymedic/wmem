@@ -1,5 +1,5 @@
 {
-  "_about": "Sources for the guideline watch. Kinds: nice (one NICE page per code; 'daily' codes are checked every run, every code cited by an RCEM Revision question is checked on the weekly full run), nice_list (a NICE listing page; new or re-dated entries are reported), links (a page whose document links are compared run to run; 'match' is a regular expression a link must match), govuk (GOV.UK content API, public_updated_at), govuk_search (GOV.UK search API, new results), text_date (a date found on a page by 'pattern'). 'tools' are tool ids from tools.js; 'topics' are ids from topics.json. Edit freely; a new source is recorded silently on its first run and reported from then on.",
+  "_about": "Sources for the guideline watch. Kinds: nice (one NICE page per code; 'daily' codes are checked every run, every code cited by an RCEM Revision question is checked on the weekly full run), nice_list (a NICE listing page; new or re-dated entries are reported), links (a page whose document links are compared run to run; 'match' is a regular expression a link must match; add \"rolling\": true for a page that lists only its newest documents, so only never-seen links are reported as added and a link that drops off is reported only if its file is gone), govuk (GOV.UK content API, public_updated_at), govuk_search (GOV.UK search API, new results), text_date (a date found on a page by 'pattern'). 'tools' are tool ids from tools.js; 'topics' are ids from topics.json. Edit freely; a new source is recorded silently on its first run and reported from then on.",
   "nice": {
     "daily": {
       "NG258": [
@@ -273,6 +273,7 @@
       "url": "https://rcem.ac.uk/clinical-standards-and-guidance/",
       "match": "wp-content/uploads/.*\\.pdf",
       "exclude": "Favicon",
+      "rolling": true,
       "tools": [
         "frcem-revision"
       ]
