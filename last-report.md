@@ -12,4 +12,4 @@ Everything the daily checks found since 2026-12-28.
   - RCEM Revision items that mention the topic (looser match, may not need changes): 129 (51 FRCEM SBA, 35 MRCEM SBA, 35 FRCEM OSCE, 7 MRCEM OSCE, 1 Primary SBA)
 
 ---
-Question index built 2026-12-27 (3578 items). Report written 2026-12-29. Matches are made by guideline code and keyword, so they show where to look, not what must change. Every clinical change still needs a clinician's sign-off.
+Question index built 2026-12-29 (3578 items). Report written 2026-12-30. Matches are made by guideline code and keyword, so they show where to look, not what must change. Every clinical change still needs a clinician's sign-off.
