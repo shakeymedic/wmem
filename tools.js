@@ -10,6 +10,7 @@
 //                                "Review due" once it is more than two years old (every tool is reviewed
 //                                every two years; `node scripts/review-due.js` lists what is due)
 //   reviewedBy: "J Turner"       optional, shown in the tooltip
+//   generalVersion: "id"         UHB Tools only: the general (non-Trust) version listed in a main section
 const tools = [
     // --- HIGHLIGHTED APPS (isNew: true puts a tool in the Highlighted Apps row) ---
     {
@@ -91,12 +92,13 @@ const tools = [
         id: "back-pain-proforma",
         lastReviewed: "2026-12-01",
         reviewedBy: "Claude (automated check)",
-        name: "Back Pain Proforma",
+        name: "Back Pain Proforma (BHH/GHH)",
         description: "Low back pain assessment proforma for the Heartlands (BHH) and Good Hope (GHH) emergency departments",
         category: "UHB Tools",
-        tags: ["documentation"],
+        tags: ["documentation", "back pain", "UHB"],
         url: "https://bhhbackpain.netlify.app",
-        featured: true,
+        generalVersion: "back-pain",
+        featured: false,
         icon: "assessment",
         screenshot: "screenshots/back-pain.png"
     },
@@ -231,10 +233,50 @@ const tools = [
         screenshot: "screenshots/major-incident-triage.png"
     },
     {
-        id: "uhb-side-room",
-        name: "ED Side-Room Prioritisation (UHB, preliminary)",
-        description: "PRELIMINARY DRAFT (v5, Oct 2026), for IPC review and not yet Trust-approved. Who gets the side room first when rooms run out in UHB EDs: priority ladder, two-patients-one-room rules, suspicion thresholds and de-isolation",
+        id: "side-room",
+        name: "ED Side-Room Prioritisation",
+        description: "Who gets the side room first when rooms run out, based on the NHS England National IPC Manual and Appendix 11: priority ladder, two-patients-one-room rules, suspicion thresholds and de-isolation. Your Trust's IPC policy comes first",
         category: "Bedside Aids",
+        tags: ["isolation", "side room", "infection control", "IPC", "NIPCM"],
+        url: "https://uhbsideroom.netlify.app/generic/",
+        lastReviewed: "2026-12-31",
+        reviewedBy: "Claude (automated check)",
+        featured: false,
+        icon: "guidelines",
+        screenshot: "screenshots/side-room-generic.png"
+    },
+    {
+        id: "back-pain",
+        name: "Low Back Pain Assessment",
+        description: "Low back pain and suspected cauda equina assessment: red flags, neurology, the GIRFT emergency MRI and urgent referral criteria, and a note to copy into the record",
+        category: "Bedside Aids",
+        tags: ["back pain", "cauda equina", "documentation", "neurology", "MSK"],
+        url: "https://bhhbackpain.netlify.app/generic/",
+        lastReviewed: "2026-12-31",
+        reviewedBy: "Claude (automated check)",
+        featured: false,
+        icon: "assessment",
+        screenshot: "screenshots/back-pain-generic.png"
+    },
+    {
+        id: "pe-in-the-ed",
+        name: "Pulmonary Embolism in the ED",
+        description: "Suspected PE based on NICE NG158: Wells and sPESI calculators, high-risk PE and thrombolysis, outpatient treatment (Hestia) and choice of anticoagulant",
+        category: "Bedside Aids",
+        tags: ["PE", "pulmonary embolism", "anticoagulation", "thrombolysis", "NICE"],
+        url: "https://uhbpe.netlify.app/generic/",
+        lastReviewed: "2026-12-31",
+        reviewedBy: "Claude (automated check)",
+        featured: false,
+        icon: "guidelines",
+        screenshot: "screenshots/pe-generic.png"
+    },
+    {
+        id: "uhb-side-room",
+        name: "ED Side-Room Prioritisation (UHB draft v5)",
+        description: "PRELIMINARY DRAFT (v5, Oct 2026), for IPC review and not yet Trust-approved. Who gets the side room first when rooms run out in UHB EDs",
+        category: "UHB Tools",
+        generalVersion: "side-room",
         tags: ["isolation", "side room", "infection control", "IPC", "UHB", "preliminary"],
         url: "https://uhbsideroom.netlify.app",
         download: { url: "https://uhbsideroom.netlify.app/side-room-prioritisation-draft-v5.pdf", label: "Download printable PDF" },
@@ -672,6 +714,7 @@ const tools = [
     },
 
     // --- UHB TOOLS (University Hospitals Birmingham: BHH, GHH, QEHB, Solihull) ---
+    // Shown last, as a short list. generalVersion: "id" names the general version in the main sections.
     {
         id: "bhh-mhp",
         name: "BHH Major Haemorrhage Procedure",
@@ -690,6 +733,7 @@ const tools = [
         category: "UHB Tools",
         tags: ["trauma", "major trauma", "documentation", "ATMIST", "primary survey"],
         url: "https://mtsmajortraumatool.netlify.app",
+        generalVersion: "major-trauma",
         featured: false,
         icon: "trauma",
         screenshot: "screenshots/mts-major-trauma.png"
@@ -701,6 +745,7 @@ const tools = [
         category: "UHB Tools",
         tags: ["PE", "pulmonary embolism", "anticoagulation", "thrombolysis", "UHB"],
         url: "https://uhbpe.netlify.app",
+        generalVersion: "pe-in-the-ed",
         featured: false,
         icon: "guidelines",
         screenshot: "screenshots/uhb-pe.png"
@@ -735,7 +780,7 @@ const tools = [
     {
         id: "regional-anaesthesia",
         name: "Regional Anaesthesia Guide",
-        description: "ED nerve blocks: step through your Trust's LocSSIP (UHB fascia iliaca loaded), check local anaesthetic doses and build a note for the record, with teaching, ultrasound guides and LAST management",
+        description: "ED nerve blocks: step through a generic safety checklist or your Trust's LocSSIP where loaded, check local anaesthetic doses and build a note for the record, with teaching, ultrasound guides and LAST management",
         category: "Education & Advisory",
         group: "Resus, cardiac & procedures",
         tags: ["nerve blocks", "regional anaesthesia", "analgesia", "LAST", "ultrasound", "LocSSIP", "documentation"],

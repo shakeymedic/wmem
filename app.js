@@ -60,10 +60,11 @@ let fuse = null;
 const CATEGORIES = [
     { name: 'Bedside Aids', className: 'category-bedside', summary: 'Educational checklists, prompts and decision aids for emergency care' },
     { name: 'Paediatrics', className: 'category-paediatrics', summary: 'Assessment tools, guidelines and quick references for children and young people' },
-    { name: 'UHB Tools', className: 'category-uhb', summary: 'For University Hospitals Birmingham sites (BHH, GHH, QEHB, Solihull)' },
     { name: 'Simulation', className: 'category-simulation', summary: 'Simulators and games for training' },
     { name: 'Education & Advisory', className: 'category-education', summary: 'Guides, infographics and reference material' },
-    { name: 'Journal Club', className: 'category-journal', summary: 'Summaries of key papers and trials' }
+    { name: 'Journal Club', className: 'category-journal', summary: 'Summaries of key papers and trials' },
+    // Local versions go last, as a short list without screenshots; most have a general version above
+    { name: 'UHB Tools', className: 'category-uhb', compact: true, summary: 'Local versions for University Hospitals Birmingham (BHH, GHH, QEHB, Solihull). General versions are in the sections above.' }
 ];
 
 // Which sections a visitor has opened is remembered in their browser.
@@ -486,7 +487,26 @@ const EDUCATION_GROUPS = [
     'Law, risk & evidence',
     'Training, AI & wellbeing'
 ];
+// A short list for local (Trust-specific) tools: name, one line and the general version if there is one.
+// Each row is a .tool-card so the viewer and click handling work as for the full cards.
+function createCompactItem(tool) {
+    const name = escapeHtml(tool.name);
+    const newTab = tool.openInNewTab ? 'true' : 'false';
+    const general = tool.generalVersion ? tools.find(t => t.id === tool.generalVersion) : null;
+    const download = tool.download
+        ? ` · <a href="${escapeHtml(tool.download.url)}" target="_blank" rel="noopener" class="tool-download">${escapeHtml(tool.download.label || 'Download PDF')}</a>`
+        : '';
+    return `
+        <li class="tool-card compact-card" data-category="${escapeHtml(tool.category)}" data-tags="${escapeHtml(tool.tags.join(' '))}" data-tool-id="${escapeHtml(tool.id)}">
+            <a href="${escapeHtml(tool.url)}" target="_blank" rel="noopener" class="tool-link compact-name" data-url="${escapeHtml(tool.url)}" data-name="${name}" data-new-tab="${newTab}" aria-label="Launch Tool: ${name}${tool.openInNewTab ? ' (opens in a new tab)' : ''}">${name}${tool.openInNewTab ? NEW_TAB_ICON : ''}</a>
+            <span class="compact-desc">${escapeHtml(tool.description)}${general ? ` <span class="compact-general">General version: ${escapeHtml(general.name)}</span>` : ''}${download}</span>
+        </li>`;
+}
+
 function renderSectionBody(categoryName, categoryTools) {
+    if (CATEGORIES.some(c => c.name === categoryName && c.compact)) {
+        return `<ul class="compact-tool-list">${categoryTools.map(createCompactItem).join('')}</ul>`;
+    }
     const grid = list => `<div class="tools-grid-layout">${list.map(tool => createToolCard(tool)).join('')}</div>`;
     if (categoryName !== 'Education & Advisory') return grid(categoryTools);
     const names = [...EDUCATION_GROUPS, 'Other'];
@@ -520,7 +540,7 @@ function renderTools() {
         `;
         toolsGrid.appendChild(controls);
 
-        CATEGORIES.forEach(({ name, className, summary }) => {
+        CATEGORIES.forEach(({ name, className, summary, compact }) => {
             // Featured tools first, otherwise the order in tools.js
             const categoryTools = tools.filter(t => t.category === name)
                 .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
@@ -528,7 +548,7 @@ function renderTools() {
 
             // Native <details>: keyboard and screen-reader support come for free
             const section = document.createElement('details');
-            section.className = 'category-section';
+            section.className = compact ? 'category-section category-section-compact' : 'category-section';
             section.dataset.category = name;
             section.open = openSections.includes(name);
 
