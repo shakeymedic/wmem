@@ -3116,3 +3116,30 @@ button.issue-btn {
     font-weight: 600;
     cursor: pointer;
 }
+
+/* UHB Tools: a short list at the bottom, without screenshots */
+.category-section-compact .category-section-title { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+.category-section-compact .category-section-name { font-size: 1rem; }
+.compact-tool-list { list-style: none; margin: 0.5rem 0 1rem; padding: 0; display: grid; gap: 0.25rem; }
+.tool-card.compact-card {
+    display: block;
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.5rem;
+    box-shadow: none;
+    transform: none;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.tool-card.compact-card::before { display: none; }
+.tool-card.compact-card:hover { transform: none; box-shadow: none; border-color: var(--primary-blue-light); }
+.tool-link.compact-name {
+    display: inline; padding: 0; background: none; box-shadow: none; border-radius: 0; overflow: visible;
+    font-weight: 600; font-size: inherit; color: var(--primary-blue); text-decoration: none; margin: 0 0.5rem 0 0;
+}
+.tool-link.compact-name::before { display: none; }
+.tool-link.compact-name:hover, .tool-link.compact-name:focus-visible { text-decoration: underline; transform: none; box-shadow: none; background: none; }
+.compact-name svg { width: 0.8em; height: 0.8em; margin-left: 0.2em; vertical-align: -0.05em; }
+.compact-desc { color: var(--text-secondary); }
+.compact-general { display: inline-block; font-weight: 600; color: var(--text-primary); }
+.compact-card .tool-download { display: inline; margin: 0; }
+html.dark-mode .tool-link.compact-name { color: #7cb6ff; }
