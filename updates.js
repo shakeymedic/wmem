@@ -26,7 +26,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-45.html",
     tags: [],
     links: [
-      { title: "EM Evidence Rundown — Issue 45", driveId: "1df6V5KRxiZAYQRYF87UNwxG2rBFFSzN-" }
+      { title: "EM Evidence Rundown — Issue 45", driveId: "1df6V5KRxiZAYQRYF87UNwxG2rBFFSzN-", audioId: "1H_ob-ystBlArYK_0_yq7g50xWVWRRd_8", audioBytes: 9640215, audioSeconds: 1204 }
     ]
   },
   {
