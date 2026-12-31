@@ -157,10 +157,22 @@ function toolWords(tool) {
 // Ranked search: exact name, then a whole-word match, then a word starting with the term,
 // then synonyms, then fuzzy matching (only for terms of four or more letters, because short
 // terms such as "rsi" or "PE" fuzzy-match the middle of unrelated words).
+// True when the words of a phrase appear one after another in a word list, so a short
+// synonym such as 'sid' does not match inside 'bedside', and 'self-harm' matches 'self harm'
+function hasPhrase(words, phrase) {
+    const parts = phrase.split(WORD_SPLIT).filter(Boolean);
+    if (!parts.length) return false;
+    for (let i = 0; i + parts.length <= words.length; i++) {
+        if (parts.every((p, j) => words[i + j] === p)) return true;
+    }
+    return false;
+}
+
 function searchTools(term) {
     const q = term.toLowerCase().trim();
-    if (!q) return [];
     const qWords = q.split(WORD_SPLIT).filter(Boolean);
+    // Nothing searchable (empty, or punctuation only): show no results rather than every tool
+    if (!qWords.length) return [];
     const synonyms = (SYNONYMS[q] || []).map(s => s.toLowerCase());
     const scored = new Map();
 
@@ -181,8 +193,10 @@ function searchTools(term) {
         if (qWords.every(w => text.includes(w))) { score(tool, 3); return; }
         if (q.length >= 3 && text.some(w => w.startsWith(q))) { score(tool, 4); return; }
         // A synonym in the name or tags outranks one buried in the description
-        if (synonyms.some(s => name.includes(s) || tags.some(t => t.includes(s)))) { score(tool, 5); return; }
-        if (synonyms.some(s => haystack.includes(s))) { score(tool, 6); return; }
+        const nameWords = name.split(WORD_SPLIT).filter(Boolean);
+        const tagWords = tags.map(t => t.split(WORD_SPLIT).filter(Boolean));
+        if (synonyms.some(s => hasPhrase(nameWords, s) || tagWords.some(tw => hasPhrase(tw, s)))) { score(tool, 5); return; }
+        if (synonyms.some(s => hasPhrase(text, s))) { score(tool, 6); return; }
     });
 
     if (q.length >= 4) {
@@ -226,7 +240,11 @@ function populateTagFilter() {
 }
 
 // Modal Functions
+let closeTimer = null;
+
 function openModal(toolName, toolUrl, opener) {
+    // A tool reopened straight after closing must not be blanked by the old close timer
+    if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
     lastFocusedBeforeModal = opener || document.activeElement;
     currentToolUrl = toolUrl;
     modalToolName.textContent = toolName;
@@ -251,11 +269,11 @@ function openModal(toolName, toolUrl, opener) {
     
     toolIframe.onload = function() {
         if (iframeTimeout) clearTimeout(iframeTimeout);
-        if (modalError.style.display === 'none') {
-            setTimeout(() => {
-                modalLoader.classList.add('hidden');
-            }, 300);
-        }
+        // A slow tool that loads after the 5 s warning must still be shown, so hide the warning too
+        modalError.style.display = 'none';
+        setTimeout(() => {
+            modalLoader.classList.add('hidden');
+        }, 300);
     };
 }
 
@@ -269,7 +287,9 @@ function closeModal() {
         lastFocusedBeforeModal.focus();
     }
     
-    setTimeout(() => {
+    closeTimer = setTimeout(() => {
+        closeTimer = null;
+        toolIframe.onload = null;
         toolIframe.src = '';
         modalLoader.classList.remove('hidden');
         modalError.style.display = 'none';
@@ -313,7 +333,8 @@ document.addEventListener('keydown', (e) => {
     }
     // Keep keyboard focus inside the open tool viewer
     if (e.key === 'Tab' && toolModal.classList.contains('active')) {
-        const focusable = [openInNewTabBtn, closeModalBtn, toolIframe, helpOpenBtn, helpAlwaysBtn];
+        const focusable = [openInNewTabBtn, closeModalBtn, toolIframe, forceOpenBtn, helpOpenBtn, helpAlwaysBtn]
+            .filter(el => el && el.getClientRects().length > 0);
         const first = focusable[0];
         const last = focusable[focusable.length - 1];
         if (e.shiftKey && document.activeElement === first) {
@@ -598,7 +619,7 @@ document.addEventListener('click', (e) => {
     if (card && !e.target.closest('a, button')) {
         const cardLink = card.querySelector('.tool-link[data-url]');
         if (cardLink && !handleToolActivation(cardLink, e)) {
-            window.open(cardLink.dataset.url, '_blank', 'noopener');
+            window.open(cardLink.dataset.url, '_blank', 'noopener,noreferrer');
         }
     }
 });
@@ -657,6 +678,8 @@ searchInput.addEventListener('input', (e) => {
 clearSearchBtn.addEventListener('click', () => {
     searchInput.value = '';
     searchTerm = '';
+    const suggest = document.getElementById('suggestToolLink');
+    if (suggest) suggest.href = `mailto:hello@emevidence.org?subject=${encodeURIComponent('New Tool Suggestion')}`;
     renderTools();
     searchInput.focus();
 });
@@ -669,7 +692,10 @@ function parseEntryDate(s) {
     let m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
     if (m) return Date.UTC(+m[1], +m[2] - 1, +m[3]);
     m = /^(\d{1,2}) ([A-Za-z]{3})[A-Za-z]* (\d{4})$/.exec(s || '');
-    if (m) return Date.UTC(+m[3], MONTHS.indexOf(m[2].toLowerCase()), +m[1]);
+    if (m) {
+        const month = MONTHS.indexOf(m[2].toLowerCase());
+        return month < 0 ? NaN : Date.UTC(+m[3], month, +m[1]);
+    }
     return NaN;
 }
 
