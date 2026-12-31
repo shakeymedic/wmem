@@ -21,6 +21,15 @@ const docIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" 
 // ============================================================
 const updates = [
   {
+    date: "31 Dec 2026",
+    label: "EM Evidence Rundown — Issue 45",
+    htmlPath: "/newsletters/em/issue-45.html",
+    tags: [],
+    links: [
+      { title: "EM Evidence Rundown — Issue 45", driveId: "1df6V5KRxiZAYQRYF87UNwxG2rBFFSzN-" }
+    ]
+  },
+  {
     date: "24 Dec 2026",
     label: "Extrication Evidence Rundown — Issue 1 (December 2026)",
     htmlPath: "/newsletters/extrication/issue-1.html",
