@@ -130,6 +130,8 @@ const tools = [
     },
     {
         id: "rosc-management",
+        lastReviewed: "2027-01-01",
+        reviewedBy: "Claude (automated check)",
         name: "Post-ROSC Management",
         description: "Educational aid covering the receipt and management of patients after return of spontaneous circulation in the ED",
         category: "Bedside Aids",
@@ -141,6 +143,8 @@ const tools = [
     },
     {
         id: "em-obstetrics",
+        lastReviewed: "2027-01-01",
+        reviewedBy: "Claude (automated check)",
         name: "Obstetric Emergencies",
         description: "Educational cognitive aid for obstetric emergencies, including PPH, eclampsia and maternal resuscitation",
         category: "Bedside Aids",
@@ -152,6 +156,8 @@ const tools = [
     },
     {
         id: "sedation-agitated",
+        lastReviewed: "2027-01-01",
+        reviewedBy: "Claude (automated check)",
         name: "Agitated Patient Sedation",
         description: "Educational aid on the safe sedation and management of patients with acute behavioural disturbance",
         category: "Bedside Aids",
@@ -163,8 +169,10 @@ const tools = [
     },
     {
         id: "paeds-trauma-imaging",
+        lastReviewed: "2027-01-01",
+        reviewedBy: "Claude (automated check)",
         name: "Paeds Trauma Imaging",
-        description: "Decision support tool for CT imaging in paediatric trauma based on latest Royal College of Radiology advice",
+        description: "Decision support tool for CT imaging in paediatric trauma based on the latest Royal College of Radiologists advice",
         category: "Paediatrics",
         tags: ["paediatrics", "trauma", "imaging", "radiology", "CT"],
         url: "https://wmebempaedstraumaimaging.netlify.app",
