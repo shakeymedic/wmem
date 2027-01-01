@@ -44,7 +44,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-44.html",
     tags: [],
     links: [
-      { title: "EM Evidence Rundown — Issue 44", driveId: "1JFRk0h8OYjkrS0vfSMFSimS8_KFEH6hh", audioId: "1WhTLZMS8ZNyfTHyWn5KHNX8PzYvAr3sC", audioBytes: 8357997, audioSeconds: 1045 }
+      { title: "EM Evidence Rundown — Issue 44", driveId: "1JFRk0h8OYjkrS0vfSMFSimS8_KFEH6hh", audioId: "1M7brVkstjNGmFNyM50HvqycLLxL4R5Dt", audioBytes: 8445549, audioSeconds: 1056 }
     ]
   },
   {
@@ -62,7 +62,7 @@ const updates = [
     htmlPath: "/newsletters/em/issue-43.html",
     tags: [],
     links: [
-      { title: "EM Evidence Rundown — Issue 43", driveId: "142O4U3tLMoWYleMdn9wq1gsrSGMK9LdN", audioId: "1US6CKmJiRJWSWrVmaX8kHSA071xl95yA", audioBytes: 8743959, audioSeconds: 1092 }
+      { title: "EM Evidence Rundown — Issue 43", driveId: "142O4U3tLMoWYleMdn9wq1gsrSGMK9LdN", audioId: "1rMssrjVbO2fq_hy3qhgA9D_kJL4uhEA3", audioBytes: 8737581, audioSeconds: 1092 }
     ]
   },
   {
