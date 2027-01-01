@@ -172,7 +172,7 @@ const tools = [
         lastReviewed: "2027-01-01",
         reviewedBy: "Claude (automated check)",
         name: "Paeds Trauma Imaging",
-        description: "Decision support tool for CT imaging in paediatric trauma based on the latest Royal College of Radiologists advice",
+        description: "Summary of Royal College of Radiologists advice on CT imaging in paediatric trauma",
         category: "Paediatrics",
         tags: ["paediatrics", "trauma", "imaging", "radiology", "CT"],
         url: "https://wmebempaedstraumaimaging.netlify.app",
@@ -498,7 +498,7 @@ const tools = [
     {
         id: "tloc-tool",
         name: "Syncope & TLOC Assessment",
-        description: "Evidence-based risk stratification and investigation guidance for syncope and transient loss of consciousness",
+        description: "Guide to assessing syncope and transient loss of consciousness, with the recommended investigations",
         category: "Education & Advisory",
         group: "Resus, cardiac & procedures",
         tags: ["cardiac", "syncope", "neuro", "risk", "assessment"],
