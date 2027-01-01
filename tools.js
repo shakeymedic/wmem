@@ -446,6 +446,7 @@ const tools = [
         group: "Resus, cardiac & procedures",
         tags: ["resuscitation", "guidelines", "checklist", "HALO"],
         url: "https://wmebemhaloqrh.netlify.app",
+        openInNewTab: true,
         featured: false,
         icon: "guidelines",
         screenshot: "screenshots/halo-qrh.png"
