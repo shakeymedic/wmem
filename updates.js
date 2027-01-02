@@ -21,6 +21,15 @@ const docIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" 
 // ============================================================
 const updates = [
   {
+    date: "2 Jan 2027",
+    label: "PHEM Evidence Rundown — Issue 12 (January 2027)",
+    htmlPath: "/newsletters/phem/issue-12.html",
+    tags: [],
+    links: [
+      { title: "PHEM Evidence Rundown — Issue 12 (January 2027)", driveId: "1iUkr_rjM-JVbzzknuEMNudSDe6yEHqHI", audioId: "1ESx7_nHSIG3ZlMN-iyZWRNNILqhsYTNk", audioBytes: 9574359, audioSeconds: 1196 }
+    ]
+  },
+  {
     date: "31 Dec 2026",
     label: "EM Evidence Rundown — Issue 45",
     htmlPath: "/newsletters/em/issue-45.html",
