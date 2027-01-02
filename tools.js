@@ -207,6 +207,19 @@ const tools = [
         screenshot: "screenshots/before-you-see.png"
     },
     {
+        id: "how-it-works",
+        name: "How It Works",
+        description: "Short guides for new ED staff on how monitoring equipment works and when its readings can mislead: pulse oximeter, blood pressure cuff, cardiac monitor, 12-lead ECG, arterial line, capnography, blood gas analyser, thermometers, glucose and ketone meters, and bladder scanner",
+        category: "Bedside Aids",
+        tags: ["new starters", "FY doctors", "nurses", "monitoring", "equipment", "pulse oximetry", "sats", "blood pressure", "NIBP", "ECG", "cardiac monitor", "arterial line", "capnography", "end-tidal CO2", "blood gas", "ABG", "VBG", "co-oximetry", "thermometer", "glucose meter", "ketones", "bladder scanner", "artefact", "education"],
+        url: "https://howitworks-ed.netlify.app",
+        featured: false,
+        // Ten guides, three-reviewer check and sources checked 2 Jan 2027
+        lastReviewed: "2027-01-02",
+        icon: "guidelines",
+        screenshot: "screenshots/how-it-works.png"
+    },
+    {
         id: "visual-acuity",
         name: "Visual Acuity Screen",
         description: "Teaching guide for ED clinicians on how to test, interpret and document visual acuity, with a record builder and red flags",
